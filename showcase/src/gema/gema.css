@@ -1,0 +1,681 @@
+/* ==================================================================
+   La Gema Más Preciosa — esmeraldas naturales de Muzo. Estilos propios
+   (fuera de styles.css) para no tocar el resto del showcase. Reutiliza las
+   clases base .demo-* y añade el tema oscuro de lujo, el brillo de las
+   joyas, el mosaico de esmeraldas, la tasación con lupa y el contacto.
+   ================================================================== */
+
+.gm-root {
+  font-family: var(--demo-font-body);
+  overflow-x: clip;
+  background: var(--demo-bg);
+  color: var(--demo-ink);
+  --gm-shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.75);
+  --gm-radius: 18px;
+}
+.gm-root h1, .gm-root h2, .gm-root h3 {
+  font-family: var(--demo-font-heading);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--demo-ink);
+}
+.gm-root h1 { font-size: clamp(2.6rem, 5.5vw, 4.6rem); font-weight: 600; line-height: 1.05; }
+.gm-root h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); line-height: 1.1; }
+.gm-root h3 { font-size: 1.35rem; line-height: 1.2; }
+.gm-root p { line-height: 1.65; }
+.gm-root .demo-eyebrow { color: var(--gm-gold); letter-spacing: 0.18em; }
+.gm-root .demo-section-head p a { color: var(--demo-primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.gm-root .demo-section-head p a:hover { color: var(--gm-gold); }
+
+/* ---------------------------------------------------------- base oscura */
+.gm-root .demo-nav {
+  background: color-mix(in srgb, var(--demo-bg) 88%, transparent);
+  border-bottom: 1px solid var(--demo-line);
+}
+.gm-root .demo-nav-links a { color: var(--demo-ink); }
+.gm-root .demo-nav-links a:hover { color: var(--demo-primary); }
+.gm-root .demo-nav-toggle span { background: var(--demo-ink); }
+.gm-root .demo-nav-toggle:hover { background: rgba(255, 255, 255, 0.06); }
+.gm-root .demo-section--alt { background: #0a1a14; }
+.gm-root .demo-btn { min-height: 48px; font-weight: 600; }
+.gm-root .demo-btn-primary { color: #04140d; }
+.gm-root .demo-btn-primary:hover { color: #04140d; }
+.gm-root .demo-btn-outline {
+  border-color: color-mix(in srgb, var(--demo-ink) 42%, transparent);
+  color: var(--demo-ink);
+  background: transparent;
+}
+.gm-root .demo-btn-outline:hover { background: var(--demo-ink); color: var(--demo-bg); }
+.gm-root .demo-disclosure {
+  background: var(--demo-surface);
+  border: 1px dashed var(--demo-line);
+  color: var(--demo-ink);
+}
+.gm-root .demo-disclosure h3 { color: var(--demo-ink); }
+.gm-root .demo-disclosure p { color: var(--demo-muted); }
+.gm-root .demo-footer {
+  background: var(--demo-bg);
+  border-top: 1px solid var(--demo-line);
+  color: var(--demo-muted);
+}
+.gm-root .demo-footer a { color: var(--demo-primary); }
+.gm-root .demo-badge {
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-line);
+  color: var(--demo-ink);
+}
+.gm-root .demo-badge .dot { background: var(--gm-gold); }
+
+/* La cinta de "web demo" también sobre fondo oscuro. */
+.gm-root .bm-root { background: var(--demo-bg); border-bottom: 1px solid var(--demo-line); }
+.gm-root .bm-panel { background: #0a1a14; }
+.gm-root .bm-panel--center { box-shadow: inset 0 0 0 1px rgba(216, 180, 106, 0.1); }
+.gm-root .bm-mark { color: var(--gm-gold); }
+
+/* -------------------------------------------------------- foco y saltar */
+.gm-root a:focus-visible, .gm-root button:focus-visible, .gm-root summary:focus-visible {
+  outline: 3px solid var(--gm-gold);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+.gm-skip {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--gm-gold); color: #04140d; padding: 10px 16px;
+  border-radius: 10px; font-weight: 600;
+}
+.gm-skip:focus { top: 12px; }
+
+/* --------------------------------------------------------------- nav */
+.gm-root .demo-nav-inner { padding: 12px 24px; }
+.gm-brand { display: inline-flex; align-items: center; min-height: 44px; }
+.gm-brand img { height: 58px; width: auto; }
+@media (max-width: 640px) { .gm-brand img { height: 48px; } }
+.gm-root .gm-nav .demo-nav-cta { min-height: 44px; padding: 10px 20px; }
+.gm-root .demo-nav-links a { min-height: 44px; display: inline-flex; align-items: center; }
+.gm-root .demo-nav-cta-mobile-item a { justify-content: center; }
+
+/* -------------------------------------------------------------- hero */
+.gm-hero {
+  display: grid;
+  align-items: center;
+  min-height: 88vh;
+  padding: clamp(48px, 6vw, 84px) 0;
+  background:
+    radial-gradient(48% 55% at 79% 44%, rgba(47, 211, 154, 0.2), transparent 70%),
+    radial-gradient(42% 40% at 8% 8%, rgba(216, 180, 106, 0.08), transparent 70%),
+    var(--demo-bg);
+}
+.gm-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+.gm-hero-grid > * { min-width: 0; }
+.gm-hero-copy { max-width: 640px; }
+.gm-hero-copy h1 { margin: 14px 0 20px; }
+.gm-hl {
+  font-style: italic;
+  color: var(--demo-primary);
+  background: linear-gradient(100deg, #8cf3cd 0%, var(--demo-primary) 45%, #d6fbe9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.gm-hero-text {
+  color: var(--demo-muted);
+  font-size: clamp(1rem, 1.2vw, 1.12rem);
+  max-width: 52ch;
+  margin-bottom: 30px;
+}
+.gm-root .demo-hero-actions { margin-bottom: 32px; }
+.gm-trust { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+.gm-trust div {
+  background: color-mix(in srgb, var(--demo-surface) 82%, transparent);
+  border: 1px solid var(--demo-line);
+  border-radius: 18px;
+  padding: 12px 18px;
+  min-width: 128px;
+}
+.gm-trust dt {
+  font-family: var(--demo-font-heading);
+  font-size: 1.28rem;
+  font-weight: 600;
+  color: var(--demo-primary);
+  line-height: 1.1;
+}
+.gm-trust dd { margin: 3px 0 0; font-size: 0.82rem; color: var(--demo-muted); }
+
+.gm-hero-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.gm-hero-visual::before {
+  content: '';
+  position: absolute;
+  inset: -12% -6%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 48%, rgba(47, 211, 154, 0.34), rgba(47, 211, 154, 0.1) 42%, transparent 68%);
+  filter: blur(18px);
+  z-index: 0;
+  pointer-events: none;
+}
+.gm-hero-gem {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 1 / 1;
+}
+.gm-hero-gem canvas { display: block; width: 100%; height: 100%; }
+.gm-gem-fallback { width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.gm-hero-tag {
+  position: absolute;
+  z-index: 2;
+  right: 2%;
+  bottom: 11%;
+  background: color-mix(in srgb, var(--demo-surface) 92%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gm-gold) 35%, var(--demo-line));
+  color: var(--gm-gold);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  box-shadow: var(--gm-shadow);
+  backdrop-filter: blur(8px);
+}
+
+/* ------------------------------------------- brillo al pasar (joyas) */
+.gm-shine { position: relative; overflow: hidden; background: var(--demo-surface); isolation: isolate; }
+.gm-shine > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (hover: hover) {
+  .gm-shine::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.55) 50%, transparent 65%);
+    mix-blend-mode: soft-light;
+    transform: translateX(-120%);
+    opacity: 0;
+    transition: transform 0.9s ease, opacity 0.25s ease;
+  }
+  .gm-shine::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 54px;
+    height: 54px;
+    z-index: 3;
+    pointer-events: none;
+    background:
+      radial-gradient(circle, rgba(255, 255, 255, 0.95) 0 10%, rgba(255, 255, 255, 0.45) 22%, transparent 58%),
+      linear-gradient(0deg, transparent 46%, rgba(255, 255, 255, 0.8) 49%, transparent 52%),
+      linear-gradient(90deg, transparent 46%, rgba(255, 255, 255, 0.8) 49%, transparent 52%);
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.55));
+    opacity: 0;
+    transform: scale(0.6) rotate(-8deg);
+    transition: opacity 0.35s ease, transform 0.6s ease;
+  }
+  .gm-shine:hover::after { transform: translateX(120%); opacity: 1; }
+  .gm-shine:hover::before { opacity: 1; transform: scale(1) rotate(12deg); }
+  .gm-shine:hover > img { transform: scale(1.04); }
+}
+
+/* --------------------------------------------------------------- joyas */
+.gm-jewels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.gm-jewel {
+  display: flex;
+  flex-direction: column;
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-line);
+  border-radius: var(--gm-radius);
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.gm-jewel:hover {
+  border-color: color-mix(in srgb, var(--demo-primary) 45%, var(--demo-line));
+  transform: translateY(-3px);
+  box-shadow: var(--gm-shadow);
+}
+.gm-jewel .gm-shine { aspect-ratio: 1; }
+.gm-jewel-body { display: flex; flex-direction: column; flex: 1; padding: 20px 20px 18px; }
+.gm-jewel-cat {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gm-gold);
+  margin-bottom: 6px;
+}
+.gm-jewel h3 { font-size: 1.42rem; margin-bottom: 7px; }
+.gm-jewel p { color: var(--demo-muted); font-size: 0.92rem; margin-bottom: 10px; }
+.gm-jewel-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  align-self: flex-start;
+  color: var(--demo-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.gm-jewel-link span { transition: transform 0.2s ease; }
+.gm-jewel-link:hover span { transform: translateX(4px); }
+
+/* ---------------------------------------------------------------- sets */
+.gm-sets {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+.gm-sets-media {
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border: 1px solid var(--demo-line);
+  box-shadow: var(--gm-shadow);
+}
+.gm-sets-media .gm-shine { height: 100%; }
+.gm-sets-copy h2 { margin: 2px 0 14px; }
+.gm-sets-copy > p { color: var(--demo-muted); font-size: 1.02rem; }
+.gm-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 18px 0 22px; }
+.gm-chips li {
+  padding: 7px 14px;
+  border: 1px solid color-mix(in srgb, var(--gm-gold) 30%, var(--demo-line));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--gm-gold) 8%, transparent);
+  color: var(--gm-gold);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+.gm-sets-cta {
+  font-family: var(--demo-font-heading);
+  font-style: italic;
+  font-size: 1.18rem;
+  color: var(--demo-ink);
+  margin-bottom: 18px;
+}
+
+/* ------------------------------------------------------------ tasación */
+.gm-appraisal-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 60px);
+  align-items: center;
+}
+.gm-appraisal-wrap { min-width: 0; }
+.gm-glass { position: relative; }
+.gm-glass canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.gm-appraisal {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--demo-line);
+  background: var(--demo-surface);
+  box-shadow: var(--gm-shadow);
+}
+.gm-glass-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gm-glass-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  z-index: 3;
+  pointer-events: none;
+  background: rgba(6, 18, 14, 0.74);
+  border: 1px solid color-mix(in srgb, var(--gm-gold) 40%, transparent);
+  color: var(--demo-ink);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+@media (hover: hover) and (pointer: fine) {
+  .gm-appraisal { cursor: none; }
+}
+.gm-checks { list-style: none; padding: 0; margin: 0; }
+.gm-check {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--demo-line);
+}
+.gm-check:first-child { padding-top: 0; }
+.gm-check:last-child { border-bottom: 0; padding-bottom: 0; }
+.gm-check-n {
+  font-family: var(--demo-font-heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--gm-gold);
+  padding-top: 3px;
+}
+.gm-check h3 { font-size: 1.3rem; margin-bottom: 4px; }
+.gm-check p { color: var(--demo-muted); font-size: 0.95rem; }
+
+/* --------------------------------------------------------- esmeraldas */
+.gm-stones {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: 14px;
+}
+.gm-stone {
+  position: relative;
+  margin: 0;
+  border-radius: 16px;
+  border: 1px solid var(--demo-line);
+  aspect-ratio: 1 / 1;
+}
+.gm-stone--tall { grid-row: span 2; aspect-ratio: auto; }
+.gm-stone img { width: 100%; height: 100%; object-fit: cover; }
+
+/* --------------------------------------------------------------- muzo */
+.gm-muzo-panorama {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 1200 / 643;
+  border: 1px solid var(--demo-line);
+  box-shadow: var(--gm-shadow);
+}
+.gm-muzo-panorama > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gm-muzo-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: clamp(22px, 4vw, 48px);
+  background: linear-gradient(180deg, rgba(6, 18, 14, 0) 28%, rgba(6, 18, 14, 0.5) 58%, rgba(4, 12, 9, 0.94) 100%);
+}
+.gm-muzo-overlay h2 { color: var(--demo-ink); font-size: clamp(1.7rem, 3.2vw, 2.7rem); margin-bottom: 10px; max-width: 20ch; }
+.gm-muzo-overlay p { color: #d3ded7; max-width: 62ch; font-size: clamp(0.92rem, 1.1vw, 1.02rem); }
+.gm-muzo-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 24px; }
+.gm-muzo-step {
+  display: flex;
+  flex-direction: column;
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-line);
+  border-radius: var(--gm-radius);
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.gm-muzo-step:hover { border-color: color-mix(in srgb, var(--demo-primary) 40%, var(--demo-line)); transform: translateY(-3px); }
+.gm-muzo-step .gm-shine { aspect-ratio: 1; }
+.gm-muzo-step-body { padding: 20px; }
+.gm-muzo-step-n {
+  display: block;
+  font-family: var(--demo-font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--gm-gold);
+  margin-bottom: 4px;
+}
+.gm-muzo-step h3 { font-size: 1.35rem; margin-bottom: 6px; }
+.gm-muzo-step p { color: var(--demo-muted); font-size: 0.94rem; }
+
+/* -------------------------------------------------------- cómo comprar */
+.gm-steps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; padding: 0; margin: 0; }
+.gm-step {
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-line);
+  border-radius: var(--gm-radius);
+  padding: 28px 24px;
+}
+.gm-step-n {
+  display: block;
+  font-family: var(--demo-font-heading);
+  font-size: 2.7rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--gm-gold);
+  margin-bottom: 10px;
+}
+.gm-step h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.gm-step p { color: var(--demo-muted); font-size: 0.94rem; }
+
+/* ------------------------------------------------------------- faq */
+.gm-faq-wrap { max-width: 840px; }
+.gm-faq { display: grid; gap: 12px; }
+.gm-faq details {
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-line);
+  border-radius: 18px;
+  padding: 0 22px;
+}
+.gm-faq summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding: 18px 34px 18px 0;
+  min-height: 48px;
+  font-family: var(--demo-font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--demo-ink);
+}
+.gm-faq summary::-webkit-details-marker { display: none; }
+.gm-faq summary::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  line-height: 1;
+  color: var(--gm-gold);
+  transition: transform 0.2s ease;
+}
+.gm-faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.gm-faq details p { padding-bottom: 18px; color: var(--demo-muted); font-size: 0.95rem; }
+
+/* --------------------------------------------------------- contacto */
+.gm-contact { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 28px; align-items: stretch; }
+.gm-contact-cards { display: grid; gap: 14px; align-content: start; }
+.gm-contact-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 68px;
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-line);
+  border-radius: var(--gm-radius);
+  padding: 18px 20px;
+  color: var(--demo-ink);
+  transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+}
+a.gm-contact-card:hover { border-color: var(--demo-primary); transform: translateY(-2px); }
+.gm-contact-card--dm {
+  background: linear-gradient(135deg, rgba(47, 211, 154, 0.14), var(--demo-surface) 62%);
+  border-color: color-mix(in srgb, var(--demo-primary) 45%, var(--demo-line));
+  padding: 24px;
+}
+.gm-contact-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--demo-primary) 12%, transparent);
+  color: var(--demo-primary);
+}
+.gm-contact-card--dm .gm-contact-icon {
+  background: linear-gradient(135deg, #f9ce34, #ee2a7b 48%, #6228d7);
+  color: #fff;
+}
+.gm-contact-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.gm-contact-text small {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gm-gold);
+}
+.gm-contact-text strong {
+  font-family: var(--demo-font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.gm-contact-card--dm .gm-contact-text strong { font-size: 1.6rem; }
+.gm-contact-handle { color: var(--demo-primary); font-weight: 600; font-size: 0.95rem; }
+.gm-contact-sub { color: var(--demo-muted); font-size: 0.9rem; }
+.gm-contact-arrow { margin-left: auto; color: var(--demo-primary); font-size: 1.4rem; flex-shrink: 0; }
+.gm-contact-panel {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 18px;
+  text-align: center;
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-line);
+  border-radius: 24px;
+  padding: 36px 26px;
+  box-shadow: var(--gm-shadow);
+}
+.gm-contact-panel img { width: min(260px, 82%); height: auto; }
+.gm-contact-quote {
+  font-family: var(--demo-font-heading);
+  font-style: italic;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  line-height: 1.3;
+  color: var(--demo-ink);
+}
+
+/* ----------------------------------------------- Instagram flotante */
+.gm-ig-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f9ce34 0%, #ee2a7b 46%, #6228d7 100%);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 16px 30px -12px rgba(98, 40, 215, 0.7);
+  transition: transform 0.2s ease;
+}
+.gm-ig-float:hover { transform: scale(1.06); }
+
+/* ------------------------------------------------------- responsive */
+@media (max-width: 1100px) {
+  .gm-jewels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .gm-hero { min-height: 0; padding: 36px 0 64px; }
+  .gm-hero-grid,
+  .gm-sets,
+  .gm-appraisal-grid,
+  .gm-contact { grid-template-columns: 1fr; }
+  .gm-hero-visual { order: -1; width: 78%; max-width: 420px; margin: 0 auto 8px; }
+  .gm-hero-copy { max-width: none; }
+  .gm-hero-tag { bottom: 6%; }
+  .gm-sets-media { max-width: 520px; margin: 0 auto; width: 100%; }
+  .gm-appraisal-wrap { max-width: 540px; margin: 0 auto; width: 100%; }
+  .gm-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gm-contact-panel { padding: 32px 24px; }
+}
+@media (max-width: 860px) {
+  .gm-root .demo-nav-links {
+    top: 69px;
+    height: calc(100vh - 69px);
+    background: var(--demo-bg);
+  }
+  .gm-root .demo-nav-links li { border-bottom-color: var(--demo-line); }
+  .gm-root .demo-nav-links a { display: flex; }
+}
+@media (max-width: 720px) {
+  .gm-muzo-steps { grid-template-columns: 1fr; }
+  .gm-stones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gm-stone--tall { grid-row: auto; aspect-ratio: 1 / 1; }
+  .gm-muzo-panorama { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 640px) {
+  .gm-root .demo-nav-inner { padding: 12px 16px; }
+  .gm-jewels { gap: 12px; }
+  .gm-jewel-body { padding: 14px 13px 12px; }
+  .gm-jewel-cat { font-size: 0.62rem; letter-spacing: 0.14em; }
+  .gm-jewel h3 { font-size: 1.14rem; }
+  .gm-jewel p { font-size: 0.84rem; }
+  .gm-jewel-link { font-size: 0.8rem; gap: 3px; }
+  .gm-trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .gm-trust div { min-width: 0; padding: 10px; }
+  .gm-trust dt { font-size: 1.02rem; }
+  .gm-trust dd { font-size: 0.72rem; line-height: 1.35; }
+  .gm-hero-tag { font-size: 0.64rem; padding: 6px 10px; right: 0; }
+  .gm-root .demo-hero-actions .demo-btn { flex: 1 1 auto; }
+  .gm-steps { grid-template-columns: 1fr; }
+  .gm-step { padding: 24px 20px; }
+  .gm-muzo-overlay { padding: 20px; }
+  .gm-stones { gap: 10px; }
+  .gm-faq details { padding: 0 16px; }
+  .gm-contact-card { padding: 16px; }
+  .gm-contact-card--dm { padding: 20px 16px; }
+  .gm-contact-card--dm .gm-contact-text strong { font-size: 1.32rem; }
+  .gm-contact-icon { width: 44px; height: 44px; }
+  .gm-contact-arrow { display: none; }
+  .gm-ig-float { right: 14px; bottom: 14px; width: 58px; height: 58px; }
+}
+
+/* --------------------------------------------------- movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  .gm-shine::after, .gm-shine::before { display: none; }
+  .gm-shine > img,
+  .gm-jewel,
+  .gm-muzo-step,
+  .gm-jewel-link span,
+  .gm-ig-float { transition: none; }
+  .gm-jewel:hover,
+  .gm-muzo-step:hover,
+  a.gm-contact-card:hover,
+  .gm-ig-float:hover { transform: none; }
+  .gm-shine:hover > img { transform: none; }
+}
+
+/* En celular las fotos de "la roca, la gema, la joya" van más bajas
+   para no hacer tan larga la página. */
+@media (max-width: 640px) {
+  .gm-muzo-step .gm-shine { aspect-ratio: 4 / 3; }
+  /* la esmeralda de la foto de la roca está abajo */
+  .gm-muzo-step:first-child .gm-shine img { object-position: 50% 90%; }
+}

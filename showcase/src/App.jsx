@@ -7,6 +7,7 @@ import CopieBgrPage from './pages/CopieBgrPage.jsx'
 import PingPongPage from './pages/PingPongPage.jsx'
 import PulkroPage from './pages/PulkroPage.jsx'
 import SamyPage from './pages/SamyPage.jsx'
+import GemaPage from './pages/GemaPage.jsx'
 import { getDemoBySlug } from './demos/index.js'
 import { LanguageProvider, useLanguage } from './i18n.jsx'
 import { getLocalizedDemo } from './demos/i18n/es/index.js'
@@ -57,6 +58,10 @@ export default function App() {
               armada desde su Instagram: página propia en español, fuera del
               registro de demos y sin indexar. */}
           <Route path="samy-hilos" element={<SamyPage />} />
+          {/* Maqueta de prospecto (La Gema Más Preciosa, esmeraldas de Muzo),
+              armada desde su Instagram: página propia en español, fuera del
+              registro de demos y sin indexar. */}
+          <Route path="la-gema-muzo" element={<GemaPage />} />
           <Route path=":slug" element={<DemoRoute />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
