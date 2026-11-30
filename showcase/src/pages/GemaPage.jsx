@@ -8,7 +8,7 @@ import EmeraldGem from '../gema/EmeraldGem.jsx'
 import GlassReveal from '../gema/GlassReveal.jsx'
 import { THEME, themeVars } from '../gema/theme.js'
 import {
-  BRAND, CONTACT, HERO, JEWELS, SETS, APPRAISAL, STONES, MUZO, STEPS, FAQS, DISCLOSURE,
+  BRAND, CONTACT, wa, HERO, JEWELS, SETS, APPRAISAL, STONES, MUZO, STEPS, FAQS, DISCLOSURE,
 } from '../gema/content.js'
 import '../gema/gema.css'
 
@@ -38,6 +38,14 @@ function useGoogleFont(href) {
   }, [href])
 }
 
+function WaIcon({ size = 20 }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="currentColor" aria-hidden="true">
+      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z" />
+    </svg>
+  )
+}
+
 export default function GemaPage() {
   const [menu, setMenu] = useState(false)
   useGoogleFont(THEME.googleFontsHref)
@@ -61,13 +69,13 @@ export default function GemaPage() {
           <ul className={`demo-nav-links${menu ? ' is-open' : ''}`}>
             {NAV.map((l) => <li key={l.href}><a href={l.href} onClick={() => setMenu(false)}>{l.label}</a></li>)}
             <li className="demo-nav-cta-mobile-item">
-              <a href={CONTACT.dm} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-primary" onClick={() => setMenu(false)}>
-                <Icon name="instagram" width="18" height="18" /> Escríbenos
+              <a href={wa()} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-primary" onClick={() => setMenu(false)}>
+                <WaIcon size={18} /> Escríbenos
               </a>
             </li>
           </ul>
-          <a href={CONTACT.dm} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-primary demo-nav-cta">
-            <Icon name="instagram" width="18" height="18" /> Escríbenos
+          <a href={wa()} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-primary demo-nav-cta">
+            <WaIcon size={18} /> Escríbenos
           </a>
           <button type="button" className={`demo-nav-toggle${menu ? ' is-open' : ''}`} aria-label="Menú"
             aria-expanded={menu} onClick={() => setMenu((v) => !v)}>
@@ -89,8 +97,8 @@ export default function GemaPage() {
               <p className="gm-hero-text">{HERO.text}</p>
               <div className="demo-hero-actions">
                 <a href="#joyas" className="demo-btn demo-btn-primary">Ver joyas</a>
-                <a href={CONTACT.dm} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-outline">
-                  <Icon name="instagram" width="18" height="18" /> Escríbenos por Instagram
+                <a href={wa()} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-outline">
+                  <WaIcon size={18} /> Escríbenos por WhatsApp
                 </a>
               </div>
               <dl className="gm-trust">
@@ -116,7 +124,7 @@ export default function GemaPage() {
             <Reveal className="demo-section-head">
               <span className="demo-eyebrow">Joyas</span>
               <h2>Anillos, dijes, topos y sets</h2>
-              <p>Piezas en oro con esmeraldas naturales. Pregunta por cualquiera por mensaje directo.</p>
+              <p>Piezas en oro con esmeraldas naturales. Pregunta por cualquiera por WhatsApp.</p>
             </Reveal>
             <div className="gm-jewels">
               {JEWELS.map((j) => (
@@ -128,7 +136,7 @@ export default function GemaPage() {
                     <span className="gm-jewel-cat">{j.cat}</span>
                     <h3>{j.name}</h3>
                     <p>{j.text}</p>
-                    <a href={CONTACT.dm} target="_blank" rel="noopener noreferrer" className="gm-jewel-link">
+                    <a href={wa(`Hola, me interesa esta pieza: ${j.name}. ¿Me das más información?`)} target="_blank" rel="noopener noreferrer" className="gm-jewel-link">
                       Preguntar por esta pieza <span aria-hidden="true">→</span>
                     </a>
                   </div>
@@ -154,8 +162,8 @@ export default function GemaPage() {
                 {SETS.options.map((o) => <li key={o}>{o}</li>)}
               </ul>
               <p className="gm-sets-cta">{SETS.cta}</p>
-              <a href={CONTACT.dm} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-primary">
-                <Icon name="instagram" width="18" height="18" /> Escribir SET por DM
+              <a href={wa('SET')} target="_blank" rel="noopener noreferrer" className="demo-btn demo-btn-primary">
+                <WaIcon size={18} /> Escribir SET por WhatsApp
               </a>
             </Reveal>
           </div>
@@ -297,21 +305,20 @@ export default function GemaPage() {
             </Reveal>
             <div className="gm-contact">
               <div className="gm-contact-cards">
-                <a className="gm-contact-card gm-contact-card--dm" href={CONTACT.dm} target="_blank" rel="noopener noreferrer">
-                  <span className="gm-contact-icon"><Icon name="instagram" width="24" height="24" /></span>
+                <a className="gm-contact-card gm-contact-card--dm" href={wa()} target="_blank" rel="noopener noreferrer">
+                  <span className="gm-contact-icon"><WaIcon size={24} /></span>
                   <span className="gm-contact-text">
-                    <small>Instagram</small>
-                    <strong>Mensaje directo en Instagram</strong>
-                    <span className="gm-contact-handle">{CONTACT.handle}</span>
+                    <small>WhatsApp · pedidos y asesoría</small>
+                    <strong>Escríbenos por WhatsApp</strong>
+                    <span className="gm-contact-handle">{CONTACT.whatsappLabel}</span>
                   </span>
                   <span className="gm-contact-arrow" aria-hidden="true">→</span>
                 </a>
-                <a className="gm-contact-card" href={CONTACT.jewelry} target="_blank" rel="noopener noreferrer">
-                  <span className="gm-contact-icon"><Icon name="sparkle" width="24" height="24" /></span>
+                <a className="gm-contact-card" href={CONTACT.instagram} target="_blank" rel="noopener noreferrer">
+                  <span className="gm-contact-icon"><Icon name="instagram" width="24" height="24" /></span>
                   <span className="gm-contact-text">
-                    <small>Nuestra joyería</small>
-                    <strong>{CONTACT.jewelryHandle}</strong>
-                    <span className="gm-contact-sub">Joyería con historia y origen</span>
+                    <small>Instagram · fotos y novedades</small>
+                    <strong>{CONTACT.handle}</strong>
                   </span>
                 </a>
                 <div className="gm-contact-card">
@@ -350,8 +357,8 @@ export default function GemaPage() {
           <a href="https://easyprodigital.com" target="_blank" rel="noopener noreferrer">Easy Pro Digital</a>.</p>
       </footer>
 
-      <a href={CONTACT.dm} target="_blank" rel="noopener noreferrer" className="gm-ig-float" aria-label="Escribir a La Gema por Instagram">
-        <Icon name="instagram" width="26" height="26" />
+      <a href={wa()} target="_blank" rel="noopener noreferrer" className="gm-ig-float gm-wa-float" aria-label="Escribir a La Gema por WhatsApp">
+        <WaIcon size={28} />
       </a>
       <a href="#want-this" className="demo-badge"><span className="dot" /> <span className="demo-badge-label">Web demo</span></a>
     </div>

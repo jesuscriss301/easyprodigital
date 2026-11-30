@@ -16,16 +16,20 @@ export const BRAND = {
   logoH: 393,
 }
 
-// No tienen WhatsApp público: su canal de venta son los mensajes directos de
-// Instagram ("Escríbenos SET por DM"). ig.me abre el chat directo.
+// WhatsApp de ventas que pasó Jesús (no aparece en su Instagram). wa() arma el
+// enlace con un mensaje ya escrito. El mensaje directo de Instagram queda como
+// segundo canal. (@zemar_muzo, que aparecía en su bio, ya no existe.)
 export const CONTACT = {
+  whatsapp: '573164985838',
+  whatsappLabel: '316 498 5838',
   instagram: 'https://www.instagram.com/lagemamuzo/',
   dm: 'https://ig.me/m/lagemamuzo',
   handle: '@lagemamuzo',
-  jewelry: 'https://www.instagram.com/zemar_muzo/',
-  jewelryHandle: '@zemar_muzo',
   place: 'Muzo, Boyacá — Colombia',
 }
+
+export const wa = (msg = 'Hola, quiero información sobre sus esmeraldas y joyas.') =>
+  `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(msg)}`
 
 export const HERO = {
   eyebrow: 'Directamente desde Muzo, Boyacá',
@@ -57,7 +61,7 @@ export const JEWELS = [
 export const SETS = {
   title: 'Tres sets, mil formas de lucirlos',
   text: 'Lágrima o talla esmeralda. Dije + topos, o anillo + aretes. Esmeraldas naturales de Muzo, y tú eliges el diseño.',
-  cta: 'Escríbenos SET por DM y te mostramos tus opciones.',
+  cta: 'Escríbenos SET por WhatsApp y te mostramos tus opciones.',
   options: ['Lágrima', 'Talla esmeralda', 'Dije + topos', 'Anillo + aretes'],
   img: img('anillo-pera-halo', 421, 421, 'Anillo con esmeralda pera y halo, junto a dijes de esmeralda'),
 }
@@ -97,16 +101,16 @@ export const MUZO = {
 }
 
 export const STEPS = [
-  { n: '1', title: 'Escríbenos', text: 'Mándanos un mensaje directo en Instagram con la pieza o la idea que tienes.' },
+  { n: '1', title: 'Escríbenos', text: 'Mándanos un WhatsApp con la pieza o la idea que tienes.' },
   { n: '2', title: 'Elige tu gema', text: 'Te mostramos esmeraldas disponibles: talla, tamaño y color.' },
   { n: '3', title: 'Elige el diseño', text: 'Anillo, dije, topos o set. Tú decides cómo lucirla.' },
-  { n: '4', title: 'Recíbela', text: 'Acordamos los detalles de pago y entrega por mensaje.' },
+  { n: '4', title: 'Recíbela', text: 'Acordamos los detalles de pago y entrega por WhatsApp.' },
 ]
 
 export const FAQS = [
   { q: '¿Las esmeraldas son naturales?', a: 'Sí. Trabajamos esmeraldas naturales de Muzo, Boyacá. Escríbenos y te contamos el detalle de cada gema.' },
   { q: '¿Puedo elegir el diseño de la joya?', a: 'Sí. Eliges la esmeralda (por ejemplo lágrima o talla esmeralda) y la pieza: dije, topos, anillo o aretes.' },
-  { q: '¿Cuánto cuesta una joya?', a: 'Depende de la esmeralda, su tamaño y el diseño. Escríbenos por mensaje directo y te mostramos opciones.' },
+  { q: '¿Cuánto cuesta una joya?', a: 'Depende de la esmeralda, su tamaño y el diseño. Escríbenos por WhatsApp y te mostramos opciones.' },
   { q: '¿Venden esmeraldas sueltas?', a: 'Sí, también mostramos esmeraldas sueltas para montar o coleccionar. Pregúntanos por las disponibles.' },
   { q: '¿Sirven como regalo?', a: 'Una esmeralda es un regalo que dura toda la vida: grados, aniversarios, Navidad o cualquier día.' },
 ]

@@ -679,3 +679,7 @@ a.gm-contact-card:hover { border-color: var(--demo-primary); transform: translat
   /* la esmeralda de la foto de la roca está abajo */
   .gm-muzo-step:first-child .gm-shine img { object-position: 50% 90%; }
 }
+
+/* Botón flotante de WhatsApp (reemplaza el de Instagram). */
+.gm-ig-float.gm-wa-float { background: #25d366; color: #fff; }
+.gm-contact-card--dm .gm-contact-icon { background: #25d366; }
