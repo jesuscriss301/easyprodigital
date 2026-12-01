@@ -391,13 +391,16 @@ export function Home() {
   )
 }
 
-/* Etiquetas cortas para la sección "En tu ciudad" (solo español). */
+/* Etiquetas cortas para la sección "En tu ciudad y servicios en español". */
 const CITY_LINK_LABELS = {
   'paginas-web-medellin': 'Páginas web en Medellín',
   'consultoria-ia': 'Consultoría en IA para empresas',
   'consultoria-ia-medellin': 'Consultoría en IA en Medellín',
   'consultoria-ia-cucuta': 'Consultoría en IA en Cúcuta',
   'consultoria-ia-bucaramanga': 'Consultoría en IA en Bucaramanga',
+  'software-a-la-medida': 'Software a la medida',
+  'soporte-y-mantenimiento': 'Soporte y mantenimiento',
+  'tiendas-online': 'Tiendas online',
 }
 
 /* ============ Services ============ */
@@ -480,9 +483,9 @@ export function Services() {
       {lang === 'es' && (
         <section>
           <div className="container">
-            <h2 className="section-title">En tu ciudad</h2>
+            <h2 className="section-title">En tu ciudad y servicios en español</h2>
             <p className="page-intro">
-              Si quieres ver precios, zonas y ejemplos de tu ciudad, empieza por aquí.
+              Páginas con precios, zonas y ejemplos para tu ciudad o para el servicio que necesitas.
             </p>
             <Reveal as="div" className="cap-grid">
               {CITY_SLUGS.map((slug) => {
@@ -1273,6 +1276,14 @@ function NicheLanding({ c, path, serviceType, audienceType, slug, esOnly = false
           </Reveal>
         </div>
       </section>
+
+      {c.builtWith && (
+        <section>
+          <div className="container">
+            <p className="niche-pricing-note">{c.builtWith}</p>
+          </div>
+        </section>
+      )}
 
       <section>
         <div className="container">

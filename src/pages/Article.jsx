@@ -16,6 +16,9 @@ const CITY_SERVICE_ROUTES = new Set([
   'consultoria-ia-medellin',
   'consultoria-ia-cucuta',
   'consultoria-ia-bucaramanga',
+  'software-a-la-medida',
+  'soporte-y-mantenimiento',
+  'tiendas-online',
 ])
 
 // Rótulos y copy del bloque de demo embebida. En español y en inglés.

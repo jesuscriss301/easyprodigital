@@ -1,0 +1,51 @@
+# EasyPro Digital
+
+> Jesús Cristancho, desarrollador full stack freelance en Medellín, Colombia. Páginas web, tiendas online, software a la medida, asistentes de WhatsApp con IA, consultoría de IA y servidores. Atiende Colombia en persona en Medellín, Cúcuta y Bucaramanga, y a distancia a EE. UU. y Canadá.
+>
+> Jesús Cristancho is a freelance full-stack developer based in Medellín, Colombia. He builds websites, online stores, custom software, WhatsApp AI assistants, AI consulting and servers. He works in person in Medellín, Cúcuta and Bucaramanga (Colombia) and remotely with clients in the US and Canada.
+
+## Servicios
+
+- [Páginas web y desarrollo web](https://easyprodigital.com/es/services/web-development/) · [Web development](https://easyprodigital.com/services/web-development/): sitios y aplicaciones web a medida, con SEO y WhatsApp integrados.
+- [Desarrollo de SaaS](https://easyprodigital.com/es/services/saas-development/) · [SaaS development](https://easyprodigital.com/services/saas-development/): plataformas con usuarios, pagos y datos separados por cliente.
+- [Integraciones de IA](https://easyprodigital.com/es/services/ai-integrations/) · [AI integrations](https://easyprodigital.com/services/ai-integrations/): OpenAI, Claude y Gemini dentro de tu web o tu sistema.
+- [SEO técnico y local](https://easyprodigital.com/es/services/seo-services/) · [SEO services](https://easyprodigital.com/services/seo-services/): datos estructurados, velocidad y contenido para aparecer en Google.
+- [Ficha de Google Business](https://easyprodigital.com/es/services/google-business-profile-setup/) · [Google Business Profile](https://easyprodigital.com/services/google-business-profile-setup/): creación, reclamo y optimización de la ficha del negocio.
+- [Software a la medida](https://easyprodigital.com/es/software-a-la-medida/) (solo en español): deja el Excel y centraliza pedidos, inventario, usuarios y reportes en un sistema hecho a tu proceso.
+- [Soporte y mantenimiento](https://easyprodigital.com/es/soporte-y-mantenimiento/) (solo en español): copias de seguridad, actualizaciones, respuesta por WhatsApp en minutos y planes mensuales.
+- [Tiendas online](https://easyprodigital.com/es/tiendas-online/) (solo en español): catálogo, pagos PSE/Wompi/ePayco/PayU, envíos y punto de venta Bagisto con el mismo inventario.
+- [Consultoría de IA, servidores y equipos](https://easyprodigital.com/es/consultoria-ia/) (solo en español): IA con documentos de la empresa, servidores, equipos y redes de 10 Gb.
+- [Uchuva, asistente de WhatsApp con IA](https://uchuva.easyprodigital.com/) · [Uchuva (English)](https://uchuva.easyprodigital.com/en/): asistente que responde con la información del negocio.
+
+### Ciudades
+
+- [Páginas web en Medellín](https://easyprodigital.com/es/paginas-web-medellin/)
+- [Consultoría de IA en Medellín](https://easyprodigital.com/es/consultoria-ia-medellin/)
+- [Consultoría de IA en Cúcuta](https://easyprodigital.com/es/consultoria-ia-cucuta/)
+- [Consultoría de IA en Bucaramanga](https://easyprodigital.com/es/consultoria-ia-bucaramanga/)
+
+## Precios
+
+- [Precios](https://easyprodigital.com/es/pricing/) · [Pricing](https://easyprodigital.com/pricing/)
+- Páginas web desde 450 USD.
+- Consultoría de IA desde $400.000 COP.
+- Mantenimiento desde 80 USD/mes.
+- Tiendas online desde 900 USD.
+- Software a la medida: se cotiza por escrito; referencia publicada más baja 600 USD (sistema de reservas).
+
+## Contacto
+
+- WhatsApp: [+57 323 881 6434](https://wa.me/573238816434)
+- Correo: [info@easyprodigital.com](mailto:info@easyprodigital.com)
+- Medellín, Colombia. Atención presencial en Medellín, Cúcuta y Bucaramanga; a distancia en EE. UU. y Canadá.
+
+## Guías
+
+- [¿Cuánto cuesta una página web en Medellín en 2026?](https://easyprodigital.com/es/blog/cuanto-cuesta-pagina-web-medellin-2026/)
+- [IA para pymes en Cúcuta: usos que ahorran tiempo](https://easyprodigital.com/es/blog/ia-para-pymes-cucuta/)
+- [Servidor propio o nube para empresas de Bucaramanga](https://easyprodigital.com/es/blog/servidor-propio-o-nube-empresas-bucaramanga/)
+- [Creé mi web con IA en 30 segundos y nadie la encuentra](https://easyprodigital.com/es/blog/web-con-ia-30-segundos-no-aparece-google/) · [English](https://easyprodigital.com/blog/web-con-ia-30-segundos-no-aparece-google/)
+- [Qué le pasa a una web que lleva dos años sin mantenimiento](https://easyprodigital.com/es/blog/web-dos-anos-sin-mantenimiento-google-olvida/) · [English](https://easyprodigital.com/blog/web-dos-anos-sin-mantenimiento-google-olvida/)
+- [¿Cuánto debería costar la página web de un negocio pequeño?](https://easyprodigital.com/es/blog/how-much-should-a-website-cost/) · [English](https://easyprodigital.com/blog/how-much-should-a-website-cost/)
+- [Constructoras manejando cinco obras en Excel](https://easyprodigital.com/es/blog/construccion-erp-obra-sin-excel/) · [English](https://easyprodigital.com/blog/construccion-erp-obra-sin-excel/)
+- [Vender solo por WhatsApp limita tu negocio](https://easyprodigital.com/es/blog/whatsapp-only-business-losing-sales/) · [English](https://easyprodigital.com/blog/whatsapp-only-business-losing-sales/)

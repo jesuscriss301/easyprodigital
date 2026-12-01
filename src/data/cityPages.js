@@ -1,22 +1,25 @@
 // ============================================================
-//  Páginas por ciudad — SOLO EN ESPAÑOL (mercado Colombia).
+//  Páginas por ciudad y servicios locales — SOLO EN ESPAÑOL (Colombia).
 //
 //  Se pintan con NicheLanding (src/pages/pages.jsx) a través de CityPage.
 //  A diferencia de las páginas de nicho, aquí sí tiene sentido una página por
-//  ciudad: hay trabajo presencial en Medellín, Cúcuta y Bucaramanga.
+//  ciudad: hay trabajo presencial en Medellín, Cúcuta y Bucaramanga. Las
+//  landings de servicio con foco local (software, soporte y tiendas) viven en
+//  este mismo archivo para compartir el patrón y la lista de rutas ES_ONLY.
 //
 //  Reglas de contenido:
 //  - Nada de cifras inventadas (clientes, porcentajes, años de experiencia).
-//  - Los precios salen de la página de precios: web desde 450 USD y
-//    consultoría desde $400.000 COP.
+//  - Los precios salen de src/data/pricing.js; no se escriben a mano.
 //  - `areaServed` alimenta el JSON-LD (Service) con ciudades y municipios.
 //
-//  Para agregar una ciudad: slug en CITY_SLUGS, bloque en `pages`, ruta en
-//  src/App.jsx, en scripts/prerender.mjs (ES_ONLY_PATHS) y en
+//  Para agregar una página: slug en CITY_SLUGS, bloque en `pages`, ruta en
+//  src/App.jsx, en scripts/prerender.mjs (ROUTE_PATHS y ES_ONLY_PATHS) y en
 //  public/sitemap.xml. La entrada del sitemap debe quedar fuera del bloque
 //  <!-- articles:start --> / <!-- articles:end -->, que reescribe
 //  scripts/sitemap-articles.mjs.
 // ============================================================
+
+import { pricing } from './pricing.js'
 
 export const CITY_SLUGS = [
   'paginas-web-medellin',
@@ -24,7 +27,42 @@ export const CITY_SLUGS = [
   'consultoria-ia-medellin',
   'consultoria-ia-cucuta',
   'consultoria-ia-bucaramanga',
+  'software-a-la-medida',
+  'soporte-y-mantenimiento',
+  'tiendas-online',
 ]
+
+// Los precios "desde" se leen de pricing.js, nunca se escriben a mano.
+function pricingCategory(id) {
+  return pricing.categories.find((category) => category.id === id)
+}
+
+function pricingItem(categoryId, itemId) {
+  return pricingCategory(categoryId)?.items.find((item) => item.id === itemId)
+}
+
+function fromPrice(categoryId, itemId) {
+  const item = pricingItem(categoryId, itemId)
+  return item?.priceFrom ?? item?.setupFrom ?? null
+}
+
+function formatUsd(value) {
+  return value == null ? '' : new Intl.NumberFormat('es-CO').format(value)
+}
+
+// pricing.js no tiene un ítem "software": la referencia "desde" es el sistema
+// publicado más económico (Sistema de reservas), no un precio inventado.
+const SOFTWARE_FROM = fromPrice('servicios-recurrentes', 'booking')
+const STORE_BASIC = pricingItem('tienda-online', 'bagisto-basic')
+const STORE_FULL = pricingItem('tienda-online', 'bagisto-full')
+const STORE_MIGRATION = pricingItem('tienda-online', 'bagisto-migration')
+const MAINTENANCE_PLANS = pricingCategory('sitios-web')?.recurring?.plans || []
+const MAINTENANCE_FROM = MAINTENANCE_PLANS.length
+  ? Math.min(...MAINTENANCE_PLANS.map((plan) => plan.price))
+  : null
+const MAINTENANCE_BASIC = MAINTENANCE_PLANS[0]
+const MAINTENANCE_PRO = MAINTENANCE_PLANS[1]
+const MAINTENANCE_ENTERPRISE = MAINTENANCE_PLANS[2]
 
 function cityArea(name, department) {
   return {
@@ -484,6 +522,388 @@ const pages = {
       ['Bucaramanga', 'Floridablanca', 'Girón', 'Piedecuesta'],
       'Santander',
     ),
+  },
+
+  'software-a-la-medida': {
+    serviceType: 'Desarrollo de software a la medida',
+    audienceType: 'Empresas y pymes de Colombia',
+    seoTitle:
+      'Software a la Medida para Empresas en Colombia — Precio Publicado | EasyPro Digital',
+    seoDescription: `Software a la medida para empresas en Colombia: deja los Excel y centraliza pedidos, inventario y reportes. Precio de referencia desde ${SOFTWARE_FROM} USD, con código y datos tuyos.`,
+    illustration: 'system',
+    eyebrow: 'Para empresas que ya no caben en Excel',
+    title: 'Software a la medida: deja el Excel y ten todo tu negocio en un solo lugar',
+    intro:
+      'Si tu operación vive en varios archivos y nadie sabe en qué va cada pedido, un sistema hecho a tu forma de trabajar te devuelve el control. Empiezas con una versión pequeña que ya resuelve lo urgente, y el código queda a tu nombre.',
+    problemTitle: 'Señales de que tu operación ya no cabe en Excel',
+    problems: [
+      'La información está repartida en varios Excel y cuadernos, y cada área tiene su propia versión de la verdad.',
+      'El programa genérico no se adapta a tu forma de trabajar y terminaste trabajando como el programa quiere.',
+      'Pagas licencias mensuales por funciones que nadie usa, pero te faltan las que sí necesitas.',
+      'Copiar datos de un lado a otro a mano produce errores y te quita horas cada semana.',
+      'Nadie sabe en qué va cada pedido: para responder toca preguntar por WhatsApp o abrir tres archivos.',
+    ],
+    includesTitle: 'Qué incluye tu software a la medida',
+    includes: [
+      'Un sistema hecho a cómo trabajas: primero entendemos tu proceso y después lo construimos, no al revés.',
+      'Usuarios y permisos: cada persona ve y hace solo lo que le corresponde.',
+      'Reportes que salen del mismo sistema, sin volver a armar el Excel.',
+      'Acceso desde el celular y el computador, con la misma información.',
+      'El código y los datos son tuyos, en tu repositorio y tu servidor.',
+      'Empieza con una versión pequeña que ya resuelve lo urgente y crece por fases.',
+    ],
+    demoTitle: 'Mira un sistema real funcionando',
+    demoCopy:
+      'Turnero es mi sistema de turnos virtuales: la empresa configura sus sucursales y servicios, y el cliente sigue su turno desde el celular. Ábrelo y pruébalo. También hice la integración con MIPRES del Ministerio de Salud para el reporte de prescripciones y construí una tienda Bagisto con punto de venta que comparte el inventario entre el local y la tienda en línea.',
+    demoUrl: 'https://turnero.easyprodigital.com/',
+    demoCta: 'Abrir Turnero',
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y me reúno en persona en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan antes de encargar un software',
+    faq: [
+      {
+        q: '¿Cuánto cuesta un software a la medida?',
+        a: `Depende del alcance, pero el precio se cierra por escrito antes de empezar. La referencia publicada más baja para un sistema es ${SOFTWARE_FROM} USD (sistema de reservas); tu primera versión se cotiza según lo que necesites.`,
+      },
+      {
+        q: '¿Cuánto tarda?',
+        a: 'Una primera versión que resuelve lo urgente suele tomar semanas, no meses. El plazo queda en la propuesta; prefiero entregar por fases antes que prometer todo de una vez.',
+      },
+      {
+        q: '¿Puedo empezar con algo pequeño?',
+        a: 'Sí, es lo que recomiendo: una versión que ya resuelve lo urgente, usuarios reales y luego se amplía. Así no pagas por funciones que todavía no necesitas.',
+      },
+      {
+        q: '¿El código y los datos son míos?',
+        a: 'Sí. El código queda en tu repositorio y los datos en tu servidor o tu nube. Si algún día quieres cambiar de proveedor, te llevas todo.',
+      },
+      {
+        q: '¿Se integra con los programas que ya uso?',
+        a: 'Sí, si tienen una forma de conectarse o si los datos se pueden importar. Revisamos tus programas actuales antes de proponer y te digo con honestidad qué se puede y qué no.',
+      },
+      {
+        q: '¿Sirve para mi sector?',
+        a: 'He entregado software para salud, minería, hotelería y comercio. Lo importante no es el sector sino entender tu proceso; si tu caso no es lo mío, te lo digo desde el principio.',
+      },
+      {
+        q: '¿Qué pasa si el local se queda sin internet?',
+        a: 'El sistema funciona por internet, así que necesitas conexión. Si el local se queda sin red, definimos qué pasa con las ventas o los turnos en ese momento antes de construir.',
+      },
+      {
+        q: '¿Qué pasa después de la entrega?',
+        a: 'Te capacito, dejo las indicaciones por escrito y puedes seguir con un plan de soporte mensual. No desaparezco después de entregar.',
+      },
+    ],
+    ctaTitle: '¿Quieres dejar el Excel atrás?',
+    ctaCopy:
+      'Cuéntame cómo trabajas hoy y qué te está costando más. Te digo qué haría en la primera versión y te envío un precio cerrado.',
+    ctaButton: 'Empezar mi sistema',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, quiero un software a la medida para mi negocio. Hoy trabajamos con Excel y ___.',
+    processTitle: 'Cómo construimos tu sistema',
+    process: [
+      {
+        step: '01',
+        title: 'Hablamos del proceso',
+        text: 'Me cuentas cómo trabajas hoy, quién usa la información y qué te está costando más.',
+      },
+      {
+        step: '02',
+        title: 'Lo dibujamos',
+        text: 'Armamos el flujo de un pedido o de una tarea, de principio a fin, y decidimos qué entra en la primera versión.',
+      },
+      {
+        step: '03',
+        title: 'Construyo una versión pequeña',
+        text: 'Lo urgente primero: lo que ya te quita tiempo o te hace perder pedidos. La ves funcionando y la pruebas.',
+      },
+      {
+        step: '04',
+        title: 'La probamos con tu equipo',
+        text: 'Usuarios reales hacen tareas reales. Ajustamos antes de ampliar.',
+      },
+      {
+        step: '05',
+        title: 'Entrega y siguiente fase',
+        text: 'Te capacito, dejo las indicaciones por escrito y decidimos qué agregar después.',
+      },
+    ],
+    pricingNote: `Un software a la medida se cotiza por escrito según el alcance. La referencia publicada más baja para un sistema es ${SOFTWARE_FROM} USD (sistema de reservas); la primera versión de tu software se define contigo.`,
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué lo construyo: Java (Spring Boot) o PHP (Laravel/Symfony) en el servidor, React/TypeScript en la pantalla, MySQL y Docker. Si el proyecto lo necesita, IA con OpenAI, Claude o Gemini.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+
+  'soporte-y-mantenimiento': {
+    serviceType: 'Soporte y mantenimiento de páginas web y software',
+    audienceType: 'Negocios y empresas de Colombia',
+    seoTitle:
+      'Soporte y Mantenimiento de Páginas Web y Software en Colombia | EasyPro Digital',
+    seoDescription: `Soporte y mantenimiento de webs y software en Colombia: copias, actualizaciones, respuesta por WhatsApp en minutos y planes desde ${MAINTENANCE_FROM} USD/mes.`,
+    illustration: 'infra',
+    support: 'normal',
+    eyebrow: 'Para que tu web no se quede sola',
+    title: 'Soporte y mantenimiento: tu web y tu sistema funcionando, y alguien que responde',
+    intro:
+      'Una web caída o un sistema con errores te cuesta clientes. Yo me encargo de las copias, las actualizaciones y los arreglos, y te respondo por WhatsApp. Si la web o el sistema no lo construí yo, primero lo reviso.',
+    problemTitle: 'Cuando nadie se hace cargo de tu web',
+    problems: [
+      'La web se cae y nadie contesta; pasan las horas y sigues sin saber qué pasó.',
+      'Los plugins están desactualizados y eso abre la puerta a un hackeo.',
+      'No hay copias de seguridad, así que un error puede borrar meses de trabajo.',
+      'Un cambio pequeño tarda semanas porque el proveedor no responde.',
+      'El que hizo la web ya no está y nadie tiene las claves.',
+    ],
+    includesTitle: 'Qué incluye el soporte',
+    includes: [
+      'Copias de seguridad automáticas y una forma clara de restaurar la última versión buena.',
+      'Actualizaciones de seguridad de plugins, librerías y servidor.',
+      'Respuesta por WhatsApp en minutos y solución en menos de 24 horas para lo que se puede arreglar a distancia.',
+      'Horas de mejoras cada mes para textos, secciones y ajustes.',
+      'También reviso webs y sistemas que no hice yo: primero una revisión y luego te digo qué necesita.',
+    ],
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y me reúno en persona en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan sobre el mantenimiento',
+    faq: [
+      {
+        q: '¿Cuánto cuesta el mantenimiento?',
+        a: `El plan ${MAINTENANCE_BASIC.name} empieza en ${MAINTENANCE_BASIC.price} USD/mes e incluye ${MAINTENANCE_BASIC.features[0]} de trabajo y copias automáticas. El ${MAINTENANCE_PRO.name} cuesta ${MAINTENANCE_PRO.price} USD/mes con ${MAINTENANCE_PRO.features[0]} y SEO más reportes; el ${MAINTENANCE_ENTERPRISE.name}, ${MAINTENANCE_ENTERPRISE.price} USD/mes con ${MAINTENANCE_ENTERPRISE.features[0]}, prioridad y desarrollo.`,
+      },
+      {
+        q: '¿En cuánto tiempo responden?',
+        a: 'Te respondo por WhatsApp en minutos. Lo que se puede arreglar a distancia queda resuelto en menos de 24 horas; si hace falta una visita, coordinamos el día.',
+      },
+      {
+        q: '¿Trabajas con webs que no hiciste tú?',
+        a: 'Sí. Primero hago una revisión para ver cómo está, qué riesgo tiene y qué falta. Después te propongo el plan o el arreglo, sin compromiso.',
+      },
+      {
+        q: '¿Qué pasa si mi web se cae?',
+        a: 'Me escribes con una captura o el enlace. Reviso la causa, restauro la última copia buena si hace falta y te cuento qué pasó y cómo evitar que se repita.',
+      },
+      {
+        q: '¿Las copias de seguridad son automáticas?',
+        a: 'Sí, quedan programadas. También probamos que se puedan restaurar: una copia que nunca se probó no sirve.',
+      },
+      {
+        q: '¿Incluye cambios de contenido?',
+        a: 'Sí, cada plan tiene horas mensuales para textos, fotos, secciones y ajustes. Si es un proyecto nuevo, se cotiza aparte por escrito.',
+      },
+      {
+        q: '¿Puedo cancelar cuando quiera?',
+        a: 'Sí, es mensual. Al cancelar te dejo las claves, las copias y todo a tu nombre para que puedas seguir con otro proveedor.',
+      },
+      {
+        q: '¿También cuidas un software a la medida?',
+        a: 'Sí. Reviso el servidor, las actualizaciones y los errores, y hago los ajustes que vayan saliendo. Si el sistema lo construí yo, con más razón.',
+      },
+    ],
+    ctaTitle: '¿Quieres que alguien responda por tu web?',
+    ctaCopy:
+      'Cuéntame qué está fallando o qué cambio necesitas. Te respondo con lo que veo y, si no la construí yo, te digo primero qué hay que revisar.',
+    ctaButton: 'Pedir una revisión',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, necesito soporte para mi página web o mi sistema. Lo que pasa es ___.',
+    processTitle: 'Cómo funciona el soporte',
+    process: [
+      {
+        step: '01',
+        title: 'Me escribes',
+        text: 'Cuéntame qué pasa, con una captura o el enlace. Te respondo por WhatsApp en minutos.',
+      },
+      {
+        step: '02',
+        title: 'Reviso',
+        text: 'Miro la web, el servidor y las copias. Si no la construí yo, esta revisión inicial es la base de la propuesta.',
+      },
+      {
+        step: '03',
+        title: 'Te propongo',
+        text: 'Te digo qué necesita: una actualización, una restauración, un cambio o un plan mensual.',
+      },
+      {
+        step: '04',
+        title: 'Lo dejo funcionando',
+        text: 'Arreglo lo urgente en menos de 24 horas si se puede hacer a distancia; si necesita visita, la coordinamos.',
+      },
+      {
+        step: '05',
+        title: 'Seguimos',
+        text: 'Cada mes tienes horas para mejoras y un resumen claro de lo que se hizo.',
+      },
+    ],
+    pricingNote: `El mantenimiento empieza en ${MAINTENANCE_FROM} USD/mes. Abajo están los planes con las horas y lo que incluye cada uno; si tu web o tu sistema necesita otra cosa, se cotiza por escrito.`,
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué lo construyo: Docker y copias de seguridad en el servidor, actualizaciones de PHP/WordPress o React según lo que ya tengas, y revisión de logs y rendimiento.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+
+  'tiendas-online': {
+    serviceType: 'Diseño y desarrollo de tiendas online',
+    audienceType: 'Comercios y marcas que quieren vender en línea en Colombia',
+    seoTitle:
+      'Diseño de Tiendas Online en Colombia con Pagos PSE y Wompi | EasyPro Digital',
+    seoDescription: `Tiendas online en Colombia con pagos PSE, Wompi, ePayco y PayU, envíos, inventario y punto de venta. Precio desde ${STORE_BASIC.priceFrom} USD.`,
+    illustration: 'store',
+    storeCompare: true,
+    eyebrow: 'Para vender sin depender del horario del local',
+    title: 'Tiendas online: muestra tus productos a más gente y vende aunque estés cerrado',
+    intro:
+      'Tu catálogo puede estar abierto cuando el local está cerrado. Una tienda en línea con pagos colombianos y el mismo inventario del punto de venta te deja vender a cualquier hora y atender mejor.',
+    problemTitle: 'Lo que frena tus ventas hoy',
+    problems: [
+      'Mandas fotos y precios uno por uno por WhatsApp y se te va el día respondiendo lo mismo.',
+      'Pierdes ventas de noche y los fines de semana porque no hay dónde comprar.',
+      'El inventario está desordenado entre el local y las redes, y terminas vendiendo lo que no tienes.',
+      'Las plataformas te cobran una comisión mensual fija, aunque vendas poco.',
+    ],
+    includesTitle: 'Qué incluye tu tienda en línea',
+    includes: [
+      'Catálogo con fotos, precios, variantes y stock.',
+      'Pagos con pasarelas colombianas (PSE, Wompi, ePayco, PayU) y envíos.',
+      'Panel para subir productos, cambiar precios y ver pedidos sin depender de nadie.',
+      'Punto de venta para el local con el mismo inventario de la tienda (Bagisto).',
+      'Diseño a tu marca, rápido y claro en el celular.',
+      'Capacitación para que tu equipo administre la tienda.',
+    ],
+    demoTitle: 'Mira una tienda Bagisto con punto de venta',
+    demoCopy:
+      'Esta es mi tienda de demostración sobre Bagisto: catálogo, pagos y pedidos, más un punto de venta que usa el mismo inventario. Ábrela y mira cómo se administra.',
+    demoUrl: 'https://store.easyprodigital.com/',
+    demoCta: 'Abrir la tienda demo',
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y me reúno en persona en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan antes de abrir una tienda',
+    faq: [
+      {
+        q: '¿Cuánto cuesta una tienda online?',
+        a: `La tienda básica empieza en ${formatUsd(STORE_BASIC.priceFrom)} USD, con catálogo, tema a tu marca, una pasarela y capacitación. La completa cuesta ${formatUsd(STORE_FULL.priceFrom)} USD y la migración desde otra plataforma ${formatUsd(STORE_MIGRATION.priceFrom)} USD. El precio final se cierra por escrito según tu catálogo y tus pagos.`,
+      },
+      {
+        q: '¿Puedo cobrar con PSE, Wompi, ePayco o PayU?',
+        a: 'Sí. Se integra la pasarela que tengas o te ayudo a elegir. Las condiciones y comisiones son de tu cuenta con la pasarela, no las invento ni las escondo.',
+      },
+      {
+        q: '¿La tienda y el local comparten inventario?',
+        a: 'Sí, con el punto de venta de Bagisto: una venta en el local descuenta el mismo stock que ve la tienda en línea.',
+      },
+      {
+        q: '¿Cuánto tarda?',
+        a: `La básica suele estar en ${STORE_BASIC.delivery} desde que tengo los productos y las fotos; la completa, en ${STORE_FULL.delivery}. El plazo queda por escrito antes de empezar.`,
+      },
+      {
+        q: '¿Puedo subir productos yo?',
+        a: 'Sí. Te dejo el panel configurado y te capacito para que subas productos, cambies precios y veas pedidos sin depender de mí.',
+      },
+      {
+        q: '¿Qué pasa con los envíos?',
+        a: 'Se configuran las zonas, los costos y las transportadoras que uses. Si vendes fuera de Colombia, se revisa caso por caso.',
+      },
+      {
+        q: '¿Necesito pagar mensualidad a la plataforma?',
+        a: 'Bagisto es código abierto y no cobra mensualidad de plataforma. Pagas el desarrollo y el hosting; la pasarela cobra lo suyo por transacción.',
+      },
+      {
+        q: '¿Puedo migrar mi tienda actual?',
+        a: 'Sí, si estás en Shopify, WooCommerce o Wix. Se migran productos, clientes y pedidos, y se rediseña el tema a tu marca.',
+      },
+    ],
+    ctaTitle: '¿Quieres vender cuando el local está cerrado?',
+    ctaCopy:
+      'Cuéntame qué vendes, cuántos productos tienes y cómo cobras hoy. Te digo qué tienda te conviene y te envío un precio cerrado.',
+    ctaButton: 'Empezar mi tienda',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, quiero una tienda online para mi negocio. Vendo ___ y hoy cobro por ___.',
+    processTitle: 'Cómo montamos tu tienda',
+    process: [
+      {
+        step: '01',
+        title: 'Revisamos tu catálogo',
+        text: 'Vemos cuántos productos tienes, cómo los tienes hoy y qué pasa con el inventario del local.',
+      },
+      {
+        step: '02',
+        title: 'Elegimos pagos y envíos',
+        text: 'Definimos qué pasarela usas y cómo calculas los envíos.',
+      },
+      {
+        step: '03',
+        title: 'Montamos la tienda',
+        text: 'Diseño a tu marca, productos cargados y punto de venta conectado al mismo inventario.',
+      },
+      {
+        step: '04',
+        title: 'Probamos una compra completa',
+        text: 'Del producto al pago y a la entrega, con tus medios reales.',
+      },
+      {
+        step: '05',
+        title: 'Te capacito',
+        text: 'Tu equipo aprende a subir productos, cambiar precios y gestionar pedidos.',
+      },
+    ],
+    pricingNote: `Las tiendas online empiezan en ${formatUsd(STORE_BASIC.priceFrom)} USD. La tienda completa cuesta ${formatUsd(STORE_FULL.priceFrom)} USD y la migración desde otra plataforma ${formatUsd(STORE_MIGRATION.priceFrom)} USD; el precio final se cierra por escrito según tu catálogo y tus pagos.`,
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué lo construyo: Bagisto sobre Laravel y MySQL, tema en Tailwind, pagos con Wompi, ePayco, PSE o PayU, y Docker para el despliegue.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
   },
 }
 

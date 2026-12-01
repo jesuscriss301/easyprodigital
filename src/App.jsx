@@ -80,6 +80,9 @@ function RouteChildren() {
       <Route path="consultoria-ia-medellin" element={<CityPage slug="consultoria-ia-medellin" />} />
       <Route path="consultoria-ia-cucuta" element={<CityPage slug="consultoria-ia-cucuta" />} />
       <Route path="consultoria-ia-bucaramanga" element={<CityPage slug="consultoria-ia-bucaramanga" />} />
+      <Route path="software-a-la-medida" element={<CityPage slug="software-a-la-medida" />} />
+      <Route path="soporte-y-mantenimiento" element={<CityPage slug="soporte-y-mantenimiento" />} />
+      <Route path="tiendas-online" element={<CityPage slug="tiendas-online" />} />
       <Route path="portfolio" element={<Portfolio />} />
       <Route path="blog" element={<Blog />} />
       <Route path="blog/:slug" element={<Article />} />

@@ -281,6 +281,9 @@ export function Footer() {
           <Link to={href('/services/')}>{t.footer.services}</Link>
           {lang === 'es' && (
             <>
+              <Link to={href('/software-a-la-medida/')}>Software a la medida</Link>
+              <Link to={href('/tiendas-online/')}>Tiendas online</Link>
+              <Link to={href('/soporte-y-mantenimiento/')}>Soporte y mantenimiento</Link>
               <Link to={href('/paginas-web-medellin/')}>Páginas web en Medellín</Link>
               <Link to={href('/consultoria-ia/')}>
                 Consultoría IA: Medellín, Cúcuta, Bucaramanga

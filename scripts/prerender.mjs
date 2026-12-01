@@ -45,12 +45,16 @@ const ROUTE_PATHS = [
   'services/seo-services',
   'services/digital-marketing',
   'services/ai-integrations',
-  // Páginas por ciudad: existen solo en español (ver ES_ONLY_PATHS).
+  // Páginas de ciudad y servicios locales: existen solo en español
+  // (ver ES_ONLY_PATHS).
   'paginas-web-medellin',
   'consultoria-ia',
   'consultoria-ia-medellin',
   'consultoria-ia-cucuta',
   'consultoria-ia-bucaramanga',
+  'software-a-la-medida',
+  'soporte-y-mantenimiento',
+  'tiendas-online',
   'pricing',
   'portfolio',
   'blog',
@@ -71,6 +75,9 @@ const ES_ONLY_PATHS = [
   'consultoria-ia-medellin',
   'consultoria-ia-cucuta',
   'consultoria-ia-bucaramanga',
+  'software-a-la-medida',
+  'soporte-y-mantenimiento',
+  'tiendas-online',
 ]
 
 // Un artículo = una ruta, pero solo en los idiomas en los que existe: los
