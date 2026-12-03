@@ -53,7 +53,7 @@ export default function PingPongPage() {
           ? 'Proposition de refonte du site du Ping Pong Club, bar à Montréal : menu complet, réservations de groupe et corporatif, contact. Maquette Easy Pro Digital.'
           : 'A proposed redesign for Ping Pong Club, a bar in Montréal: full menu, group and corporate bookings, contact. Mockup by Easy Pro Digital.'}
         path="/ping-pong-club/"
-        robots="noindex, nofollow"
+        robots="index, follow"
       />
 
       {effects && <PaddleCursor color={THEME.primary} />}

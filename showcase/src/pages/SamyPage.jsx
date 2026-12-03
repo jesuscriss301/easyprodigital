@@ -67,7 +67,7 @@ export default function SamyPage() {
         title="Samy Hilos — hilos e hilazas en Bogotá | Maqueta Easy Pro Digital"
         description="Propuesta de web para Samy Hilos (Variedades y Detalles Samy): hilos para confección, hilo de bordado ZEUS, metalizados e hilazas al detal y por mayor en Bogotá, con envíos nacionales. Maqueta de Easy Pro Digital."
         path="/samy-hilos/"
-        robots="noindex, nofollow"
+        robots="index, follow"
       />
       <a href="#contenido" className="sh-skip">Saltar al contenido</a>
 

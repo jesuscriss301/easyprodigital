@@ -13,7 +13,7 @@ export default {
   seo: {
     ...base.seo,
     title: 'Website Design for Medical Aesthetics & Medspas — Midnight Blush Style (Example) | Easy Pro Digital',
-    robots: 'noindex, nofollow', // avoid duplicate-content with the indexed base demo
+    robots: 'index, follow',
   },
 
   theme: {

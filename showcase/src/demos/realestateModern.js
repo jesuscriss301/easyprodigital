@@ -10,7 +10,7 @@ export default {
   seo: {
     ...base.seo,
     title: 'Website Design for Real Estate Agents — Modern Style (Example) | Easy Pro Digital',
-    robots: 'noindex, nofollow', // avoid duplicate-content with the indexed base demo
+    robots: 'index, follow',
   },
 
   theme: {

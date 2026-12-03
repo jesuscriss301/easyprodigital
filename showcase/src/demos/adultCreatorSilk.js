@@ -10,7 +10,7 @@ export default {
   seo: {
     ...base.seo,
     title: 'Bio-Link Page Design for Adult Content Creators 18+ — Champagne Silk Style (Example) | Easy Pro Digital',
-    robots: 'noindex, nofollow', // avoid duplicate-content with the indexed base demo
+    robots: 'index, follow',
   },
 
   theme: {

@@ -56,7 +56,7 @@ export default function GemaPage() {
         title="La Gema Más Preciosa — esmeraldas naturales de Muzo | Maqueta Easy Pro Digital"
         description="Joyas en oro con esmeraldas naturales de Muzo, Boyacá: anillos, dijes, topos y sets; maqueta de Easy Pro Digital."
         path="/la-gema-muzo/"
-        robots="noindex, nofollow"
+        robots="index, follow"
       />
       <a href="#contenido" className="gm-skip">Saltar al contenido</a>
 

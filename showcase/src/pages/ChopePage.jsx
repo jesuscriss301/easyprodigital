@@ -116,7 +116,7 @@ export default function ChopePage({ styleSlug = 'nuit' }) {
             : 'A proposed redesign for La Chope Gobeline, a medieval tavern in Québec City: menus, atmosphere, group tables and booking. Mockup by Easy Pro Digital.'
         }
         path={`/${styleSlug === 'nuit' ? 'chope-gobeline' : `chope-gobeline-${styleSlug}`}/`}
-        robots="noindex, nofollow"
+        robots="index, follow"
       />
 
       <TavernFrame />

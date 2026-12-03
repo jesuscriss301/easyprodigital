@@ -56,7 +56,7 @@ export default function CopieBgrPage() {
           ? 'Proposition de refonte du site de Copie BGR, imprimerie à Montréal depuis 1994 : impression numérique et grand format, finition, plans, et version anglaise incluse. Maquette Easy Pro Digital.'
           : 'A proposed redesign for Copie BGR, a Montréal print shop since 1994: digital and large-format printing, finishing, plans, and the English version included. Mockup by Easy Pro Digital.'}
         path="/copie-bgr/"
-        robots="noindex, nofollow"
+        robots="index, follow"
       />
 
       {webgl && <InkCursor colors={[THEME.cyan, THEME.magenta, THEME.yellow, THEME.primary]} />}

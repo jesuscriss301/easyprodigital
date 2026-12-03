@@ -10,7 +10,7 @@ export default {
   seo: {
     ...base.seo,
     title: 'Website Design for YouTubers & Content Creators — Stream Purple Style (Example) | Easy Pro Digital',
-    robots: 'noindex, nofollow', // avoid duplicate-content with the indexed base demo
+    robots: 'index, follow',
   },
 
   theme: {

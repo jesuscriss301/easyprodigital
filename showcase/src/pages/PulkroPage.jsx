@@ -66,7 +66,7 @@ export default function PulkroPage() {
         title="Pulkro Express — lavado de tenis en Belén, Medellín | Maqueta Easy Pro Digital"
         description="Propuesta de web para Pulkro Express: lavado y desinfección de tenis en Belén, Medellín, con entrega en 24 horas y recogida a domicilio. Maqueta de Easy Pro Digital."
         path="/pulkro-express/"
-        robots="noindex, nofollow"
+        robots="index, follow"
       />
       <a href="#contenido" className="pk-skip">Saltar al contenido</a>
 

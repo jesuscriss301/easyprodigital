@@ -8,7 +8,7 @@
 3. Si es una **demo de nicho** (atrae tráfico de ese rubro): `kind: 'nicho'`,
    `seo.robots: 'index, follow'`.
    Si es una **demo para un prospecto concreto**: `kind: 'prospecto'`,
-   `seo.robots: 'noindex, nofollow'` — no debe indexarse.
+   `seo.robots: 'index, follow'` (decisión actual: las demos se indexan).
 4. Elige variantes según el rubro:
    - `hero.variant`: `'split'` (visual al lado, versátil) o `'centered'`
      (fondo a todo lo ancho, más dramático — bien para restaurantes, hoteles,
@@ -83,7 +83,7 @@
     heredan automáticamente vía `...base`. Regístralos en `demos/index.js`
     dentro de `styleOnlyVariants` (no en `demos`, para no duplicar la
     tarjeta en la home) y márcalos `kind: 'prospecto'` + `seo.robots:
-    'noindex, nofollow'` para no indexar contenido duplicado.
+    'index, follow'` (se indexan igual; antes llevaban noindex).
 11. Registra la demo en `src/demos/index.js`:
     ```js
     import restaurantes from './restaurantes.js'
