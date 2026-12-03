@@ -14,6 +14,9 @@
 - [Software a la medida](https://easyprodigital.com/es/software-a-la-medida/) (solo en español): deja el Excel y centraliza pedidos, inventario, usuarios y reportes en un sistema hecho a tu proceso.
 - [Soporte y mantenimiento](https://easyprodigital.com/es/soporte-y-mantenimiento/) (solo en español): copias de seguridad, actualizaciones, respuesta por WhatsApp en minutos y planes mensuales.
 - [Tiendas online](https://easyprodigital.com/es/tiendas-online/) (solo en español): catálogo, pagos PSE/Wompi/ePayco/PayU, envíos y punto de venta Bagisto con el mismo inventario.
+- [Integración de sistemas](https://easyprodigital.com/es/integracion-de-sistemas/) (solo en español): conecta tienda, facturación, CRM, WhatsApp y pasarelas de pago; integra XML/JSON y automatiza con n8n.
+- [Agentes de IA para empresas](https://easyprodigital.com/es/agentes-de-ia-para-empresas/) (solo en español): asistentes que responden con tus documentos, atienden por WhatsApp o tu web y hacen tareas como agendar o cotizar.
+- [CRM con WhatsApp](https://easyprodigital.com/es/crm-whatsapp/) (solo en español): una bandeja para todas las conversaciones, etapas, seguimiento automático y reportes de ventas.
 - [Consultoría de IA, servidores y equipos](https://easyprodigital.com/es/consultoria-ia/) (solo en español): IA con documentos de la empresa, servidores, equipos y redes de 10 Gb.
 - [Uchuva, asistente de WhatsApp con IA](https://uchuva.easyprodigital.com/) · [Uchuva (English)](https://uchuva.easyprodigital.com/en/): asistente que responde con la información del negocio.
 

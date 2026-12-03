@@ -4,8 +4,9 @@
 //  Se pintan con NicheLanding (src/pages/pages.jsx) a través de CityPage.
 //  A diferencia de las páginas de nicho, aquí sí tiene sentido una página por
 //  ciudad: hay trabajo presencial en Medellín, Cúcuta y Bucaramanga. Las
-//  landings de servicio con foco local (software, soporte y tiendas) viven en
-//  este mismo archivo para compartir el patrón y la lista de rutas ES_ONLY.
+//  landings de servicio con foco local (software, soporte, tiendas,
+//  integraciones, agentes de IA y CRM) viven en este mismo archivo para
+//  compartir el patrón y la lista de rutas ES_ONLY.
 //
 //  Reglas de contenido:
 //  - Nada de cifras inventadas (clientes, porcentajes, años de experiencia).
@@ -30,6 +31,9 @@ export const CITY_SLUGS = [
   'software-a-la-medida',
   'soporte-y-mantenimiento',
   'tiendas-online',
+  'integracion-de-sistemas',
+  'agentes-de-ia-para-empresas',
+  'crm-whatsapp',
 ]
 
 // Los precios "desde" se leen de pricing.js, nunca se escriben a mano.
@@ -53,6 +57,7 @@ function formatUsd(value) {
 // pricing.js no tiene un ítem "software": la referencia "desde" es el sistema
 // publicado más económico (Sistema de reservas), no un precio inventado.
 const SOFTWARE_FROM = fromPrice('servicios-recurrentes', 'booking')
+const N8N_FROM = fromPrice('servicios-recurrentes', 'n8n')
 const STORE_BASIC = pricingItem('tienda-online', 'bagisto-basic')
 const STORE_FULL = pricingItem('tienda-online', 'bagisto-full')
 const STORE_MIGRATION = pricingItem('tienda-online', 'bagisto-migration')
@@ -897,6 +902,393 @@ const pages = {
     pricingCta: 'Ver precios',
     builtWith:
       'Con qué lo construyo: Bagisto sobre Laravel y MySQL, tema en Tailwind, pagos con Wompi, ePayco, PSE o PayU, y Docker para el despliegue.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+
+  'integracion-de-sistemas': {
+    serviceType: 'Integración de sistemas y APIs',
+    audienceType: 'Empresas y pymes de Colombia',
+    seoTitle:
+      'Integración de Sistemas y APIs para Empresas en Colombia | EasyPro Digital',
+    seoDescription:
+      'Integración de sistemas y APIs para empresas en Colombia: conecta tu tienda, facturación, CRM, WhatsApp y pagos, y deja de pasar datos a mano.',
+    illustration: 'system',
+    eyebrow: 'Para dejar de pasar datos a mano',
+    title: 'Que tus sistemas se hablen entre sí y dejes de pasar datos a mano',
+    intro:
+      'Cuando un dato toca escribirlo dos veces, alguien lo va a escribir mal. Conecto tus herramientas para que la información pase sola de un sistema a otro, con menos errores y sin depender de una persona.',
+    problemTitle: 'Señales de que tus sistemas no se hablan',
+    problems: [
+      'Copias datos de un programa a otro y lo haces varias veces al día.',
+      'Digitas a mano y aparecen errores que después toca buscar y corregir.',
+      'Los pedidos llegan por WhatsApp y hay que pasarlos al sistema uno por uno.',
+      'La facturación no se conecta con ventas, así que la misma información se repite.',
+      'Los reportes se arman a mano en Excel y cada área tiene su propia versión.',
+    ],
+    includesTitle: 'Qué incluye tu integración',
+    includes: [
+      'Conecto tu tienda, tu sistema de facturación, tu CRM, WhatsApp y tus pasarelas de pago (los medios con los que cobras en línea: Wompi, ePayco, PSE).',
+      'Integraciones con entidades y servicios externos. Por ejemplo, la integración con MIPRES del Ministerio de Salud para el reporte de prescripciones y el control de dispensación.',
+      'Intercambio de archivos XML o JSON: cada sistema entrega y recibe los datos en el formato que ya usa.',
+      'Automatizaciones que mueven datos solas, con n8n, para que nadie tenga que copiar y pegar.',
+      'Avisos cuando algo falla: si un dato no llega o una conexión se cae, te enteras a tiempo.',
+      'Pruebas con datos reales y documentación de qué se conectó y cómo se mantiene.',
+    ],
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y me reúno en persona en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan antes de integrar',
+    faq: [
+      {
+        q: '¿Qué sistemas se pueden conectar?',
+        a: 'Casi cualquier sistema que tenga una forma de intercambiar datos: una API (una puerta para que dos programas se pidan datos), una base de datos o archivos XML o JSON. Eso incluye tiendas, facturación, CRM, WhatsApp, pasarelas de pago y servicios externos. Si un sistema no permite conectarse, te lo digo antes de empezar.',
+      },
+      {
+        q: '¿Necesito cambiar mis programas actuales?',
+        a: 'No. La idea es conectar lo que ya usas, no reemplazarlo. Si un programa no tiene forma de conectarse o ya está obsoleto, te propongo la salida más simple y te explico por qué.',
+      },
+      {
+        q: '¿Qué pasa si un sistema se cae?',
+        a: 'La integración se diseña para que los demás sistemas sigan funcionando. Si uno se cae, guardo lo pendiente y lo reintento cuando vuelva. También configuro avisos para que te enteres y no lo descubras por un cliente.',
+      },
+      {
+        q: '¿Mis datos están seguros?',
+        a: 'Se usan credenciales con los permisos mínimos, conexiones cifradas y solo los datos que hacen falta. La información sigue en tus sistemas; yo no me quedo con una copia. Las claves quedan en tus cuentas.',
+      },
+      {
+        q: '¿Cuánto cuesta?',
+        a: `Depende de cuántos sistemas haya que conectar y de lo que haga falta. El precio se cierra por escrito antes de empezar, con una propuesta a precio fijo. Las automatizaciones con n8n tienen referencia publicada desde ${N8N_FROM} USD por flujo.`,
+      },
+      {
+        q: '¿Cuánto tarda?',
+        a: 'Depende del número de sistemas y de la facilidad para conectarlos. La propuesta incluye el plazo y se entrega por partes, para que veas resultados antes de terminar.',
+      },
+      {
+        q: '¿Pueden conectar con la DIAN o facturación electrónica?',
+        a: 'Sí. Se integra con el proveedor de facturación electrónica que uses. La conexión con la DIAN la hace ese proveedor; yo conecto tus ventas, tus clientes y tus pagos con él para que no vuelvas a digitar la misma información.',
+      },
+      {
+        q: '¿Qué soporte tengo después?',
+        a: 'Te respondo por WhatsApp en minutos y lo que se puede arreglar a distancia queda resuelto en menos de 24 horas. Después de la entrega puedes seguir con el plan de soporte y mantenimiento, con avisos y revisiones.',
+      },
+    ],
+    ctaTitle: '¿Quieres que tus sistemas trabajen juntos?',
+    ctaCopy:
+      'Cuéntame qué programas usas y en qué paso se te va más tiempo. Te digo qué se puede conectar y te envío una propuesta a precio fijo.',
+    ctaButton: 'Revisar mi integración',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, quiero integrar mis sistemas. Hoy uso ___ y paso datos a mano entre ___.',
+    processTitle: 'Cómo hacemos la integración',
+    process: [
+      {
+        step: '01',
+        title: 'Revisamos qué usas',
+        text: 'Hacemos la lista de programas, quién los usa y por dónde se pasan los datos hoy.',
+      },
+      {
+        step: '02',
+        title: 'Definimos qué se mueve',
+        text: 'Decidimos qué dato va de un sistema a otro, cuándo y cuál manda.',
+      },
+      {
+        step: '03',
+        title: 'Conectamos lo urgente',
+        text: 'Empiezo por el paso que más tiempo te quita y lo pruebo con datos reales.',
+      },
+      {
+        step: '04',
+        title: 'Probamos los errores',
+        text: 'Reviso qué pasa si un sistema no responde o si un dato llega incompleto.',
+      },
+      {
+        step: '05',
+        title: 'Entrega y avisos',
+        text: 'Queda documentado y con alertas para que no dependas de revisar todo a mano.',
+      },
+    ],
+    pricingNote: `Cada integración se cotiza por escrito según el alcance, con una propuesta a precio fijo antes de empezar. Las automatizaciones con n8n tienen referencia publicada desde ${N8N_FROM} USD por flujo; el valor final depende de cuántos sistemas haya que conectar.`,
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué lo construyo: APIs REST (la forma en que dos programas se piden datos), webhooks (avisos automáticos entre sistemas), n8n, Java (Spring Boot) o PHP (Laravel/Symfony), MySQL y Docker. Si un sistema no tiene API, reviso si se puede conectar por base de datos o por archivos XML o JSON.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+
+  'agentes-de-ia-para-empresas': {
+    serviceType: 'Agentes de IA para empresas',
+    audienceType: 'Empresas y pymes de Colombia',
+    seoTitle:
+      'Agentes de IA para Empresas en Colombia: Atienden, Buscan y Responden | EasyPro Digital',
+    seoDescription:
+      'Agentes de IA para empresas en Colombia: responden con tus documentos, atienden por WhatsApp o tu web y hacen tareas como agendar o cotizar.',
+    illustration: 'ai',
+    eyebrow: 'Para que tu equipo deje de repetirse',
+    title: 'Un agente de IA que atiende, busca y responde por tu equipo',
+    intro:
+      'Un agente de IA no es solo un chat que responde. Es un asistente que busca en tus documentos, consulta tus sistemas y hace tareas como agendar, cotizar o registrar un pedido. Tú decides hasta dónde llega y cuándo pasa la conversación a una persona.',
+    problemTitle: 'Lo que se repite todos los días',
+    problems: [
+      'El equipo responde lo mismo todo el día: horarios, precios, servicios y cómo comprar.',
+      'La información está regada en documentos, correos y carpetas, y cada persona responde distinto.',
+      'Los clientes escriben fuera de horario y se pierden porque nadie alcanza a contestar.',
+      'Da miedo que la IA invente una respuesta y deje mal al negocio.',
+      'Da miedo entregar los datos de la empresa a una herramienta que no controlas.',
+    ],
+    includesTitle: 'Qué incluye tu agente de IA',
+    includes: [
+      'Un agente que responde con los documentos de tu empresa. Eso es RAG: primero busca en tus archivos y después contesta con lo que encontró, no de memoria.',
+      'Conectado a WhatsApp, a tu web o a tus sistemas, para atender donde ya están tus clientes.',
+      'Acciones: agendar una cita, armar una cotización, registrar un pedido y pasar la conversación a una persona.',
+      'Límites claros para que no invente: responde solo con lo que está en tus documentos y, si no lo sabe, pasa a un humano.',
+      'Opción de IA en tu propio servidor: los documentos y las conversaciones no salen de tu red.',
+      'Medición de qué preguntan los clientes: las preguntas repetidas te dicen qué falta en tu web o en tus procesos.',
+    ],
+    demoTitle: 'Mira un agente de IA funcionando',
+    demoCopy:
+      'Uchuva es el asistente de WhatsApp de EasyPro: responde con la información del negocio (horarios, servicios, precios y preguntas frecuentes) y pasa la conversación a una persona cuando no sabe algo. Ábrelo y pruébalo.',
+    demoUrl: 'https://uchuva.easyprodigital.com/',
+    demoCta: 'Abrir el asistente',
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y me reúno en persona en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan antes de usar IA',
+    faq: [
+      {
+        q: '¿Qué diferencia hay entre un chatbot y un agente de IA?',
+        a: 'Un chatbot sigue un menú de opciones. Un agente entiende la pregunta, busca en tus documentos y tus sistemas, y hace tareas como agendar o registrar un pedido. Si no sabe algo, pasa la conversación a una persona.',
+      },
+      {
+        q: '¿La IA se inventa cosas?',
+        a: 'Puede pasar si se le deja responder de memoria. Por eso la limito a tus documentos: si la respuesta no está ahí, no la responde y pasa a un humano. También revisamos juntos las preguntas difíciles antes de publicarlo.',
+      },
+      {
+        q: '¿Dónde quedan mis datos?',
+        a: 'En tus cuentas y tus servidores. Si eliges IA en tu propio servidor, los documentos y las conversaciones no salen de tu red. Con modelos en la nube, revisamos las condiciones del proveedor antes de contratar.',
+      },
+      {
+        q: '¿Cuánto cuesta?',
+        a: 'La consultoría empieza en $400.000 COP e incluye la toma de requerimientos (presencial en Medellín o por videollamada) y un informe con el plan. La implementación se cotiza según el alcance, con propuesta a precio fijo por escrito antes de empezar.',
+      },
+      {
+        q: '¿Necesito comprar servidores?',
+        a: 'No siempre. Se puede empezar con modelos en la nube y pasar a un servidor propio cuando el uso o la privacidad lo justifiquen. En la consultoría revisamos qué necesitas de verdad y qué no.',
+      },
+      {
+        q: '¿Cuánto tarda?',
+        a: 'Depende de cuántos documentos haya que ordenar y de cuántos sistemas haya que conectar. La primera versión se entrega por fases y el plazo queda por escrito en la propuesta.',
+      },
+      {
+        q: '¿Lo puedo probar antes?',
+        a: 'Sí. Uchuva está en línea para que lo pruebes, y también podemos hacer una prueba pequeña con tus propios documentos antes de decidir.',
+      },
+      {
+        q: '¿Qué soporte hay?',
+        a: 'Te respondo por WhatsApp en minutos y lo que se puede arreglar a distancia queda resuelto en menos de 24 horas. Puedes seguir con un plan de soporte para ajustar respuestas y revisar cómo se está usando.',
+      },
+    ],
+    ctaTitle: '¿Quieres que la IA atienda lo repetido?',
+    ctaCopy:
+      'Cuéntame qué preguntas repite tu equipo y qué información tienes. Te propongo un agente pequeño, con límites claros, y te envío el precio por escrito.',
+    ctaButton: 'Probar un agente',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, quiero un agente de IA para mi empresa. Responde sobre ___ y atiende por ___.',
+    processTitle: 'Cómo montamos tu agente',
+    process: [
+      {
+        step: '01',
+        title: 'Revisamos las preguntas',
+        text: 'Leo las conversaciones y las dudas que más repite tu equipo.',
+      },
+      {
+        step: '02',
+        title: 'Ordenamos la información',
+        text: 'Dejamos claros los documentos que el agente puede usar y los que no.',
+      },
+      {
+        step: '03',
+        title: 'Construimos el agente',
+        text: 'Conecto los documentos, el canal y las acciones que necesitas.',
+      },
+      {
+        step: '04',
+        title: 'Probamos con casos reales',
+        text: 'Hacemos preguntas difíciles y revisamos cuándo debe pasar a una persona.',
+      },
+      {
+        step: '05',
+        title: 'Medimos y ajustamos',
+        text: 'Te muestro qué preguntan y ajustamos las respuestas con lo que falta.',
+      },
+    ],
+    pricingNote:
+      'La consultoría empieza en $400.000 COP e incluye la toma de requerimientos (presencial en Medellín o por videollamada) y un informe con el plan. La implementación de un agente se cotiza por escrito según el alcance, con propuesta a precio fijo antes de empezar.',
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué lo construyo: APIs de OpenAI, Claude o Gemini; modelos abiertos como DeepSeek o Qwen en tu servidor; RAG con una base de datos que busca en tus documentos; WhatsApp Business API; n8n y Python.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+
+  'crm-whatsapp': {
+    serviceType: 'CRM con WhatsApp para pymes',
+    audienceType: 'Pymes y equipos de venta en Colombia',
+    seoTitle:
+      'CRM con WhatsApp para Pymes: Ningún Cliente sin Seguimiento | EasyPro Digital',
+    seoDescription:
+      'CRM con WhatsApp para pymes: todas las conversaciones en una bandeja, etapas, recordatorios y seguimiento automático. Ningún cliente se queda sin respuesta.',
+    illustration: 'funnel',
+    eyebrow: 'Para que ninguna conversación se pierda',
+    title: 'Todos tus clientes de WhatsApp en un solo lugar, con seguimiento automático',
+    intro:
+      'Si atiendes por WhatsApp con varios celulares, tarde o temprano una conversación se pierde. Un CRM (la ficha de cada cliente con su historial) con WhatsApp junta todo en una bandeja, ordena a cada cliente por etapa y te recuerda a quién hay que escribirle. Sin depender de la memoria de cada asesor.',
+    problemTitle: 'Cuando el WhatsApp del negocio se vuelve un desorden',
+    problems: [
+      'Las conversaciones se pierden entre varios celulares y nadie sabe quién atendió a quién.',
+      'No saber quién está pendiente de respuesta y quién ya fue atendido.',
+      'Las cotizaciones quedan enviadas y nadie las sigue hasta cerrar la venta.',
+      'Los clientes compran una vez y no vuelven porque nadie les escribió después.',
+      'No saber de dónde vienen las ventas ni qué conversaciones terminan en pedido.',
+    ],
+    includesTitle: 'Qué incluye tu CRM con WhatsApp',
+    includes: [
+      'Una sola bandeja con todas las conversaciones, sin importar el celular o el asesor.',
+      'Etiquetas y etapas: nuevo, cotizado, ganado y las que necesite tu negocio.',
+      'Un asistente que responde lo básico al instante y pasa la conversación a una persona cuando hace falta.',
+      'Recordatorios y mensajes de seguimiento, respetando las reglas de WhatsApp Business: para escribir fuera de la ventana de 24 horas se usan plantillas aprobadas.',
+      'Reportes simples: cuántas conversaciones hay, cuántas cotizaciones van y cuántas ventas se cerraron.',
+      'Conexión con tu web y tu tienda para que los mensajes y los pedidos lleguen al mismo lugar.',
+    ],
+    demoTitle: 'Mira el asistente de WhatsApp funcionando',
+    demoCopy:
+      'Uchuva es el asistente de WhatsApp de EasyPro: contesta con la información del negocio, resuelve las preguntas repetidas y pasa a una persona cuando no sabe algo. Es la misma pieza que puede atender el primer contacto de tu CRM.',
+    demoUrl: 'https://uchuva.easyprodigital.com/',
+    demoCta: 'Abrir el asistente',
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y me reúno en persona en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan antes de ordenar WhatsApp',
+    faq: [
+      {
+        q: '¿Funciona con mi número actual?',
+        a: 'Sí. El número se mantiene y cambia la forma de conectarlo. Revisamos tu caso antes de mover nada para no perder conversaciones ni clientes.',
+      },
+      {
+        q: '¿Necesito WhatsApp Business API?',
+        a: 'Para varios asesores en el mismo número y para automatizar, sí. Es la versión de WhatsApp para empresas. Te explico el trámite y te ayudo a hacerlo.',
+      },
+      {
+        q: '¿Varios asesores pueden usar el mismo número?',
+        a: 'Sí. Todos ven la misma bandeja y cada conversación queda asignada a una persona, con su etapa y su historial. Así no se responde dos veces ni se queda nadie sin respuesta.',
+      },
+      {
+        q: '¿Cuánto cuesta?',
+        a: 'Depende del número de asesores, de las conexiones y de las automatizaciones. La propuesta se entrega por escrito con precio fijo antes de empezar. Los mensajes de Meta se cobran aparte.',
+      },
+      {
+        q: '¿Meta cobra por los mensajes?',
+        a: 'Meta cobra algunas conversaciones según su tipo y el país. No es un costo mío y no lo escondo: te explico el costo antes de empezar y lo revisamos con tus volúmenes reales.',
+      },
+      {
+        q: '¿Mis datos son míos?',
+        a: 'Sí. Las conversaciones, los contactos y las etiquetas quedan en tu cuenta y en tu base de datos. Si algún día quieres cambiar de proveedor, te llevas todo.',
+      },
+      {
+        q: '¿Cuánto tarda?',
+        a: 'Depende de cuántos asesores haya y de las conexiones con tu web o tu tienda. Se entrega por fases y el plazo queda por escrito en la propuesta.',
+      },
+      {
+        q: '¿Qué soporte hay?',
+        a: 'Te respondo por WhatsApp en minutos y lo que se puede arreglar a distancia queda resuelto en menos de 24 horas. Después puedes seguir con un plan de soporte para ajustes y reportes.',
+      },
+    ],
+    ctaTitle: '¿Quieres que ningún cliente quede sin respuesta?',
+    ctaCopy:
+      'Cuéntame cuántos asesores atienden y cómo llevan el seguimiento hoy. Te digo qué cambiaría en tu caso y te envío la propuesta por escrito.',
+    ctaButton: 'Ordenar mi WhatsApp',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, quiero un CRM con WhatsApp. Hoy atendemos con ___ y se nos pierden ___.',
+    processTitle: 'Cómo montamos tu CRM',
+    process: [
+      {
+        step: '01',
+        title: 'Revisamos cómo atiendes',
+        text: 'Vemos cuántas personas responden, desde qué celulares y qué se está perdiendo.',
+      },
+      {
+        step: '02',
+        title: 'Definimos etapas',
+        text: 'Acordamos qué significa nuevo, cotizado y ganado para tu negocio.',
+      },
+      {
+        step: '03',
+        title: 'Conectamos WhatsApp',
+        text: 'Conectamos el número a WhatsApp Business API, preparamos las plantillas y el asistente.',
+      },
+      {
+        step: '04',
+        title: 'Probamos con tu equipo',
+        text: 'Los asesores atienden conversaciones reales y ajustamos roles y avisos.',
+      },
+      {
+        step: '05',
+        title: 'Entrega y seguimiento',
+        text: 'Te capacito, dejamos los reportes y revisamos qué mejorar cada mes.',
+      },
+    ],
+    pricingNote:
+      'El CRM se cotiza por escrito según el alcance: número de asesores, conexiones y automatizaciones. Antes de empezar tienes una propuesta a precio fijo. Los mensajes de Meta se cobran aparte, según su tarifa y el país.',
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué lo construyo: WhatsApp Business API, n8n para las automatizaciones, MySQL, panel en React y conexión con tu web o tu tienda.',
     areaServed: [
       ...cityAreas(
         ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],

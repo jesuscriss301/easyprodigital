@@ -55,6 +55,9 @@ const ROUTE_PATHS = [
   'software-a-la-medida',
   'soporte-y-mantenimiento',
   'tiendas-online',
+  'integracion-de-sistemas',
+  'agentes-de-ia-para-empresas',
+  'crm-whatsapp',
   'pricing',
   'portfolio',
   'blog',
@@ -78,6 +81,9 @@ const ES_ONLY_PATHS = [
   'software-a-la-medida',
   'soporte-y-mantenimiento',
   'tiendas-online',
+  'integracion-de-sistemas',
+  'agentes-de-ia-para-empresas',
+  'crm-whatsapp',
 ]
 
 // Un artículo = una ruta, pero solo en los idiomas en los que existe: los

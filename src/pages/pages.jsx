@@ -401,6 +401,9 @@ const CITY_LINK_LABELS = {
   'software-a-la-medida': 'Software a la medida',
   'soporte-y-mantenimiento': 'Soporte y mantenimiento',
   'tiendas-online': 'Tiendas online',
+  'integracion-de-sistemas': 'Integración de sistemas',
+  'agentes-de-ia-para-empresas': 'Agentes de IA para empresas',
+  'crm-whatsapp': 'CRM con WhatsApp',
 }
 
 /* ============ Services ============ */

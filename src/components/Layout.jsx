@@ -284,6 +284,9 @@ export function Footer() {
               <Link to={href('/software-a-la-medida/')}>Software a la medida</Link>
               <Link to={href('/tiendas-online/')}>Tiendas online</Link>
               <Link to={href('/soporte-y-mantenimiento/')}>Soporte y mantenimiento</Link>
+              <Link to={href('/integracion-de-sistemas/')}>Integración de sistemas</Link>
+              <Link to={href('/agentes-de-ia-para-empresas/')}>Agentes de IA para empresas</Link>
+              <Link to={href('/crm-whatsapp/')}>CRM con WhatsApp</Link>
               <Link to={href('/paginas-web-medellin/')}>Páginas web en Medellín</Link>
               <Link to={href('/consultoria-ia/')}>
                 Consultoría IA: Medellín, Cúcuta, Bucaramanga

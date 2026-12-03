@@ -19,6 +19,9 @@ const CITY_SERVICE_ROUTES = new Set([
   'software-a-la-medida',
   'soporte-y-mantenimiento',
   'tiendas-online',
+  'integracion-de-sistemas',
+  'agentes-de-ia-para-empresas',
+  'crm-whatsapp',
 ])
 
 // Rótulos y copy del bloque de demo embebida. En español y en inglés.

@@ -729,6 +729,30 @@
     <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/tiendas-online/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/tiendas-online/" />
   </url>
+  <url>
+    <loc>https://easyprodigital.com/es/integracion-de-sistemas/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/integracion-de-sistemas/" />
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/integracion-de-sistemas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/integracion-de-sistemas/" />
+  </url>
+  <url>
+    <loc>https://easyprodigital.com/es/agentes-de-ia-para-empresas/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/agentes-de-ia-para-empresas/" />
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/agentes-de-ia-para-empresas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/agentes-de-ia-para-empresas/" />
+  </url>
+  <url>
+    <loc>https://easyprodigital.com/es/crm-whatsapp/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/crm-whatsapp/" />
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/crm-whatsapp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/crm-whatsapp/" />
+  </url>
   <!-- articles:start -->
   <url>
     <loc>https://easyprodigital.com/blog/real-estate-website-no-leads/</loc>
