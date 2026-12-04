@@ -288,6 +288,7 @@ export function Footer() {
               <Link to={href('/agentes-de-ia-para-empresas/')}>Agentes de IA para empresas</Link>
               <Link to={href('/crm-whatsapp/')}>CRM con WhatsApp</Link>
               <Link to={href('/hosting-y-servidores/')}>Hosting y servidores</Link>
+              <Link to={href('/ciberseguridad-para-pymes/')}>Ciberseguridad para pymes</Link>
               <Link to={href('/paginas-web-medellin/')}>Páginas web en Medellín</Link>
               <Link to={href('/consultoria-ia/')}>
                 Consultoría IA: Medellín, Cúcuta, Bucaramanga

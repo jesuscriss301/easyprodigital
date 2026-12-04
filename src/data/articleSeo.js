@@ -50,6 +50,7 @@ export const articleSeoTitles = {
   'cuanto-cuesta-hacer-una-app-en-colombia': { es: '¿Cuánto Cuesta Hacer una App en Colombia? Guía 2026' },
   'wix-o-pagina-web-a-la-medida': { es: '¿Wix o Página Web a la Medida? Cuál Te Conviene' },
   'tu-empresa-ya-supero-el-excel': { es: '¿Tu Empresa Ya Superó el Excel? 7 Señales Clave' },
+  'ley-1581-pagina-web-datos-personales': { es: 'Ley 1581: Qué Debe Tener tu Página Web' },
   'hurricane-season-website-checklist-florida-plumbers': { en: 'Hurricane Season Website Checklist for Florida Plumbers' },
   'texas-contractor-website-show-your-license': { en: 'Texas Contractors: Put Your License Where Customers Decide' },
   'california-small-business-website-accessibility': { en: 'California Website Accessibility: Basics That Prevent Claims' },

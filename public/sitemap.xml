@@ -761,6 +761,14 @@
     <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/hosting-y-servidores/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/hosting-y-servidores/" />
   </url>
+  <url>
+    <loc>https://easyprodigital.com/es/ciberseguridad-para-pymes/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/ciberseguridad-para-pymes/" />
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/ciberseguridad-para-pymes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/ciberseguridad-para-pymes/" />
+  </url>
   <!-- articles:start -->
   <url>
     <loc>https://easyprodigital.com/blog/real-estate-website-no-leads/</loc>
@@ -1763,6 +1771,14 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/blog/tu-empresa-ya-supero-el-excel/" />
     <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/blog/tu-empresa-ya-supero-el-excel/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/blog/tu-empresa-ya-supero-el-excel/" />
+  </url>
+  <url>
+    <loc>https://easyprodigital.com/es/blog/ley-1581-pagina-web-datos-personales/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/blog/ley-1581-pagina-web-datos-personales/" />
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/blog/ley-1581-pagina-web-datos-personales/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/es/blog/ley-1581-pagina-web-datos-personales/" />
   </url>
   <!-- articles:end -->
 </urlset>

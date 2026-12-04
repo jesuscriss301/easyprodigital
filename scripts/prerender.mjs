@@ -59,6 +59,7 @@ const ROUTE_PATHS = [
   'agentes-de-ia-para-empresas',
   'crm-whatsapp',
   'hosting-y-servidores',
+  'ciberseguridad-para-pymes',
   'pricing',
   'portfolio',
   'blog',
@@ -86,6 +87,7 @@ const ES_ONLY_PATHS = [
   'agentes-de-ia-para-empresas',
   'crm-whatsapp',
   'hosting-y-servidores',
+  'ciberseguridad-para-pymes',
 ]
 
 // Un artículo = una ruta, pero solo en los idiomas en los que existe: los

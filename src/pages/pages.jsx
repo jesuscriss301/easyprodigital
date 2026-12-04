@@ -405,6 +405,7 @@ const CITY_LINK_LABELS = {
   'agentes-de-ia-para-empresas': 'Agentes de IA para empresas',
   'crm-whatsapp': 'CRM con WhatsApp',
   'hosting-y-servidores': 'Hosting y servidores',
+  'ciberseguridad-para-pymes': 'Ciberseguridad para pymes',
 }
 
 /* ============ Services ============ */

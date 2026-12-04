@@ -35,6 +35,7 @@ export const CITY_SLUGS = [
   'agentes-de-ia-para-empresas',
   'crm-whatsapp',
   'hosting-y-servidores',
+  'ciberseguridad-para-pymes',
 ]
 
 // Los precios "desde" se leen de pricing.js, nunca se escriben a mano.
@@ -1419,6 +1420,140 @@ const pages = {
     pricingCta: 'Ver precios',
     builtWith:
       'Con qué lo trabajo: Dokploy y Traefik con certificado SSL automático, Docker, publicación desde GitHub, copias de seguridad programadas y monitoreo. Si tu web es WordPress, PHP o React, se aloja según lo que necesite.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+
+  'ciberseguridad-para-pymes': {
+    serviceType: 'Ciberseguridad para pymes',
+    audienceType: 'Pymes de Medellín y de Colombia',
+    seoTitle:
+      'Ciberseguridad para Pymes en Colombia: Protege tu Web, tus Servidores y tus Datos | EasyPro Digital',
+    seoDescription:
+      'Reviso accesos, actualizaciones, copias y datos personales de tu web y tu servidor. Ciberseguridad para pymes en Medellín y toda Colombia.',
+    illustration: 'infra',
+    support: 'normal',
+    eyebrow: 'Para pymes de Medellín y de todo Colombia',
+    title: 'Protege tu web, tus servidores y los datos de tus clientes antes de que algo pase',
+    intro:
+      'La mayoría de incidentes en pymes no vienen de ataques sofisticados, sino de cosas básicas: contraseñas repetidas, sistemas sin actualizar, copias de seguridad que nunca se probaron, accesos de empleados que ya se fueron. Eso se puede arreglar con método y sin gastar una fortuna.',
+    problemTitle: 'Señales de que tu seguridad está en riesgo',
+    problems: [
+      'No sabes quién tiene acceso a tu web, tu correo o tu servidor.',
+      'La web o los plugins llevan meses sin actualizar.',
+      'Nunca has probado restaurar una copia de seguridad.',
+      'Los datos de clientes llegan por formularios sin autorización ni protección.',
+      'Un empleado abre un correo falso y se llevan las claves.',
+    ],
+    includesTitle: 'Qué incluye el servicio',
+    includes: [
+      'Diagnóstico de seguridad de tu web, tu servidor y tus cuentas: accesos, actualizaciones, contraseñas, doble factor y configuración, con un informe en lenguaje claro y prioridades.',
+      'Refuerzo de servidores y webs: certificado de seguridad, firewall, cierre de puertos que no se usan y actualizaciones.',
+      'Copias de seguridad automáticas y probadas, con un plan de recuperación.',
+      'Protección de datos personales en tu web según la Ley 1581 de 2012, en la parte técnica: formularios con autorización, enlace a tu política de tratamiento, datos protegidos en tránsito y accesos mínimos. La política de tratamiento la valida tu abogado.',
+      'Desarrollo seguro en el software que te construyo: permisos por rol, contraseñas guardadas de forma segura y validación de lo que entra a los formularios.',
+      'Charla práctica para tu equipo sobre correos falsos y contraseñas.',
+      'Acompañamiento si ocurre un incidente: restaurar desde copias, cambiar accesos y revisar qué pasó.',
+      'Te explico con claridad qué cubre este servicio y qué necesita un especialista certificado, para que no pagues por algo que no te están dando.',
+    ],
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y puedo ir a tu empresa en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan antes de revisar su seguridad',
+    faq: [
+      {
+        q: '¿Mi negocio es muy pequeño para preocuparse por esto?',
+        a: 'No. Justo las pymes son las que más sienten un incidente: un correo falso, una web caída o datos de clientes expuestos cuestan ventas y confianza. No necesitas el sistema de una empresa grande; necesitas lo básico bien hecho y revisado con método.',
+      },
+      {
+        q: '¿Qué revisa el diagnóstico?',
+        a: 'Reviso tu web, tu servidor y tus cuentas: quién tiene acceso, cómo se guardan las contraseñas, si el doble factor está activo, qué actualizaciones faltan, cómo están configurados el firewall y el certificado, si las copias se pueden restaurar y cómo se tratan los datos personales de los formularios. Al final recibes un informe en lenguaje claro, con lo urgente primero y lo que puede esperar.',
+      },
+      {
+        q: '¿Qué pide la Ley 1581 a mi página web?',
+        a: 'La Ley 1581 de 2012 aplica a quien trate datos personales en Colombia. Toda empresa debe tener una política de tratamiento disponible para los titulares, pedir la autorización del titular y aplicar medidas de seguridad. La inscripción en el Registro Nacional de Bases de Datos de la Superintendencia de Industria y Comercio solo es obligatoria para sociedades y entidades sin ánimo de lucro con activos totales superiores a 100.000 UVT; las empresas por debajo de ese umbral igual deben cumplir la ley. Esto es información general, no asesoría legal.',
+      },
+      {
+        q: '¿Hacen pruebas de intrusión?',
+        a: 'No hago pruebas de intrusión formales ni auditorías certificadas: soy desarrollador full-stack, no auditor certificado. Lo que hago es revisar y reforzar la base técnica. Si tu empresa necesita una auditoría certificada o pruebas de intrusión formales, te recomiendo un especialista certificado; yo dejo lista la base para que esa auditoría salga bien.',
+      },
+      {
+        q: '¿Qué pasa si ya me hackearon?',
+        a: 'Te ayudo a restaurar desde las copias de seguridad, cambiar los accesos y revisar qué pasó. Escríbeme por WhatsApp y te respondo en minutos para empezar por lo urgente: cortar el acceso y recuperar el servicio.',
+      },
+      {
+        q: '¿Cada cuánto debo revisar la seguridad?',
+        a: 'Una revisión completa al menos una vez al año, y una mirada rápida cada mes a actualizaciones, accesos y copias. Si cambias de personal, de hosting o de proveedor, conviene revisar de nuevo. El seguimiento mensual entra en los planes de soporte y mantenimiento.',
+      },
+      {
+        q: '¿Sirve para WordPress?',
+        a: 'Sí. WordPress necesita lo mismo que cualquier web: actualizaciones al día, plugins revisados, accesos mínimos, doble factor, copias que se puedan restaurar y formularios con autorización. También reviso la configuración del servidor donde vive. Si el sitio tiene algo hecho a la medida, lo reviso igual.',
+      },
+      {
+        q: '¿Mis datos quedan seguros contigo?',
+        a: 'Trabajo con los accesos mínimos necesarios y no me quedo con tus claves. Al terminar te entrego el inventario de accesos y cambiamos las contraseñas que usé. Si en algún momento necesitas que alguien más revise el trabajo, te dejo la documentación para que pueda hacerlo.',
+      },
+    ],
+    ctaTitle: '¿Quieres saber por dónde empezar a proteger tu empresa?',
+    ctaCopy:
+      'Cuéntame qué web, servidores y cuentas tienes. Te digo qué revisar primero y te envío una propuesta a precio fijo por escrito.',
+    ctaButton: 'Revisar mi seguridad',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, quiero revisar la seguridad de la web y los sistemas de mi empresa.',
+    processTitle: 'Cómo protegemos tu empresa',
+    process: [
+      {
+        step: '01',
+        title: 'Conversación',
+        text: 'Gratis, por WhatsApp. Me cuentas qué tienes y qué te preocupa; te digo si puedo ayudarte y qué necesitas.',
+      },
+      {
+        step: '02',
+        title: 'Diagnóstico',
+        text: 'Reviso tu web, tu servidor y tus cuentas. Puede ser presencial en Medellín o a distancia, según donde estés.',
+      },
+      {
+        step: '03',
+        title: 'Informe con prioridades',
+        text: 'Te entrego un documento en lenguaje claro con qué arreglar primero, por qué y qué puede esperar.',
+      },
+      {
+        step: '04',
+        title: 'Refuerzo',
+        text: 'Aplicamos los cambios: accesos, actualizaciones, firewall, copias y protección de datos en los formularios.',
+      },
+      {
+        step: '05',
+        title: 'Prueba de recuperación',
+        text: 'Restauramos una copia de seguridad para comprobar que sirve y que el plan de recuperación funciona.',
+      },
+      {
+        step: '06',
+        title: 'Seguimiento mensual opcional',
+        text: 'Si quieres, el seguimiento entra en los planes de soporte y mantenimiento, con revisión de accesos y copias.',
+      },
+    ],
+    pricingNote:
+      'El diagnóstico y el refuerzo se cotizan según el tamaño de tu web, tus servidores y tus cuentas, con propuesta a precio fijo por escrito antes de empezar. El seguimiento mensual entra en los planes de soporte y mantenimiento.',
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué trabajo: revisión de accesos y permisos, gestor de contraseñas, doble factor, actualizaciones, firewall, certificado SSL, copias de seguridad con prueba de restauración y desarrollo seguro. Si tu web es WordPress, PHP o React, se revisa según lo que tenga.',
     areaServed: [
       ...cityAreas(
         ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
