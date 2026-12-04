@@ -86,6 +86,7 @@ function RouteChildren() {
       <Route path="integracion-de-sistemas" element={<CityPage slug="integracion-de-sistemas" />} />
       <Route path="agentes-de-ia-para-empresas" element={<CityPage slug="agentes-de-ia-para-empresas" />} />
       <Route path="crm-whatsapp" element={<CityPage slug="crm-whatsapp" />} />
+      <Route path="hosting-y-servidores" element={<CityPage slug="hosting-y-servidores" />} />
       <Route path="portfolio" element={<Portfolio />} />
       <Route path="blog" element={<Blog />} />
       <Route path="blog/:slug" element={<Article />} />

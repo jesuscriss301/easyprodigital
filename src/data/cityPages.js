@@ -4,7 +4,7 @@
 //  Se pintan con NicheLanding (src/pages/pages.jsx) a través de CityPage.
 //  A diferencia de las páginas de nicho, aquí sí tiene sentido una página por
 //  ciudad: hay trabajo presencial en Medellín, Cúcuta y Bucaramanga. Las
-//  landings de servicio con foco local (software, soporte, tiendas,
+//  landings de servicio con foco local (software, soporte, tiendas, hosting,
 //  integraciones, agentes de IA y CRM) viven en este mismo archivo para
 //  compartir el patrón y la lista de rutas ES_ONLY.
 //
@@ -34,6 +34,7 @@ export const CITY_SLUGS = [
   'integracion-de-sistemas',
   'agentes-de-ia-para-empresas',
   'crm-whatsapp',
+  'hosting-y-servidores',
 ]
 
 // Los precios "desde" se leen de pricing.js, nunca se escriben a mano.
@@ -61,6 +62,9 @@ const N8N_FROM = fromPrice('servicios-recurrentes', 'n8n')
 const STORE_BASIC = pricingItem('tienda-online', 'bagisto-basic')
 const STORE_FULL = pricingItem('tienda-online', 'bagisto-full')
 const STORE_MIGRATION = pricingItem('tienda-online', 'bagisto-migration')
+const HOSTING = pricingItem('servicios-recurrentes', 'hosting-dokploy')
+const DEVOPS = pricingItem('servicios-recurrentes', 'devops')
+const STORE_HOSTING_PLANS = pricingCategory('tienda-online')?.recurring?.plans || []
 const MAINTENANCE_PLANS = pricingCategory('sitios-web')?.recurring?.plans || []
 const MAINTENANCE_FROM = MAINTENANCE_PLANS.length
   ? Math.min(...MAINTENANCE_PLANS.map((plan) => plan.price))
@@ -1289,6 +1293,132 @@ const pages = {
     pricingCta: 'Ver precios',
     builtWith:
       'Con qué lo construyo: WhatsApp Business API, n8n para las automatizaciones, MySQL, panel en React y conexión con tu web o tu tienda.',
+    areaServed: [
+      ...cityAreas(
+        ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+        'Antioquia',
+      ),
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+
+  'hosting-y-servidores': {
+    serviceType: 'Hosting y servidores administrados',
+    audienceType: 'Empresas y pymes de Colombia',
+    seoTitle:
+      'Hosting y Servidores para Empresas en Colombia, con Soporte Directo | EasyPro Digital',
+    seoDescription: `Hosting y servidores para empresas en Colombia: certificado automático, copias de seguridad, publicación desde GitHub y migración. Desde ${HOSTING.monthlyFrom} USD/mes.`,
+    illustration: 'infra',
+    support: 'normal',
+    eyebrow: 'Para que tu web no dependa de la suerte',
+    title: 'Tu web y tus sistemas siempre en línea, con alguien que responde cuando algo falla',
+    intro:
+      'Un hosting barato sale caro cuando la página se pone lenta, se cae un viernes o nadie contesta el correo de soporte. Yo monto y administro el servidor donde viven tu web y tus sistemas, con copias de seguridad y con alguien del otro lado que responde cuando algo no funciona.',
+    problemTitle: 'Señales de que tu hosting te está costando clientes',
+    problems: [
+      'La web se cae y nadie responde; pasan las horas y sigues sin saber qué pasó.',
+      'El hosting barato se pone lento justo cuando llegan visitas, y el cliente se va antes de que cargue.',
+      'No hay copias de seguridad, así que un error o un borrado puede llevarse meses de trabajo.',
+      'El proveedor no ayuda con nada técnico: te manda a leer un foro y ahí termina el soporte.',
+      'No sabes dónde están tus archivos, quién tiene las claves ni quién puede entrar al servidor.',
+    ],
+    includesTitle: 'Qué incluye tu hosting y tu servidor',
+    includes: [
+      'Hosting administrado con certificado de seguridad automático para que la web abra por HTTPS sin que tengas que renovarlo a mano.',
+      'Copias de seguridad programadas y una forma clara de restaurar la última versión buena cuando algo sale mal.',
+      'Montaje en tu propio servidor o en la nube, según lo que ya tengas y lo que necesites controlar.',
+      'Publicación automática desde GitHub: cada cambio aprobado se sube al servidor sin copiar archivos a mano.',
+      'Documentación de cómo operar: dónde está cada cosa, cómo se publica, cómo se restaura una copia y quién tiene acceso.',
+      'Migración desde tu hosting actual, con pruebas antes de cambiar el dominio y una franja de poco tráfico para el traslado.',
+    ],
+    areasTitle: 'Dónde trabajo',
+    areasIntro:
+      'Trabajo desde Medellín y me reúno en persona en el Valle de Aburrá. Con el resto de Colombia lo hacemos por videollamada y WhatsApp, con los mismos entregables.',
+    areas: [
+      {
+        region: 'Medellín y el Valle de Aburrá',
+        places: ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],
+      },
+      {
+        region: 'Colombia, a distancia',
+        places: ['Todo el país, por videollamada y WhatsApp'],
+      },
+    ],
+    faqTitle: 'Lo que preguntan antes de cambiar de hosting',
+    faq: [
+      {
+        q: '¿Cuánto cuesta?',
+        a: `El hosting administrado va de ${HOSTING.monthlyFrom} a ${HOSTING.monthlyTo} USD/mes según cuántos sitios alojas: Starter para 1 sitio, Business para 3 y Pro para 10, con los backups incluidos. La configuración única en tu servidor cuesta entre ${DEVOPS.priceFrom} y ${DEVOPS.priceTo} USD y toma ${DEVOPS.delivery}. Si tienes tienda, los planes de hosting Starter, Growth y Scale van de ${STORE_HOSTING_PLANS[0].price} a ${STORE_HOSTING_PLANS[2].price} USD/mes. El precio final queda por escrito antes de empezar.`,
+      },
+      {
+        q: '¿Pueden migrar mi web sin que se caiga?',
+        a: 'Se planifica para que la web siga en línea: se copia y se prueba en el servidor nuevo, se revisan correos, formularios y pagos, y el cambio de dominio se hace en una franja de poco tráfico. Ningún traslado es mágico, pero el objetivo es que el visitante no note el cambio. Si algo falla, se vuelve a la copia anterior y se corrige antes de reintentar.',
+      },
+      {
+        q: '¿Qué pasa si se cae?',
+        a: 'Me escribes por WhatsApp y te respondo en minutos. Reviso qué pasó, restauro la última copia buena si hace falta y lo que se puede arreglar a distancia queda resuelto en menos de 24 horas. Si la falla es del proveedor de infraestructura, te acompaño en el reporte y en el seguimiento.',
+      },
+      {
+        q: '¿Las claves y el dominio quedan a mi nombre?',
+        a: 'Sí. El dominio, las cuentas y los accesos quedan a tu nombre, y yo trabajo con permisos sobre ellos. Al terminar te entrego la lista de accesos y las claves, y si algún día quieres cambiar de proveedor te llevas todo.',
+      },
+      {
+        q: '¿Hacen copias de seguridad?',
+        a: 'Sí, van incluidas en el hosting y quedan programadas. También probamos que se puedan restaurar: una copia que nunca se probó no sirve. Si tu web o tu sistema necesita una frecuencia distinta, se define en la propuesta.',
+      },
+      {
+        q: '¿Sirve para WordPress?',
+        a: 'Sí, si tu WordPress se puede alojar en el servidor. La mayoría de temas y plugins entran, pero algunos dependen de una versión de PHP o de extensiones que hay que revisar. Antes de migrar miro el sitio, el PHP y los plugins, y te digo si entra tal cual o qué hay que ajustar.',
+      },
+      {
+        q: '¿Puedo tener el servidor en mi oficina?',
+        a: 'Sí. Si quieres el servidor en tu oficina, reviso el equipo, la red, el respaldo eléctrico y la conexión para ver si aguanta. Ese trabajo entra por la consultoría de IA y servidores, donde definimos si te conviene un equipo propio o la nube.',
+        link: { to: '/consultoria-ia/', label: 'Ver consultoría de IA y servidores' },
+      },
+      {
+        q: '¿Tengo que firmar permanencia?',
+        a: 'Los planes son mensuales y antes de empezar conversamos el alcance, lo que incluye y el tiempo que necesitas. Así sabes qué estás pagando y por qué. Si tu situación cambia, lo hablamos y ajustamos el plan.',
+      },
+    ],
+    ctaTitle: '¿Quieres dejar de depender de un hosting que no responde?',
+    ctaCopy:
+      'Cuéntame qué web o sistema tienes, dónde está hoy y qué te está fallando. Te digo si vale la pena migrar y te envío la propuesta por escrito.',
+    ctaButton: 'Revisar mi hosting',
+    ctaWhatsappLabel: 'Escríbeme por WhatsApp',
+    ctaWhatsappText:
+      'Hola Jesús, quiero mejorar el hosting de mi web. Hoy está en ___ y me pasa ___.',
+    processTitle: 'Cómo montamos tu hosting',
+    process: [
+      {
+        step: '01',
+        title: 'Revisamos qué tienes',
+        text: 'Vemos la web, los sistemas, el dominio, los correos y el hosting actual. También quién tiene las claves.',
+      },
+      {
+        step: '02',
+        title: 'Elegimos dónde va',
+        text: 'Decidimos si va en tu servidor, en tu nube o en uno que yo administro, según control, costo y mantenimiento.',
+      },
+      {
+        step: '03',
+        title: 'Montamos y probamos',
+        text: 'Configuro Dokploy, Traefik y el certificado automático, dejo la publicación desde GitHub y pruebo todo en un entorno aparte.',
+      },
+      {
+        step: '04',
+        title: 'Migramos con cuidado',
+        text: 'Copio la web, verifico correos, formularios y pagos, y cambio el dominio en una franja de poco tráfico.',
+      },
+      {
+        step: '05',
+        title: 'Documentamos y acompañamos',
+        text: 'Te entrego el manual de operación y los accesos a tu nombre, y quedo pendiente para lo que salga.',
+      },
+    ],
+    pricingNote: `El hosting administrado va de ${HOSTING.monthlyFrom} a ${HOSTING.monthlyTo} USD/mes, con backups incluidos y planes para 1, 3 o 10 sitios. La configuración inicial cuesta entre ${DEVOPS.priceFrom} y ${DEVOPS.priceTo} USD y toma ${DEVOPS.delivery}. Si es una tienda, el hosting Starter, Growth y Scale va de ${STORE_HOSTING_PLANS[0].price} a ${STORE_HOSTING_PLANS[2].price} USD/mes.`,
+    pricingCta: 'Ver precios',
+    builtWith:
+      'Con qué lo trabajo: Dokploy y Traefik con certificado SSL automático, Docker, publicación desde GitHub, copias de seguridad programadas y monitoreo. Si tu web es WordPress, PHP o React, se aloja según lo que necesite.',
     areaServed: [
       ...cityAreas(
         ['Medellín', 'Envigado', 'Itagüí', 'Sabaneta', 'Bello', 'La Estrella', 'Copacabana', 'Rionegro'],

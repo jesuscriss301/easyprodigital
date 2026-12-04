@@ -22,6 +22,7 @@ const CITY_SERVICE_ROUTES = new Set([
   'integracion-de-sistemas',
   'agentes-de-ia-para-empresas',
   'crm-whatsapp',
+  'hosting-y-servidores',
 ])
 
 // Rótulos y copy del bloque de demo embebida. En español y en inglés.

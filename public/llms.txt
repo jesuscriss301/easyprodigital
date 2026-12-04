@@ -17,6 +17,7 @@
 - [Integración de sistemas](https://easyprodigital.com/es/integracion-de-sistemas/) (solo en español): conecta tienda, facturación, CRM, WhatsApp y pasarelas de pago; integra XML/JSON y automatiza con n8n.
 - [Agentes de IA para empresas](https://easyprodigital.com/es/agentes-de-ia-para-empresas/) (solo en español): asistentes que responden con tus documentos, atienden por WhatsApp o tu web y hacen tareas como agendar o cotizar.
 - [CRM con WhatsApp](https://easyprodigital.com/es/crm-whatsapp/) (solo en español): una bandeja para todas las conversaciones, etapas, seguimiento automático y reportes de ventas.
+- [Hosting y servidores](https://easyprodigital.com/es/hosting-y-servidores/) (solo en español): hosting administrado, SSL automático, copias de seguridad, publicación desde GitHub y migración, en tu servidor o en la nube.
 - [Consultoría de IA, servidores y equipos](https://easyprodigital.com/es/consultoria-ia/) (solo en español): IA con documentos de la empresa, servidores, equipos y redes de 10 Gb.
 - [Uchuva, asistente de WhatsApp con IA](https://uchuva.easyprodigital.com/) · [Uchuva (English)](https://uchuva.easyprodigital.com/en/): asistente que responde con la información del negocio.
 
@@ -47,6 +48,8 @@
 - [¿Cuánto cuesta una página web en Medellín en 2026?](https://easyprodigital.com/es/blog/cuanto-cuesta-pagina-web-medellin-2026/)
 - [IA para pymes en Cúcuta: usos que ahorran tiempo](https://easyprodigital.com/es/blog/ia-para-pymes-cucuta/)
 - [Servidor propio o nube para empresas de Bucaramanga](https://easyprodigital.com/es/blog/servidor-propio-o-nube-empresas-bucaramanga/)
+- [¿Cuánto cuesta un agente de IA para empresas en Colombia?](https://easyprodigital.com/es/blog/cuanto-cuesta-un-agente-de-ia-para-empresas/)
+- [¿Cuánto cuesta un software a la medida en Colombia?](https://easyprodigital.com/es/blog/cuanto-cuesta-software-a-la-medida-colombia/)
 - [Creé mi web con IA en 30 segundos y nadie la encuentra](https://easyprodigital.com/es/blog/web-con-ia-30-segundos-no-aparece-google/) · [English](https://easyprodigital.com/blog/web-con-ia-30-segundos-no-aparece-google/)
 - [Qué le pasa a una web que lleva dos años sin mantenimiento](https://easyprodigital.com/es/blog/web-dos-anos-sin-mantenimiento-google-olvida/) · [English](https://easyprodigital.com/blog/web-dos-anos-sin-mantenimiento-google-olvida/)
 - [¿Cuánto debería costar la página web de un negocio pequeño?](https://easyprodigital.com/es/blog/how-much-should-a-website-cost/) · [English](https://easyprodigital.com/blog/how-much-should-a-website-cost/)

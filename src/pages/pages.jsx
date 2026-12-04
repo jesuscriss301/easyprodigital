@@ -404,6 +404,7 @@ const CITY_LINK_LABELS = {
   'integracion-de-sistemas': 'Integración de sistemas',
   'agentes-de-ia-para-empresas': 'Agentes de IA para empresas',
   'crm-whatsapp': 'CRM con WhatsApp',
+  'hosting-y-servidores': 'Hosting y servidores',
 }
 
 /* ============ Services ============ */
@@ -1273,7 +1274,15 @@ function NicheLanding({ c, path, serviceType, audienceType, slug, esOnly = false
             {c.faq.map((item) => (
               <details className="faq-item" key={item.q}>
                 <summary>{item.q}</summary>
-                <p>{item.a}</p>
+                <p>
+                  {item.a}
+                  {item.link && (
+                    <>
+                      {' '}
+                      <Link to={href(item.link.to)}>{item.link.label}</Link>
+                    </>
+                  )}
+                </p>
               </details>
             ))}
           </Reveal>
