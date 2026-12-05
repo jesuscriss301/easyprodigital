@@ -32,6 +32,11 @@ const TARGETS = [
   'chope-gobeline',
   'copie-bgr',
   'ping-pong-club',
+  'pulkro-express',
+  'samy-hilos',
+  'musclepro/',
+  'la-gema-muzo',
+  'bakery',
 ]
 
 const PORT = 4180

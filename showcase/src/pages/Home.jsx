@@ -28,6 +28,39 @@ const PROSPECT_DEMOS_EN = [
     variants: [],
   },
   {
+    slug: 'la-gema-muzo',
+    brand: 'La Gema Más Preciosa',
+    tag: 'Prospect mockup · Emerald jewelry · Muzo, Colombia',
+    summary:
+      'Natural Muzo emeralds and gold jewelry — catalog by rings, pendants and earrings, built from their Instagram, with every piece ready to order on WhatsApp.',
+    variants: [],
+  },
+  {
+    slug: 'musclepro',
+    brand: 'Muscle Pro',
+    tag: 'Prospect mockup · Sports supplements · Bogotá, Colombia',
+    summary:
+      'Supplement store — proteins, gainers, creatine and vitamins with real photos and logo from their Instagram, a store in Bogotá and nationwide shipping.',
+    url: '/musclepro/',
+    variants: [],
+  },
+  {
+    slug: 'samy-hilos',
+    brand: 'Samy Hilos',
+    tag: 'Prospect mockup · Threads & yarns · Bogotá, Colombia',
+    summary:
+      'Thread and yarn supplier for sewing shops — product cards by thread type and color, retail and wholesale, with WhatsApp orders and shipping across Colombia.',
+    variants: [],
+  },
+  {
+    slug: 'pulkro-express',
+    brand: 'Pulkro Express',
+    tag: 'Prospect mockup · Sneaker cleaning · Medellín, Colombia',
+    summary:
+      'Sneaker and shoe cleaning shop — real before/after sliders from their Instagram, 24-hour express service, home pickup and WhatsApp booking.',
+    variants: [],
+  },
+  {
     slug: 'chope-gobeline',
     brand: 'La Chope Gobeline',
     tag: 'Medieval tavern · Bilingual FR/EN',
@@ -201,6 +234,39 @@ const PROSPECT_DEMOS_ES = [
     summary:
       'Contratista eléctrico con licencia (EC13010990) — sitio bilingüe en vivo con blog de recursos, CTAs de cotización instantánea y calificaciones BBB/Yelp.',
     url: 'https://www.powerproviderservices.com',
+    variants: [],
+  },
+  {
+    slug: 'la-gema-muzo',
+    brand: 'La Gema Más Preciosa',
+    tag: 'Maqueta de prospecto · Joyería con esmeraldas · Muzo, Colombia',
+    summary:
+      'Esmeraldas naturales de Muzo y joyas en oro — catálogo por anillos, dijes y topos armado desde su Instagram, con cada pieza lista para pedir por WhatsApp.',
+    variants: [],
+  },
+  {
+    slug: 'musclepro',
+    brand: 'Muscle Pro',
+    tag: 'Maqueta de prospecto · Suplementos deportivos · Bogotá, Colombia',
+    summary:
+      'Tienda de suplementos — proteínas, ganadores, creatinas y vitaminas con fotos y logo reales de su Instagram, tienda en Bogotá y envíos a todo Colombia.',
+    url: '/musclepro/',
+    variants: [],
+  },
+  {
+    slug: 'samy-hilos',
+    brand: 'Samy Hilos',
+    tag: 'Maqueta de prospecto · Hilos e hilazas · Bogotá, Colombia',
+    summary:
+      'Hilos para talleres de confección — productos por tipo de hilo y color, venta al detal y al por mayor, pedidos por WhatsApp y envíos a todo el país.',
+    variants: [],
+  },
+  {
+    slug: 'pulkro-express',
+    brand: 'Pulkro Express',
+    tag: 'Maqueta de prospecto · Lavado de tenis · Medellín, Colombia',
+    summary:
+      'Lavado de tenis y zapatos — antes y después reales de su Instagram, servicio express en 24 horas, recogida a domicilio y reservas por WhatsApp.',
     variants: [],
   },
   {
