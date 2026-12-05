@@ -1,0 +1,189 @@
+# EasyPro Digital
+
+> Jesús Cristancho, desarrollador full stack freelance en Medellín, Colombia. Páginas web, tiendas online, software a la medida, asistentes de WhatsApp con IA, consultoría de IA y servidores. Atiende Colombia en persona en Medellín, Cúcuta y Bucaramanga, y a distancia a EE. UU. y Canadá.
+>
+> Jesús Cristancho is a freelance full-stack developer based in Medellín, Colombia. He builds websites, online stores, custom software, WhatsApp AI assistants, AI consulting and servers. He works in person in Medellín, Cúcuta and Bucaramanga (Colombia) and remotely with clients in the US and Canada.
+
+## Servicios
+
+- [Páginas web y desarrollo web](https://easyprodigital.com/es/services/web-development/) · [Web development](https://easyprodigital.com/services/web-development/): sitios y aplicaciones web a medida, con SEO y WhatsApp integrados.
+- [Desarrollo de SaaS](https://easyprodigital.com/es/services/saas-development/) · [SaaS development](https://easyprodigital.com/services/saas-development/): plataformas con usuarios, pagos y datos separados por cliente; compras el sistema con derecho al código y puedes venderlo como suscripción.
+- [Integraciones de IA](https://easyprodigital.com/es/services/ai-integrations/) · [AI integrations](https://easyprodigital.com/services/ai-integrations/): OpenAI, Claude y Gemini dentro de tu web o tu sistema.
+- [SEO técnico y local](https://easyprodigital.com/es/services/seo-services/) · [SEO services](https://easyprodigital.com/services/seo-services/): datos estructurados, velocidad y contenido para aparecer en Google.
+- [Ficha de Google Business](https://easyprodigital.com/es/services/google-business-profile-setup/) · [Google Business Profile](https://easyprodigital.com/services/google-business-profile-setup/): creación, reclamo y optimización de la ficha del negocio.
+- [Software a la medida](https://easyprodigital.com/es/software-a-la-medida/) (solo en español): deja el Excel y centraliza pedidos, inventario, usuarios y reportes en un sistema hecho a tu proceso.
+- [Soporte y mantenimiento](https://easyprodigital.com/es/soporte-y-mantenimiento/) (solo en español): copias de seguridad, actualizaciones, respuesta por WhatsApp en minutos y planes mensuales.
+- [Tiendas online](https://easyprodigital.com/es/tiendas-online/) (solo en español): catálogo, pagos PSE/Wompi/ePayco/PayU, envíos y punto de venta Bagisto con el mismo inventario.
+- [Integración de sistemas](https://easyprodigital.com/es/integracion-de-sistemas/) (solo en español): conecta tienda, facturación, CRM, WhatsApp y pasarelas de pago; integra XML/JSON y automatiza con n8n.
+- [Agentes de IA para empresas](https://easyprodigital.com/es/agentes-de-ia-para-empresas/) (solo en español): asistentes que responden con tus documentos, atienden por WhatsApp o tu web y hacen tareas como agendar o cotizar.
+- [CRM con WhatsApp](https://easyprodigital.com/es/crm-whatsapp/) (solo en español): una bandeja para todas las conversaciones, etapas, seguimiento automático y reportes de ventas.
+- [Hosting y servidores](https://easyprodigital.com/es/hosting-y-servidores/) (solo en español): hosting administrado, SSL automático, copias de seguridad, publicación desde GitHub y migración, en tu servidor o en la nube.
+- [Ciberseguridad para pymes](https://easyprodigital.com/es/ciberseguridad-para-pymes/) (solo en español): diagnóstico de accesos, actualizaciones, copias de seguridad y datos personales; refuerzo técnico para pymes, sin auditorías certificadas ni pruebas de intrusión formales.
+- [Consultoría de IA, servidores y equipos](https://easyprodigital.com/es/consultoria-ia/) (solo en español): IA con documentos de la empresa, servidores, equipos y redes de 10 Gb.
+- [Uchuva, asistente de WhatsApp con IA](https://uchuva.easyprodigital.com/) · [Uchuva (English)](https://uchuva.easyprodigital.com/en/): asistente que responde con la información del negocio.
+
+### Ciudades
+
+- [Páginas web en Medellín](https://easyprodigital.com/es/paginas-web-medellin/)
+- [Consultoría de IA en Medellín](https://easyprodigital.com/es/consultoria-ia-medellin/)
+- [Consultoría de IA en Cúcuta](https://easyprodigital.com/es/consultoria-ia-cucuta/)
+- [Consultoría de IA en Bucaramanga](https://easyprodigital.com/es/consultoria-ia-bucaramanga/)
+
+<!-- services-catalog:start -->
+## Catálogo completo de servicios / Full service catalog
+
+Cada servicio tiene página propia en español e inglés con beneficios, entregables, negocios para los que sirve, un caso ilustrativo y preguntas frecuentes.
+
+### Desarrollo de software / Software development
+
+- [Páginas web y landings](https://easyprodigital.com/es/services/web-development/) · [Websites and landing pages](https://easyprodigital.com/services/web-development/): Tu negocio abierto 24/7.
+- [Tiendas en línea](https://easyprodigital.com/es/services/online-store-development/) · [Online store development](https://easyprodigital.com/services/online-store-development/): Vende sin estar pegado al celular.
+- [Apps móviles](https://easyprodigital.com/es/services/mobile-development/) · [Mobile app development](https://easyprodigital.com/services/mobile-development/): Tu negocio en el bolsillo del cliente.
+- [Software a medida y SaaS](https://easyprodigital.com/es/services/saas-development/) · [Custom software and SaaS development](https://easyprodigital.com/services/saas-development/): Compra tu SaaS con derecho al código.
+- [Sistemas por nicho](https://easyprodigital.com/es/services/niche-systems/) · [Industry-specific systems](https://easyprodigital.com/services/niche-systems/): Sistema listo para tu sector.
+- [Modernización de software antiguo](https://easyprodigital.com/es/services/legacy-software-modernization/) · [Legacy software modernization](https://easyprodigital.com/services/legacy-software-modernization/): Renueva sin perder nada.
+- [Terminar proyectos de software abandonados](https://easyprodigital.com/es/services/software-project-rescue/) · [Finishing abandoned software projects](https://easyprodigital.com/services/software-project-rescue/): Rescate de proyectos.
+- [Revisión y auditoría de código](https://easyprodigital.com/es/services/code-review-audit/) · [Code review and audit](https://easyprodigital.com/services/code-review-audit/): Segunda opinión técnica.
+- [Pruebas de calidad de software (QA)](https://easyprodigital.com/es/services/software-testing-qa/) · [Software testing and QA](https://easyprodigital.com/services/software-testing-qa/): Cero sorpresas al lanzar.
+- [Intranet para empleados](https://easyprodigital.com/es/services/company-intranet/) · [Company intranet and employee portal](https://easyprodigital.com/services/company-intranet/): Todo tu equipo en un solo lugar.
+- [Sistemas de inventario, facturación, nómina y CRM](https://easyprodigital.com/es/services/inventory-billing-crm-systems/) · [Inventory, invoicing, payroll and CRM systems](https://easyprodigital.com/services/inventory-billing-crm-systems/): Control total de tu operación.
+
+### Integraciones y automatización / Integrations and automation
+
+- [Automatización de procesos (n8n)](https://easyprodigital.com/es/services/business-process-automation/) · [Business process automation (n8n)](https://easyprodigital.com/services/business-process-automation/): Tu empleado digital.
+- [Integración de sistemas](https://easyprodigital.com/es/services/system-integration/) · [System integration](https://easyprodigital.com/services/system-integration/): Tus sistemas hablan entre ellos.
+- [Integración de facturación electrónica DIAN](https://easyprodigital.com/es/services/electronic-invoicing-integration/) · [Electronic invoicing integration (DIAN)](https://easyprodigital.com/services/electronic-invoicing-integration/): Factura en un clic.
+- [Pasarelas de pago](https://easyprodigital.com/es/services/payment-gateway-integration/) · [Payment gateway integration](https://easyprodigital.com/services/payment-gateway-integration/): Cobra fácil, cobra ya.
+- [WhatsApp Business API](https://easyprodigital.com/es/services/whatsapp-business-api/) · [WhatsApp Business API integration](https://easyprodigital.com/services/whatsapp-business-api/): WhatsApp que atiende solo.
+- [Formularios web conectados](https://easyprodigital.com/es/services/connected-web-forms/) · [Connected web forms](https://easyprodigital.com/services/connected-web-forms/): Formularios que trabajan por ti.
+- [Correos y avisos automáticos](https://easyprodigital.com/es/services/automated-emails-notifications/) · [Automated emails and notifications](https://easyprodigital.com/services/automated-emails-notifications/): Seguimiento sin esfuerzo.
+- [Extracción de datos de la web](https://easyprodigital.com/es/services/web-data-extraction/) · [Web data extraction](https://easyprodigital.com/services/web-data-extraction/): Información del mercado en automático.
+
+### APIs y MCP / APIs and MCP
+
+- [Integración de pagos y suscripciones](https://easyprodigital.com/es/services/recurring-payments-integration/) · [Payment and subscription integration](https://easyprodigital.com/services/recurring-payments-integration/): Cobros conectados.
+- [Integración contable (Siigo, Alegra, World Office)](https://easyprodigital.com/es/services/accounting-software-integration/) · [Accounting software integration](https://easyprodigital.com/services/accounting-software-integration/): Contabilidad al día sin digitar.
+- [Integración con CRM (HubSpot, Pipedrive, Zoho, Odoo)](https://easyprodigital.com/es/services/crm-integration/) · [CRM integration (HubSpot, Pipedrive, Zoho, Odoo)](https://easyprodigital.com/services/crm-integration/): Ningún cliente se te escapa.
+- [Integración de tiendas (Shopify, WooCommerce, Mercado Libre)](https://easyprodigital.com/es/services/ecommerce-marketplace-integration/) · [Store integration (Shopify, WooCommerce, marketplaces)](https://easyprodigital.com/services/ecommerce-marketplace-integration/): Un inventario, todas tus tiendas.
+- [Integración de envíos](https://easyprodigital.com/es/services/shipping-integration/) · [Shipping integration](https://easyprodigital.com/services/shipping-integration/): Despachos en piloto automático.
+- [Integración con Google (Calendar, Sheets, Drive, Maps)](https://easyprodigital.com/es/services/google-apps-integration/) · [Google apps integration (Calendar, Sheets, Drive, Maps)](https://easyprodigital.com/services/google-apps-integration/): Tu negocio conectado a Google.
+- [Integración con redes sociales](https://easyprodigital.com/es/services/social-media-integration/) · [Social media integration](https://easyprodigital.com/services/social-media-integration/): Redes que se manejan solas.
+- [Firma electrónica](https://easyprodigital.com/es/services/e-signature-integration/) · [E-signature integration](https://easyprodigital.com/services/e-signature-integration/): Contratos firmados desde el celular.
+- [Validación de identidad y listas](https://easyprodigital.com/es/services/identity-verification-integration/) · [Identity verification integration](https://easyprodigital.com/services/identity-verification-integration/): Clientes verificados al instante.
+- [Conectar sistemas antiguos](https://easyprodigital.com/es/services/legacy-system-integration/) · [Legacy system integration](https://easyprodigital.com/services/legacy-system-integration/): Tu sistema viejo, con superpoderes.
+- [Desarrollo de APIs a medida](https://easyprodigital.com/es/services/custom-api-development/) · [Custom API development](https://easyprodigital.com/services/custom-api-development/): Abre tu negocio a socios y apps.
+- [Avisos automáticos (webhooks)](https://easyprodigital.com/es/services/webhooks-setup/) · [Webhook setup](https://easyprodigital.com/services/webhooks-setup/): Entérate de todo al instante.
+- [Monitoreo de integraciones](https://easyprodigital.com/es/services/integration-monitoring/) · [Integration monitoring](https://easyprodigital.com/services/integration-monitoring/): Conexiones vigiladas.
+- [Servidor MCP a medida](https://easyprodigital.com/es/services/custom-mcp-server/) · [Custom MCP server development](https://easyprodigital.com/services/custom-mcp-server/): Habla con tu negocio.
+- [IA conectada a la base de datos](https://easyprodigital.com/es/services/ai-database-assistant/) · [AI database assistant](https://easyprodigital.com/services/ai-database-assistant/): Tus números, con solo preguntar.
+- [IA conectada al CRM o ERP](https://easyprodigital.com/es/services/ai-crm-erp-assistant/) · [AI assistant for CRM and ERP](https://easyprodigital.com/services/ai-crm-erp-assistant/): Tu asistente de oficina.
+- [Agentes de IA](https://easyprodigital.com/es/services/ai-agents/) · [AI agent development](https://easyprodigital.com/services/ai-agents/): Procesos que se hacen solos de principio a fin.
+- [MCP para productos SaaS](https://easyprodigital.com/es/services/mcp-for-saas/) · [MCP server for SaaS products](https://easyprodigital.com/services/mcp-for-saas/): Tu software, listo para la IA.
+- [MCP privado en servidor propio](https://easyprodigital.com/es/services/private-mcp-server/) · [Self-hosted private MCP server](https://easyprodigital.com/services/private-mcp-server/): IA que conoce tu empresa sin que tus datos salgan.
+
+### Inteligencia artificial / Artificial intelligence
+
+- [Chatbots y asistentes virtuales](https://easyprodigital.com/es/services/instant-replies/) · [AI chatbots and virtual assistants](https://easyprodigital.com/services/instant-replies/): Atiende en segundos, a cualquier hora.
+- [Asistente con los documentos de tu empresa (RAG)](https://easyprodigital.com/es/services/rag-knowledge-assistant/) · [Company knowledge assistant (RAG)](https://easyprodigital.com/services/rag-knowledge-assistant/): El experto que se leyó todos tus manuales.
+- [IA en servidor propio](https://easyprodigital.com/es/services/private-ai-server/) · [On-premise AI deployment](https://easyprodigital.com/services/private-ai-server/): IA privada para tu empresa.
+- [Lectura automática de documentos](https://easyprodigital.com/es/services/ai-document-processing/) · [AI document processing](https://easyprodigital.com/services/ai-document-processing/): Adiós a digitar facturas.
+- [Clasificar correos, tickets y mensajes con IA](https://easyprodigital.com/es/services/ai-message-classification/) · [AI email and ticket classification](https://easyprodigital.com/services/ai-message-classification/): Bandeja de entrada ordenada sola.
+- [Contenido con IA](https://easyprodigital.com/es/services/ai-content-writing/) · [AI content writing](https://easyprodigital.com/services/ai-content-writing/): Contenido que no para.
+- [Transcripción de audio y video](https://easyprodigital.com/es/services/audio-video-transcription/) · [Audio and video transcription](https://easyprodigital.com/services/audio-video-transcription/): Tus reuniones, por escrito.
+- [Capacitación en IA para equipos](https://easyprodigital.com/es/services/ai-training-for-teams/) · [AI training for teams](https://easyprodigital.com/services/ai-training-for-teams/): Tu equipo, el doble de productivo.
+
+### Datos y análisis / Data and analytics
+
+- [Tableros en Power BI](https://easyprodigital.com/es/services/power-bi-dashboards/) · [Power BI dashboards](https://easyprodigital.com/services/power-bi-dashboards/): Tu negocio en una sola pantalla.
+- [Informes automáticos](https://easyprodigital.com/es/services/automated-reports/) · [Automated reporting](https://easyprodigital.com/services/automated-reports/): Reportes que llegan solos.
+- [Optimización de bases de datos](https://easyprodigital.com/es/services/database-optimization/) · [Database performance optimization](https://easyprodigital.com/services/database-optimization/): Tu sistema, 10 veces más rápido.
+- [Limpieza y unificación de datos (ETL)](https://easyprodigital.com/es/services/data-cleaning-etl/) · [Data cleaning and ETL](https://easyprodigital.com/services/data-cleaning-etl/): Datos en orden, decisiones sin dudas.
+- [Automatización de Excel](https://easyprodigital.com/es/services/excel-automation/) · [Excel automation](https://easyprodigital.com/services/excel-automation/): Excel que trabaja por ti.
+- [Migración de datos](https://easyprodigital.com/es/services/data-migration/) · [Data migration](https://easyprodigital.com/services/data-migration/): Cambia de sistema sin perder nada.
+- [Diseño de bases de datos](https://easyprodigital.com/es/services/database-design/) · [Database design](https://easyprodigital.com/services/database-design/): Cimientos sólidos para tu sistema.
+- [Análisis de ventas, clientes e inventario](https://easyprodigital.com/es/services/sales-inventory-analysis/) · [Sales, customer and inventory analysis](https://easyprodigital.com/services/sales-inventory-analysis/): Descubre dónde está tu dinero.
+- [Pronósticos de ventas y demanda](https://easyprodigital.com/es/services/sales-demand-forecasting/) · [Sales and demand forecasting](https://easyprodigital.com/services/sales-demand-forecasting/): Compra justo lo que vas a vender.
+- [Indicadores para gerencia (KPI)](https://easyprodigital.com/es/services/kpi-dashboards/) · [KPI and executive dashboards](https://easyprodigital.com/services/kpi-dashboards/): Los números que importan.
+- [Encuestas y análisis de resultados](https://easyprodigital.com/es/services/customer-surveys-analysis/) · [Customer survey analysis](https://easyprodigital.com/services/customer-surveys-analysis/): Escucha a tus clientes de verdad.
+
+### Infraestructura y servidores / Infrastructure and servers
+
+- [Montaje de servidores](https://easyprodigital.com/es/services/server-setup/) · [Server setup](https://easyprodigital.com/services/server-setup/): Tu servidor, listo y funcionando.
+- [Redes de oficina (incluida 10 Gb)](https://easyprodigital.com/es/services/office-networks/) · [Office networks (including 10GbE)](https://easyprodigital.com/services/office-networks/): Oficina sin esperas.
+- [Asesoría y compra de equipos](https://easyprodigital.com/es/services/it-hardware-consulting/) · [IT hardware consulting](https://easyprodigital.com/services/it-hardware-consulting/): Compra lo justo, no lo más caro.
+- [Despliegue automático (Docker, Dokploy)](https://easyprodigital.com/es/services/automated-deployment/) · [Automated deployment (Docker, CI/CD)](https://easyprodigital.com/services/automated-deployment/): Actualiza sin miedo.
+- [Migración a la nube o salida de ella](https://easyprodigital.com/es/services/cloud-migration/) · [Cloud migration and repatriation](https://easyprodigital.com/services/cloud-migration/): Paga solo lo que usas.
+- [Copias de seguridad automáticas](https://easyprodigital.com/es/services/automated-backups/) · [Automated backups](https://easyprodigital.com/services/automated-backups/): Duerme tranquilo.
+- [Monitoreo 24/7](https://easyprodigital.com/es/services/server-monitoring/) · [24/7 server and website monitoring](https://easyprodigital.com/services/server-monitoring/): Me entero antes que tus clientes.
+- [Hosting y administración de servidores](https://easyprodigital.com/es/services/managed-hosting/) · [Managed hosting](https://easyprodigital.com/services/managed-hosting/): Tu web en buenas manos.
+- [Correos corporativos y dominios](https://easyprodigital.com/es/services/business-email-domains/) · [Business email and domains](https://easyprodigital.com/services/business-email-domains/): Imagen profesional desde el correo.
+
+### Seguridad y cumplimiento / Security and compliance
+
+- [Revisión de seguridad informática](https://easyprodigital.com/es/services/security-audit/) · [Cybersecurity audit](https://easyprodigital.com/services/security-audit/): Chequeo de seguridad digital.
+- [Ley 1581 de protección de datos (Habeas Data)](https://easyprodigital.com/es/services/data-protection-compliance/) · [Data protection compliance (Colombia Law 1581)](https://easyprodigital.com/services/data-protection-compliance/): Cumple la ley sin dolores de cabeza.
+- [Política de privacidad y manejo de datos](https://easyprodigital.com/es/services/privacy-policy-cookies/) · [Privacy policy and cookie consent](https://easyprodigital.com/services/privacy-policy-cookies/): Tu web con todo en regla.
+- [Seguridad de datos de salud](https://easyprodigital.com/es/services/healthcare-data-security/) · [Healthcare data security](https://easyprodigital.com/services/healthcare-data-security/): Datos de pacientes protegidos.
+- [Control de accesos y contraseñas](https://easyprodigital.com/es/services/access-password-management/) · [Access and password management](https://easyprodigital.com/services/access-password-management/): Cada quien ve solo lo suyo.
+- [Plan de recuperación ante fallas](https://easyprodigital.com/es/services/disaster-recovery-plan/) · [Disaster recovery planning](https://easyprodigital.com/services/disaster-recovery-plan/): Tu empresa no se detiene.
+- [Capacitación contra fraudes y phishing](https://easyprodigital.com/es/services/phishing-fraud-training/) · [Phishing and fraud awareness training](https://easyprodigital.com/services/phishing-fraud-training/): Que no te roben con un correo.
+
+### Marketing digital y visibilidad / Digital marketing and visibility
+
+- [SEO local e internacional](https://easyprodigital.com/es/services/seo-services/) · [Local and international SEO](https://easyprodigital.com/services/seo-services/): Que te encuentren primero.
+- [Visibilidad en respuestas de IA (GEO)](https://easyprodigital.com/es/services/ai-search-visibility/) · [AI search visibility (GEO)](https://easyprodigital.com/services/ai-search-visibility/): Que la IA te recomiende.
+- [Ficha de Google](https://easyprodigital.com/es/services/google-business-profile-setup/) · [Google Business Profile](https://easyprodigital.com/services/google-business-profile-setup/): Aparece en el mapa.
+- [Marketing digital](https://easyprodigital.com/es/services/digital-marketing/) · [Digital marketing](https://easyprodigital.com/services/digital-marketing/): Clientes nuevos cada mes.
+- [Medición de visitas y conversiones](https://easyprodigital.com/es/services/analytics-conversion-tracking/) · [Analytics and conversion tracking](https://easyprodigital.com/services/analytics-conversion-tracking/): Sabe qué te trae clientes.
+- [Velocidad de la web](https://easyprodigital.com/es/services/website-speed-optimization/) · [Website speed optimization](https://easyprodigital.com/services/website-speed-optimization/): Web que carga en un parpadeo.
+- [Correo masivo y secuencias](https://easyprodigital.com/es/services/email-marketing-automation/) · [Email marketing automation](https://easyprodigital.com/services/email-marketing-automation/): Ventas por correo en automático.
+- [Seguimiento y retención de clientes](https://easyprodigital.com/es/services/customer-retention/) · [Customer follow-up and retention](https://easyprodigital.com/services/customer-retention/): Que vuelvan una y otra vez.
+
+### Soporte y planes mensuales / Support and monthly plans
+
+- [Mantenimiento mensual de webs](https://easyprodigital.com/es/services/website-maintenance/) · [Monthly website maintenance](https://easyprodigital.com/services/website-maintenance/): Web siempre al día.
+- [Soporte técnico para empresas](https://easyprodigital.com/es/services/it-support/) · [IT support for small businesses](https://easyprodigital.com/services/it-support/): Soporte que responde en minutos.
+- [Bolsa de horas de desarrollo](https://easyprodigital.com/es/services/developer-hours-retainer/) · [Monthly developer hours retainer](https://easyprodigital.com/services/developer-hours-retainer/): Tu programador de cabecera.
+- [Mantenimiento y actualización de software](https://easyprodigital.com/es/services/software-maintenance/) · [Software maintenance and updates](https://easyprodigital.com/services/software-maintenance/): Sistema protegido y actualizado.
+- [Google Workspace y Microsoft 365](https://easyprodigital.com/es/services/google-workspace-microsoft-365/) · [Google Workspace and Microsoft 365 setup](https://easyprodigital.com/services/google-workspace-microsoft-365/): Herramientas de oficina sin enredos.
+
+### Consultoría y formación / Consulting and training
+
+- [Consultoría de IA y tecnología](https://easyprodigital.com/es/services/ai-consulting/) · [AI and technology consulting](https://easyprodigital.com/services/ai-consulting/): IA que trabaja para ti, con tus datos en casa.
+- [Diagnóstico tecnológico](https://easyprodigital.com/es/services/technology-assessment/) · [Technology assessment](https://easyprodigital.com/services/technology-assessment/): Radiografía digital de tu empresa.
+- [Asesoría para elegir software](https://easyprodigital.com/es/services/software-selection/) · [Software selection consulting](https://easyprodigital.com/services/software-selection/): Compra el software correcto a la primera.
+- [Gestión de proyectos tecnológicos (Scrum)](https://easyprodigital.com/es/services/it-project-management/) · [IT project management (Scrum)](https://easyprodigital.com/services/it-project-management/): Tu proyecto, entregado a tiempo.
+- [Cursos y talleres para empresas](https://easyprodigital.com/es/services/tech-workshops/) · [Corporate tech workshops](https://easyprodigital.com/services/tech-workshops/): Tu equipo, al día en tecnología.
+- [Mentoría para programadores](https://easyprodigital.com/es/services/developer-mentoring/) · [Developer mentoring](https://easyprodigital.com/services/developer-mentoring/): Acelera tu carrera como programador.
+- [Software y datos para el sector público (SECOP II)](https://easyprodigital.com/es/services/public-sector-software/) · [Software and data for the public sector](https://easyprodigital.com/services/public-sector-software/): Tecnología para entidades públicas.
+
+<!-- services-catalog:end -->
+
+## Precios
+
+- [Precios](https://easyprodigital.com/es/pricing/) · [Pricing](https://easyprodigital.com/pricing/)
+- Páginas web desde 450 USD.
+- Consultoría de IA desde $400.000 COP.
+- Mantenimiento desde 80 USD/mes.
+- Tiendas online desde 900 USD.
+- Software a la medida: se cotiza por escrito; referencia publicada más baja 600 USD (sistema de reservas).
+
+## Contacto
+
+- WhatsApp: [+57 323 881 6434](https://wa.me/573238816434)
+- Correo: [info@easyprodigital.com](mailto:info@easyprodigital.com)
+- Medellín, Colombia. Atención presencial en Medellín, Cúcuta y Bucaramanga; a distancia en EE. UU. y Canadá.
+
+## Guías
+
+- [¿Cuánto cuesta una página web en Medellín en 2026?](https://easyprodigital.com/es/blog/cuanto-cuesta-pagina-web-medellin-2026/)
+- [IA para pymes en Cúcuta: usos que ahorran tiempo](https://easyprodigital.com/es/blog/ia-para-pymes-cucuta/)
+- [Servidor propio o nube para empresas de Bucaramanga](https://easyprodigital.com/es/blog/servidor-propio-o-nube-empresas-bucaramanga/)
+- [¿Cuánto cuesta un agente de IA para empresas en Colombia?](https://easyprodigital.com/es/blog/cuanto-cuesta-un-agente-de-ia-para-empresas/)
+- [¿Cuánto cuesta un software a la medida en Colombia?](https://easyprodigital.com/es/blog/cuanto-cuesta-software-a-la-medida-colombia/)
+- [Ley 1581: lo que la página web de tu negocio debe tener para proteger datos personales](https://easyprodigital.com/es/blog/ley-1581-pagina-web-datos-personales/)
+- [Creé mi web con IA en 30 segundos y nadie la encuentra](https://easyprodigital.com/es/blog/web-con-ia-30-segundos-no-aparece-google/) · [English](https://easyprodigital.com/blog/web-con-ia-30-segundos-no-aparece-google/)
+- [Qué le pasa a una web que lleva dos años sin mantenimiento](https://easyprodigital.com/es/blog/web-dos-anos-sin-mantenimiento-google-olvida/) · [English](https://easyprodigital.com/blog/web-dos-anos-sin-mantenimiento-google-olvida/)
+- [¿Cuánto debería costar la página web de un negocio pequeño?](https://easyprodigital.com/es/blog/how-much-should-a-website-cost/) · [English](https://easyprodigital.com/blog/how-much-should-a-website-cost/)
+- [Constructoras manejando cinco obras en Excel](https://easyprodigital.com/es/blog/construccion-erp-obra-sin-excel/) · [English](https://easyprodigital.com/blog/construccion-erp-obra-sin-excel/)
+- [Vender solo por WhatsApp limita tu negocio](https://easyprodigital.com/es/blog/whatsapp-only-business-losing-sales/) · [English](https://easyprodigital.com/blog/whatsapp-only-business-losing-sales/)

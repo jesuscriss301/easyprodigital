@@ -1,3 +1,4 @@
+import { lazy } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import Seo from '../components/Seo.jsx'
 import Reveal from '../components/Reveal.jsx'
@@ -21,6 +22,48 @@ import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { getServicePage, SOLUTION_SLUGS } from '../data/servicePages.js'
 import { getNichePage, NICHE_SLUGS } from '../data/nichePages.js'
 import { getCityPage, CITY_SLUGS } from '../data/cityPages.js'
+import {
+  CATALOG,
+  CATEGORIES,
+  CATALOG_LABELS,
+  getCatalogEntry,
+  catalogPath,
+} from '../data/catalog/catalogIndex.js'
+
+// Página de servicio del catálogo: va por partes. Cada categoría descarga
+// solo su archivo de contenido, así una página de servicio no trae el texto
+// de los ~90 servicios ni lo mete en el JS principal.
+const CATEGORY_LOADERS = {
+  software: [() => import('../data/catalog/software.js')],
+  automation: [() => import('../data/catalog/automation.js')],
+  apis: [() => import('../data/catalog/apis.js'), () => import('../data/catalog/apisMcp.js')],
+  ai: [() => import('../data/catalog/ai.js')],
+  data: [() => import('../data/catalog/data.js')],
+  infra: [() => import('../data/catalog/infra.js')],
+  security: [() => import('../data/catalog/security.js')],
+  marketing: [() => import('../data/catalog/marketing.js')],
+  support: [() => import('../data/catalog/support.js')],
+  consulting: [() => import('../data/catalog/consulting.js')],
+}
+const DETAIL_BY_CATEGORY = Object.fromEntries(
+  Object.entries(CATEGORY_LOADERS).map(([cat, loaders]) => [
+    cat,
+    lazy(() =>
+      Promise.all([import('./ServiceDetail.jsx'), ...loaders.map((load) => load())]).then(
+        ([detail, ...files]) => {
+          const content = Object.assign({}, ...files.map((f) => f.default))
+          const Detail = detail.default
+          return { default: (props) => <Detail {...props} content={content} /> }
+        }
+      )
+    ),
+  ])
+)
+function ServiceDetail({ slug }) {
+  const entry = getCatalogEntry(slug)
+  const Detail = entry && DETAIL_BY_CATEGORY[entry.cat]
+  return Detail ? <Detail slug={slug} /> : <NotFound />
+}
 import { PromoBanner } from '../components/Promo.jsx'
 import CityGreeting from '../components/CityGreeting.jsx'
 import HeroChat from '../components/HeroChat.jsx'
@@ -391,13 +434,21 @@ export function Home() {
   )
 }
 
-/* Etiquetas cortas para la sección "En tu ciudad" (solo español). */
+/* Etiquetas cortas para la sección "En tu ciudad y servicios en español". */
 const CITY_LINK_LABELS = {
   'paginas-web-medellin': 'Páginas web en Medellín',
   'consultoria-ia': 'Consultoría en IA para empresas',
   'consultoria-ia-medellin': 'Consultoría en IA en Medellín',
   'consultoria-ia-cucuta': 'Consultoría en IA en Cúcuta',
   'consultoria-ia-bucaramanga': 'Consultoría en IA en Bucaramanga',
+  'software-a-la-medida': 'Software a la medida',
+  'soporte-y-mantenimiento': 'Soporte y mantenimiento',
+  'tiendas-online': 'Tiendas online',
+  'integracion-de-sistemas': 'Integración de sistemas',
+  'agentes-de-ia-para-empresas': 'Agentes de IA para empresas',
+  'crm-whatsapp': 'CRM con WhatsApp',
+  'hosting-y-servidores': 'Hosting y servidores',
+  'ciberseguridad-para-pymes': 'Ciberseguridad para pymes',
 }
 
 /* ============ Services ============ */
@@ -477,12 +528,32 @@ export function Services() {
           </Reveal>
         </div>
       </section>
+      <section id="catalogo">
+        <div className="container">
+          <h2 className="section-title">{CATALOG_LABELS[lang].catalogTitle}</h2>
+          <p className="page-intro">{CATALOG_LABELS[lang].catalogIntro}</p>
+          {CATEGORIES.map((cat) => (
+            <div className="catalog-group" key={cat.id}>
+              <h3 className="catalog-group-title">{cat[lang]}</h3>
+              <Reveal as="div" className="cap-grid">
+                {CATALOG.filter((e) => e.cat === cat.id).map((e) => (
+                  <Link className="cap cap-link" key={e.slug} to={href(catalogPath(e))}>
+                    <p className="cap-kicker">{e[lang].tech}</p>
+                    <h3>{e[lang].name}</h3>
+                    <span className="cap-more">{CATALOG_LABELS[lang].learnMore}</span>
+                  </Link>
+                ))}
+              </Reveal>
+            </div>
+          ))}
+        </div>
+      </section>
       {lang === 'es' && (
         <section>
           <div className="container">
-            <h2 className="section-title">En tu ciudad</h2>
+            <h2 className="section-title">En tu ciudad y servicios en español</h2>
             <p className="page-intro">
-              Si quieres ver precios, zonas y ejemplos de tu ciudad, empieza por aquí.
+              Páginas con precios, zonas y ejemplos para tu ciudad o para el servicio que necesitas.
             </p>
             <Reveal as="div" className="cap-grid">
               {CITY_SLUGS.map((slug) => {
@@ -1267,12 +1338,28 @@ function NicheLanding({ c, path, serviceType, audienceType, slug, esOnly = false
             {c.faq.map((item) => (
               <details className="faq-item" key={item.q}>
                 <summary>{item.q}</summary>
-                <p>{item.a}</p>
+                <p>
+                  {item.a}
+                  {item.link && (
+                    <>
+                      {' '}
+                      <Link to={href(item.link.to)}>{item.link.label}</Link>
+                    </>
+                  )}
+                </p>
               </details>
             ))}
           </Reveal>
         </div>
       </section>
+
+      {c.builtWith && (
+        <section>
+          <div className="container">
+            <p className="niche-pricing-note">{c.builtWith}</p>
+          </div>
+        </section>
+      )}
 
       <section>
         <div className="container">
@@ -1288,6 +1375,10 @@ function NicheLanding({ c, path, serviceType, audienceType, slug, esOnly = false
 /* ============ Una página por servicio (datos en src/data/servicePages.js) ============ */
 export function ServiceLanding({ slug }) {
   const { lang } = useLanguage()
+  // Si el servicio ya está en el catálogo, se pinta con el diseño nuevo
+  // (ServiceDetail) y conserva su URL.
+  const entry = getCatalogEntry(slug)
+  if (entry && !entry.existingPath) return <ServiceDetail slug={slug} />
   const c = getServicePage(lang, slug)
   if (!c) return <NotFound />
   return (
@@ -1299,6 +1390,11 @@ export function ServiceLanding({ slug }) {
       slug={slug}
     />
   )
+}
+
+/* ============ Servicios nuevos del catálogo (src/data/catalog/) ============ */
+export function CatalogService({ slug }) {
+  return <ServiceDetail slug={slug} />
 }
 
 /* ============ Páginas por nicho (datos en src/data/nichePages.js) ============ */

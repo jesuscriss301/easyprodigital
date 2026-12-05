@@ -18,6 +18,7 @@ import { mkdirSync, writeFileSync, existsSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 import { articles } from '../src/data/articles.js'
+import { NEW_DETAIL_SLUGS } from '../src/data/catalog/catalogIndex.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const root = join(__dirname, '..')
@@ -45,12 +46,23 @@ const ROUTE_PATHS = [
   'services/seo-services',
   'services/digital-marketing',
   'services/ai-integrations',
-  // Páginas por ciudad: existen solo en español (ver ES_ONLY_PATHS).
+  // Servicios del catálogo (src/data/catalog/catalogIndex.js).
+  ...NEW_DETAIL_SLUGS.map((slug) => `services/${slug}`),
+  // Páginas de ciudad y servicios locales: existen solo en español
+  // (ver ES_ONLY_PATHS).
   'paginas-web-medellin',
   'consultoria-ia',
   'consultoria-ia-medellin',
   'consultoria-ia-cucuta',
   'consultoria-ia-bucaramanga',
+  'software-a-la-medida',
+  'soporte-y-mantenimiento',
+  'tiendas-online',
+  'integracion-de-sistemas',
+  'agentes-de-ia-para-empresas',
+  'crm-whatsapp',
+  'hosting-y-servidores',
+  'ciberseguridad-para-pymes',
   'pricing',
   'portfolio',
   'blog',
@@ -71,6 +83,14 @@ const ES_ONLY_PATHS = [
   'consultoria-ia-medellin',
   'consultoria-ia-cucuta',
   'consultoria-ia-bucaramanga',
+  'software-a-la-medida',
+  'soporte-y-mantenimiento',
+  'tiendas-online',
+  'integracion-de-sistemas',
+  'agentes-de-ia-para-empresas',
+  'crm-whatsapp',
+  'hosting-y-servidores',
+  'ciberseguridad-para-pymes',
 ]
 
 // Un artículo = una ruta, pero solo en los idiomas en los que existe: los

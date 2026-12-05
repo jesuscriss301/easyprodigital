@@ -10,3 +10,7 @@ vite.config.js.timestamp-*.mjs
 
 # metadata local de herramientas, no forma parte del proyecto
 .claude/
+
+# Copias de trabajo de otras ramas (git worktree) y archivos temporales de Claude
+.wt-*/
+Claude outputs/

@@ -9,6 +9,7 @@ import {
   RealEstateWebsites,
   GoogleBusinessProfileService,
   ServiceLanding,
+  CatalogService,
   NichePage,
   CityPage,
   Portfolio,
@@ -19,6 +20,7 @@ import {
   NotFound,
 } from './pages/pages.jsx'
 import ArticlesAside from './components/ArticlesAside.jsx'
+import { NEW_DETAIL_SLUGS } from './data/catalog/catalogIndex.js'
 
 // Páginas con contenido pesado: se cargan por partes para que los cuerpos de
 // los artículos no entren en el JS principal.
@@ -75,11 +77,24 @@ function RouteChildren() {
       <Route path="services/seo-services" element={<ServiceLanding slug="seo-services" />} />
       <Route path="services/digital-marketing" element={<ServiceLanding slug="digital-marketing" />} />
       <Route path="services/ai-integrations" element={<ServiceLanding slug="ai-integrations" />} />
+      {/* Servicios del catálogo (src/data/catalog/catalogIndex.js). El prerender
+          y el validador de artículos leen la misma lista. */}
+      {NEW_DETAIL_SLUGS.map((slug) => (
+        <Route key={slug} path={`services/${slug}`} element={<CatalogService slug={slug} />} />
+      ))}
       <Route path="paginas-web-medellin" element={<CityPage slug="paginas-web-medellin" />} />
       <Route path="consultoria-ia" element={<CityPage slug="consultoria-ia" />} />
       <Route path="consultoria-ia-medellin" element={<CityPage slug="consultoria-ia-medellin" />} />
       <Route path="consultoria-ia-cucuta" element={<CityPage slug="consultoria-ia-cucuta" />} />
       <Route path="consultoria-ia-bucaramanga" element={<CityPage slug="consultoria-ia-bucaramanga" />} />
+      <Route path="software-a-la-medida" element={<CityPage slug="software-a-la-medida" />} />
+      <Route path="soporte-y-mantenimiento" element={<CityPage slug="soporte-y-mantenimiento" />} />
+      <Route path="tiendas-online" element={<CityPage slug="tiendas-online" />} />
+      <Route path="integracion-de-sistemas" element={<CityPage slug="integracion-de-sistemas" />} />
+      <Route path="agentes-de-ia-para-empresas" element={<CityPage slug="agentes-de-ia-para-empresas" />} />
+      <Route path="crm-whatsapp" element={<CityPage slug="crm-whatsapp" />} />
+      <Route path="hosting-y-servidores" element={<CityPage slug="hosting-y-servidores" />} />
+      <Route path="ciberseguridad-para-pymes" element={<CityPage slug="ciberseguridad-para-pymes" />} />
       <Route path="portfolio" element={<Portfolio />} />
       <Route path="blog" element={<Blog />} />
       <Route path="blog/:slug" element={<Article />} />
