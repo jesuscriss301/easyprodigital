@@ -18,6 +18,7 @@ import { mkdirSync, writeFileSync, existsSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 import { articles } from '../src/data/articles.js'
+import { NEW_DETAIL_SLUGS } from '../src/data/catalog/catalogIndex.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const root = join(__dirname, '..')
@@ -45,6 +46,8 @@ const ROUTE_PATHS = [
   'services/seo-services',
   'services/digital-marketing',
   'services/ai-integrations',
+  // Servicios del catálogo (src/data/catalog/catalogIndex.js).
+  ...NEW_DETAIL_SLUGS.map((slug) => `services/${slug}`),
   // Páginas de ciudad y servicios locales: existen solo en español
   // (ver ES_ONLY_PATHS).
   'paginas-web-medellin',

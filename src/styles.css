@@ -4110,3 +4110,24 @@ section { border-top: none; }
   .support-blk__grid { margin-top: 24px; }
   .support-blk__plan-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- catálogo de servicios (página /services y ServiceDetail) ---------- */
+.catalog-group { margin-top: 40px; }
+.catalog-group-title {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--eyebrow-ink, var(--slate));
+  margin-bottom: 14px;
+}
+.service-highlight {
+  border: 1px solid var(--accent);
+  padding: 40px 36px;
+  background: var(--paper);
+}
+.service-highlight .service-bullets { margin-top: 20px; }
+.service-highlight-note { margin-top: 20px; font-weight: 600; }
+@media (max-width: 720px) {
+  .service-highlight { padding: 28px 20px; }
+}

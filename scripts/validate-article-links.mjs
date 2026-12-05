@@ -12,6 +12,7 @@ import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 import { articles } from '../src/data/articles.js'
 import { CITY_SLUGS } from '../src/data/cityPages.js'
+import { NEW_DETAIL_SLUGS } from '../src/data/catalog/catalogIndex.js'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -75,6 +76,7 @@ for (const m of appSrc.matchAll(/path="services\/([a-z0-9-]+)"/g)) {
   serviceSlugs.add(m[1])
 }
 for (const slug of CITY_SLUGS) serviceSlugs.add(slug)
+for (const slug of NEW_DETAIL_SLUGS) serviceSlugs.add(slug)
 
 // --- 4. Validar cada artículo
 const errors = []
