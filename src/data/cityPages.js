@@ -192,7 +192,7 @@ const pages = {
     storeCompare: true,
     audienceType: 'Negocios y pymes de Medellín y el Valle de Aburrá',
     seoTitle:
-      'Páginas Web en Medellín para Negocios — Precio Publicado | EasyPro Digital',
+      'Páginas Web en Medellín, Precio Publicado | EasyPro Digital',
     seoDescription:
       'Diseño de páginas web en Medellín con WhatsApp integrado, listas para Google, precio fijo desde 450 USD, demos en vivo.',
     eyebrow: 'Para negocios de Medellín y el Valle de Aburrá',
@@ -315,7 +315,7 @@ const pages = {
     serviceType: 'Consultoría en inteligencia artificial, servidores y equipos',
     audienceType: 'Empresas y pymes de Medellín, Cúcuta y Bucaramanga',
     seoTitle:
-      'Consultoría en IA, Servidores y Equipos para Empresas | EasyPro Digital',
+      'Consultoría en IA, Servidores y Equipos | EasyPro Digital',
     seoDescription:
       'Consultoría en IA para empresas de Medellín, Cúcuta y Bucaramanga: documentos, servidores, equipos, redes de 10 Gb y software. Desde $400.000.',
     eyebrow: 'Consultoría presencial en Medellín, Cúcuta y Bucaramanga',
@@ -382,7 +382,7 @@ const pages = {
     serviceType: 'Consultoría en IA, servidores y equipos',
     audienceType: 'Empresas y pymes de Medellín y el Valle de Aburrá',
     seoTitle:
-      'Consultoría en IA y Servidores en Medellín — Presencial | EasyPro Digital',
+      'Consultoría IA y Servidores en Medellín | EasyPro Digital',
     seoDescription:
       'Consultoría presencial en Medellín: IA con los documentos de tu empresa, servidores, equipos y redes de 10 Gb. Desde $400.000. Primera conversación gratis.',
     eyebrow: 'Para empresas de Medellín y su área metropolitana',
@@ -437,7 +437,7 @@ const pages = {
     serviceType: 'Consultoría en IA, servidores y equipos',
     audienceType: 'Comercio y empresas de Cúcuta y su área metropolitana',
     seoTitle:
-      'Consultoría en IA y Servidores en Cúcuta — Presencial | EasyPro Digital',
+      'Consultoría IA y Servidores en Cúcuta | EasyPro Digital',
     seoDescription:
       'Consultoría presencial en Cúcuta: IA con los documentos de tu empresa, servidores, equipos y redes de 10 Gb. Desde $400.000. Primera conversación gratis.',
     eyebrow: 'Para empresas de Cúcuta y su área metropolitana',
@@ -488,7 +488,7 @@ const pages = {
     serviceType: 'Consultoría en IA, servidores y equipos',
     audienceType: 'Comercio, salud, calzado y empresas de servicios de Bucaramanga',
     seoTitle:
-      'Consultoría en IA y Servidores en Bucaramanga — Presencial | EasyPro Digital',
+      'Consultoría IA y Servidores en Bucaramanga | EasyPro Digital',
     seoDescription:
       'Consultoría presencial en Bucaramanga: IA con tus documentos, servidores, equipos y redes de 10 Gb. Desde $400.000. Primera conversación gratis.',
     eyebrow: 'Para empresas de Bucaramanga y su área metropolitana',
@@ -538,8 +538,8 @@ const pages = {
     serviceType: 'Desarrollo de software a la medida',
     audienceType: 'Empresas y pymes de Colombia',
     seoTitle:
-      'Software a la Medida para Empresas en Colombia — Precio Publicado | EasyPro Digital',
-    seoDescription: `Software a la medida para empresas en Colombia: deja los Excel y centraliza pedidos, inventario y reportes. Precio de referencia desde ${SOFTWARE_FROM} USD, con código y datos tuyos.`,
+      'Software a la Medida en Colombia | EasyPro Digital',
+    seoDescription: `Software a la medida para empresas en Colombia: deja el Excel y centraliza pedidos, inventario y reportes. Desde ${SOFTWARE_FROM} USD, con tu código y tus datos.`,
     illustration: 'system',
     eyebrow: 'Para empresas que ya no caben en Excel',
     title: 'Software a la medida: deja el Excel y ten todo tu negocio en un solo lugar',
@@ -667,7 +667,7 @@ const pages = {
     serviceType: 'Soporte y mantenimiento de páginas web y software',
     audienceType: 'Negocios y empresas de Colombia',
     seoTitle:
-      'Soporte y Mantenimiento de Páginas Web y Software en Colombia | EasyPro Digital',
+      'Soporte y Mantenimiento Web y Software | EasyPro Digital',
     seoDescription: `Soporte y mantenimiento de webs y software en Colombia: copias, actualizaciones, respuesta por WhatsApp en minutos y planes desde ${MAINTENANCE_FROM} USD/mes.`,
     illustration: 'infra',
     support: 'normal',
@@ -791,7 +791,7 @@ const pages = {
     serviceType: 'Diseño y desarrollo de tiendas online',
     audienceType: 'Comercios y marcas que quieren vender en línea en Colombia',
     seoTitle:
-      'Diseño de Tiendas Online en Colombia con Pagos PSE y Wompi | EasyPro Digital',
+      'Tiendas Online en Colombia con PSE y Wompi | EasyPro Digital',
     seoDescription: `Tiendas online en Colombia con pagos PSE, Wompi, ePayco y PayU, envíos, inventario y punto de venta. Precio desde ${STORE_BASIC.priceFrom} USD.`,
     illustration: 'store',
     storeCompare: true,
@@ -920,7 +920,7 @@ const pages = {
     serviceType: 'Integración de sistemas y APIs',
     audienceType: 'Empresas y pymes de Colombia',
     seoTitle:
-      'Integración de Sistemas y APIs para Empresas en Colombia | EasyPro Digital',
+      'Integración de Sistemas y APIs en Colombia | EasyPro Digital',
     seoDescription:
       'Integración de sistemas y APIs para empresas en Colombia: conecta tu tienda, facturación, CRM, WhatsApp y pagos, y deja de pasar datos a mano.',
     illustration: 'system',
@@ -1045,9 +1045,9 @@ const pages = {
     serviceType: 'Agentes de IA para empresas',
     audienceType: 'Empresas y pymes de Colombia',
     seoTitle:
-      'Agentes de IA para Empresas en Colombia: Atienden, Buscan y Responden | EasyPro Digital',
+      'Agencia de IA en Colombia: Agentes para tu Empresa | EasyPro',
     seoDescription:
-      'Agentes de IA para empresas en Colombia: responden con tus documentos, atienden por WhatsApp o tu web y hacen tareas como agendar o cotizar.',
+      'Agencia de inteligencia artificial en Colombia: agentes de IA que responden con tus documentos, atienden por WhatsApp y agendan o cotizan por ti.',
     illustration: 'ai',
     eyebrow: 'Para que tu equipo deje de repetirse',
     title: 'Un agente de IA que atiende, busca y responde por tu equipo',
@@ -1176,7 +1176,7 @@ const pages = {
     serviceType: 'CRM con WhatsApp para pymes',
     audienceType: 'Pymes y equipos de venta en Colombia',
     seoTitle:
-      'CRM con WhatsApp para Pymes: Ningún Cliente sin Seguimiento | EasyPro Digital',
+      'CRM con WhatsApp para Pymes | EasyPro Digital',
     seoDescription:
       'CRM con WhatsApp para pymes: todas las conversaciones en una bandeja, etapas, recordatorios y seguimiento automático. Ningún cliente se queda sin respuesta.',
     illustration: 'funnel',
@@ -1307,7 +1307,7 @@ const pages = {
     serviceType: 'Hosting y servidores administrados',
     audienceType: 'Empresas y pymes de Colombia',
     seoTitle:
-      'Hosting y Servidores para Empresas en Colombia, con Soporte Directo | EasyPro Digital',
+      'Hosting y Servidores en Colombia | EasyPro Digital',
     seoDescription: `Hosting y servidores para empresas en Colombia: certificado automático, copias de seguridad, publicación desde GitHub y migración. Desde ${HOSTING.monthlyFrom} USD/mes.`,
     illustration: 'infra',
     support: 'normal',
@@ -1433,7 +1433,7 @@ const pages = {
     serviceType: 'Ciberseguridad para pymes',
     audienceType: 'Pymes de Medellín y de Colombia',
     seoTitle:
-      'Ciberseguridad para Pymes en Colombia: Protege tu Web, tus Servidores y tus Datos | EasyPro Digital',
+      'Ciberseguridad para Pymes en Colombia | EasyPro Digital',
     seoDescription:
       'Reviso accesos, actualizaciones, copias y datos personales de tu web y tu servidor. Ciberseguridad para pymes en Medellín y toda Colombia.',
     illustration: 'infra',

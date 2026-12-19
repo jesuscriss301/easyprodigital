@@ -86,18 +86,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/faq/" />
   </url>
   <url>
-    <loc>https://easyprodigital.com/rag-form/</loc>
-    <lastmod>2026-09-11</lastmod>
-    <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://easyprodigital.com/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://easyprodigital.com/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://easyprodigital.com/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="es-US" href="https://easyprodigital.com/es/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/rag-form/" />
-  </url>
-  <url>
     <loc>https://easyprodigital.com/es/</loc>
     <lastmod>2026-11-08</lastmod>
     <priority>0.9</priority>
@@ -180,33 +168,6 @@
     <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/faq/" />
     <xhtml:link rel="alternate" hreflang="es-US" href="https://easyprodigital.com/es/faq/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/faq/" />
-  </url>
-  <url>
-    <loc>https://easyprodigital.com/es/rag-form/</loc>
-    <lastmod>2026-09-11</lastmod>
-    <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://easyprodigital.com/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://easyprodigital.com/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://easyprodigital.com/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://easyprodigital.com/es/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="es-CO" href="https://easyprodigital.com/es/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="es-US" href="https://easyprodigital.com/es/rag-form/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://easyprodigital.com/rag-form/" />
-  </url>
-  <url>
-    <loc>https://store.easyprodigital.com/</loc>
-    <lastmod>2026-09-11</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://turnero.easyprodigital.com/</loc>
-    <lastmod>2026-09-11</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://demos.easyprodigital.com/</loc>
-    <lastmod>2026-09-29</lastmod>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://easyprodigital.com/privacy/</loc>

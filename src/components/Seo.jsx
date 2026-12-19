@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
+import { metaDescription } from '../data/articleSeo.js'
 
 /**
  * Manages per-page meta tags with no external dependencies, including
@@ -48,6 +49,8 @@ export default function Seo({
   enOnly = false,
 }) {
   const { lang, data } = useLanguage()
+  // Red de seguridad: Google corta las descripciones de más de ~160 caracteres.
+  const desc = description ? metaDescription(description, 160) : description
   const { site } = data
 
   useEffect(() => {
@@ -69,7 +72,7 @@ export default function Seo({
 
     document.documentElement.lang = lang
     document.title = title
-    upsertMeta('name', 'description', description)
+    upsertMeta('name', 'description', desc)
 
     // canonical (current language) + hreflang alternates (both languages)
     upsertLink('canonical', null, url)
@@ -116,7 +119,7 @@ export default function Seo({
 
     // Open Graph / Twitter
     upsertMeta('property', 'og:title', title)
-    upsertMeta('property', 'og:description', description)
+    upsertMeta('property', 'og:description', desc)
     upsertMeta('property', 'og:url', url)
     upsertMeta('property', 'og:type', type)
     upsertMeta('property', 'og:site_name', site.brand)
@@ -133,7 +136,7 @@ export default function Seo({
       upsertMeta('property', 'og:locale:alternate', lang === 'es' ? 'en_US' : 'es_CO')
     }
     upsertMeta('name', 'twitter:title', title)
-    upsertMeta('name', 'twitter:description', description)
+    upsertMeta('name', 'twitter:description', desc)
     if (imageUrl) {
       upsertMeta('property', 'og:image', imageUrl)
       if (isDefaultSize) {
@@ -158,7 +161,7 @@ export default function Seo({
       script.textContent = JSON.stringify({ inLanguage: lang, ...jsonLd })
       document.head.appendChild(script)
     }
-  }, [title, description, path, jsonLd, image, imageAlt, noindex, type, publishedTime, esOnly, enOnly, lang, site.domain, site.brand, site.ogImage])
+  }, [title, desc, path, jsonLd, image, imageAlt, noindex, type, publishedTime, esOnly, enOnly, lang, site.domain, site.brand, site.ogImage])
 
   return null
 }
