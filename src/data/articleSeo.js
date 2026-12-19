@@ -9,7 +9,7 @@ export const articleSeoTitles = {
   'five-second-test-agent-website': { en: 'The Five-Second Test Almost Every Agent Website Fails', es: 'La Prueba de 5 Segundos Que Casi Toda Web de Agente Falla' },
   'plumbing-website-no-calls': { en: 'Your Plumbing Website Is Not Getting Calls. Here Is Why', es: 'Tu Página de Plomería No Recibe Llamadas. Esta Es la Razón' },
   'emergency-page-converts-2am': { en: 'What an Emergency Page Needs to Convert at 2 AM', es: 'Página de Urgencias: Qué Necesita Para Convertir a las 2 AM' },
-  'how-much-should-a-website-cost': { en: 'How Much Should a Small Business Website Actually Cost?', es: '¿Cuánto Cuesta una Página Web para un Negocio? Precios 2026' },
+  'how-much-should-a-website-cost': { en: 'How Much Should a Small Business Website Actually Cost?', es: '¿Cuánto Cuesta una Página Web en Colombia? Precios 2026' },
   'invisible-on-google-where-to-start': { en: 'Invisible on Google? Start Here, Not With Keywords', es: '¿Invisible en Google? Empieza Aquí, No por Palabras Clave' },
   'electrician-website-licence-trust': { en: 'Electrician Website: Show Your Licence Before They Call', es: 'Web de Electricista: Muestra Tu Matrícula Antes de Llamar' },
   'auto-shop-website-books-appointments': { en: 'Auto Shop Website That Books Appointments, Not Calls', es: 'Web de Taller Mecánico Que Agenda Citas en Vez de Llamadas' },
@@ -69,4 +69,17 @@ export function metaDescription(text, max = 155) {
   const sentence = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '))
   if (sentence >= 90) return cut.slice(0, sentence + 1)
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\-–—]$/, '') + '…'
+}
+
+/**
+ * Título de página de máximo `max` caracteres: "Tema | Marca" si cabe; si no,
+ * solo el tema; y si ni el tema cabe, se corta en límite de palabra.
+ */
+export function fitTitle(topic, suffix, max = 60) {
+  const t = (topic || '').replace(/\s+/g, ' ').trim()
+  const full = suffix ? `${t} | ${suffix}` : t
+  if (full.length <= max) return full
+  if (t.length <= max) return t
+  const cut = t.slice(0, max - 1)
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:(\-–—]$/, '').trim() + '…'
 }

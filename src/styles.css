@@ -4131,3 +4131,21 @@ section { border-top: none; }
 @media (max-width: 720px) {
   .service-highlight { padding: 28px 20px; }
 }
+
+/* Formulario de contacto sin servidor (abre WhatsApp con el mensaje listo) */
+.contact-grid { display: grid; gap: 24px; }
+.contact-form { display: grid; gap: 16px; max-width: 620px; margin-top: 24px; padding: 28px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-card); }
+.contact-form-title { margin: 0; font-size: 1.35rem; }
+.contact-form-field { display: grid; gap: 6px; font-size: 0.95rem; color: var(--ink-soft, var(--ink)); }
+.contact-form-field input, .contact-form-field textarea { font: inherit; padding: 12px 14px; color: var(--ink); background: var(--porcelain); border: 1px solid var(--line); border-radius: 10px; }
+.contact-form-field input:focus-visible, .contact-form-field textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.contact-form-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.contact-form-mail { color: var(--ink-soft, var(--ink)); text-decoration: underline; text-underline-offset: 3px; }
+.contact-form-hint { margin: 0; font-size: 0.88rem; opacity: 0.8; }
+
+/* Fin de las páginas de servicio: WhatsApp + contacto + enlace a la ciudad */
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.service-city-link { margin: 18px 0 0; font-size: 0.95rem; }
+.service-city-link a { text-decoration: underline; text-underline-offset: 3px; }
+
+.article-cta .article-cta-wa { margin-left: 10px; }

@@ -8,6 +8,7 @@
    CATEGORY_LOADERS en pages.jsx).
    ============================================================ */
 import { Link } from 'react-router-dom'
+import { fitTitle, metaDescription } from '../data/articleSeo.js'
 import Seo from '../components/Seo.jsx'
 import Reveal from '../components/Reveal.jsx'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
@@ -27,6 +28,20 @@ const AREA_SERVED = [
   { '@type': 'Country', name: 'Colombia' },
 ]
 
+// Página de ciudad (solo en español) que mejor acompaña a cada categoría del catálogo.
+const CITY_LINK = {
+  software: ['/software-a-la-medida/', 'Software a la medida en Colombia'],
+  automation: ['/integracion-de-sistemas/', 'Integración de sistemas en Colombia'],
+  apis: ['/integracion-de-sistemas/', 'Integración de sistemas en Colombia'],
+  data: ['/integracion-de-sistemas/', 'Integración de sistemas en Colombia'],
+  ai: ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas en Colombia'],
+  infra: ['/hosting-y-servidores/', 'Hosting y servidores en Colombia'],
+  security: ['/ciberseguridad-para-pymes/', 'Ciberseguridad para pymes en Colombia'],
+  marketing: ['/paginas-web-medellin/', 'Páginas web en Medellín'],
+  support: ['/soporte-y-mantenimiento/', 'Soporte y mantenimiento en Colombia'],
+  consulting: ['/consultoria-ia/', 'Consultoría en IA, servidores y equipos'],
+}
+
 function waLink(base, text) {
   return `${base}?text=${encodeURIComponent(text)}`
 }
@@ -45,14 +60,14 @@ export default function ServiceDetail({ slug, content }) {
   const category = CATEGORIES.find((k) => k.id === entry.cat)
   const visuals = entry.legacy ? getServiceVisuals(lang, slug) : null
   const related = entry.related.map(getCatalogEntry).filter(Boolean)
-  const seoTitle = `${names.tech}: ${names.name} | ${L.seoSuffix}`
+  const seoTitle = fitTitle(names.tech, L.seoSuffix)
   const pageUrl = site.domain + (lang === 'es' ? '/es' : '') + path
 
   return (
     <>
       <Seo
         title={seoTitle}
-        description={c.pitch}
+        description={metaDescription(c.pitch, 158)}
         path={path}
         // Las páginas nuevas aún no tienen tarjeta propia en /og/: usan la global.
         image={entry.legacy ? null : '/og-image.jpg'}
@@ -235,7 +250,23 @@ export default function ServiceDetail({ slug, content }) {
         <div className="container">
           <h2 className="section-title">{L.ctaTitle}</h2>
           <p className="page-intro">{L.ctaCopy}</p>
-          <Link className="btn btn-primary" to={href('/contact/')}>{L.ctaButton}</Link>
+          <div className="cta-row">
+            <a
+              className="btn btn-primary"
+              href={waLink(profile.whatsapp, `${L.ctaWhatsappText(names.name)} (${path})`)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp
+            </a>
+            <Link className="btn btn-ghost" to={href('/contact/')}>{L.ctaButton}</Link>
+          </div>
+          {lang === 'es' && CITY_LINK[entry.cat] && (
+            <p className="service-city-link">
+              Atiendo en persona en Medellín, Cúcuta y Bucaramanga:{' '}
+              <Link to={href(CITY_LINK[entry.cat][0])}>{CITY_LINK[entry.cat][1]}</Link>
+            </p>
+          )}
         </div>
       </section>
     </>

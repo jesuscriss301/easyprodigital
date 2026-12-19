@@ -185,6 +185,14 @@ export default function Article() {
                   {t.article.ctaButton}
                 </Link>
               )}
+              <a
+                className="btn btn-ghost article-cta-wa"
+                href={`${data.profile.whatsapp}?text=${encodeURIComponent(`${lang === 'es' ? 'Hola, leí' : 'Hi, I read'} «${content.title}» ${lang === 'es' ? 'y quiero hablar de mi caso' : 'and want to talk about my case'} (${lang === 'es' ? '/es' : ''}/blog/${article.slug}/)`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
+              </a>
             </div>
 
             {related.length > 0 && (

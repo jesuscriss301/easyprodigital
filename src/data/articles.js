@@ -1690,7 +1690,7 @@ export const articles = [
         { p: 'Manda estos cinco datos y vas a recibir respuestas comparables:' },
         { p: '1) Qué hace tu negocio y a quién le vende. 2) Qué páginas necesitas o qué debe poder hacer la web. 3) Si ya tienes dominio, hosting, textos y fotos. 4) Qué integraciones necesitas: WhatsApp, pagos, agenda o CRM. 5) Tu fecha ideal y tu presupuesto aproximado.' },
         { p: 'Con eso, cualquier profesional serio puede decirte qué entra, qué no y cuánto cuesta. Si te responde con otro cuestionario, mejor.' },
-        { p: 'En Medellín y el Valle de Aburrá puedo reunirme en persona para revisar el proyecto. Hasta el 31 de diciembre de 2026 hay un 50 % de descuento en los precios publicados; pregunta si aplica a lo que necesitas.' },
+        { p: 'En Medellín y el Valle de Aburrá puedo reunirme en persona para revisar el proyecto. Pregunta por las promociones vigentes.' },
         { p: 'Mi consejo: no compres una web por el precio más bajo ni por el más alto. Compra un alcance claro, un dominio a tu nombre y alguien que te explique qué está haciendo. Si quieres, escríbeme y lo revisamos juntos sin compromiso.' },
       ],
     },

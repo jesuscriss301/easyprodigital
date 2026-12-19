@@ -1,6 +1,7 @@
 import { lazy } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import Seo from '../components/Seo.jsx'
+import ContactForm from '../components/ContactForm.jsx'
 import Reveal from '../components/Reveal.jsx'
 import SplitText from '../components/SplitText.jsx'
 import LetterGlitch from '../components/LetterGlitch.jsx'
@@ -249,6 +250,43 @@ function buildPersonJsonLd({ profile, site, education }) {
   }
 }
 
+
+/* Marca + sitio: la gente busca "easy digital pro", "easypro", "easy pro digital".
+   alternateName le dice a Google que todas esas escrituras son la misma marca. */
+const BRAND_ALIASES = ['Easy Digital Pro', 'EasyPro Digital', 'Easy Pro Digital', 'EasyPro', 'EasyDigitalPro']
+
+function buildHomeJsonLd(data) {
+  const { profile, site } = data
+  const person = buildPersonJsonLd(data)
+  delete person['@context']
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      person,
+      {
+        '@type': 'Organization',
+        '@id': site.domain + '/#organization',
+        name: 'EasyPro Digital',
+        alternateName: BRAND_ALIASES,
+        url: site.domain,
+        logo: site.domain + '/logo.svg',
+        email: profile.email,
+        founder: { '@type': 'Person', name: profile.name },
+        areaServed: ['CO', 'ES', 'US'],
+        sameAs: [profile.linkedin, profile.github, profile.tiktok, profile.instagram, profile.facebook].filter(Boolean),
+      },
+      {
+        '@type': 'WebSite',
+        '@id': site.domain + '/#website',
+        name: 'EasyPro Digital',
+        alternateName: BRAND_ALIASES,
+        url: site.domain,
+        publisher: { '@id': site.domain + '/#organization' },
+      },
+    ],
+  }
+}
+
 /* ============ Home ============ */
 export function Home() {
   const { lang, href, data, t } = useLanguage()
@@ -265,7 +303,7 @@ export function Home() {
         title={t.home.seoTitle}
         description={t.home.seoDescription}
         path="/"
-        jsonLd={buildPersonJsonLd(data)}
+        jsonLd={buildHomeJsonLd(data)}
       />
       <Reveal as="div" className="hero container hero--with-chat" immediate>
         <div className="hero-copy">
@@ -1093,7 +1131,7 @@ export function Contact() {
         <h1 className="section-title">{t.contact.title}</h1>
       </div>
       <section className="first-section contact">
-        <div className="container">
+        <div className="container contact-grid">
           <a className="contact-email" href={`mailto:${profile.email}`}>
             {profile.email}
           </a>
@@ -1103,6 +1141,7 @@ export function Contact() {
             <a href={profile.tiktok} target="_blank" rel="noopener noreferrer">TikTok</a>
             <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
+          <ContactForm />
         </div>
       </section>
     </>
@@ -1365,7 +1404,17 @@ function NicheLanding({ c, path, serviceType, audienceType, slug, esOnly = false
         <div className="container">
           <h2 className="section-title">{c.ctaTitle}</h2>
           <p className="page-intro">{c.ctaCopy}</p>
-          <Link className="btn btn-primary" to={href('/contact/')}>{c.ctaButton}</Link>
+          <div className="cta-row">
+            <a
+              className="btn btn-primary"
+              href={waLink(profile.whatsapp, `${c.ctaWhatsappText} (${path})`)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp
+            </a>
+            <Link className="btn btn-ghost" to={href('/contact/')}>{c.ctaButton}</Link>
+          </div>
         </div>
       </section>
     </>
