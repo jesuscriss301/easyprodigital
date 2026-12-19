@@ -224,7 +224,24 @@ export default function Article() {
 // Renderiza un bloque y, si corresponde, inyecta la tarjeta de demo justo
 // después de ese bloque. Mantiene la tarjeta en el HTML prerenderizado.
 function RenderBlock({ block, index, insertAt, demoCard, demoSlug }) {
-  const el = block.h ? <h2>{block.h}</h2> : <p>{block.p}</p>
+  const el = block.h ? (
+    <h2>{block.h}</h2>
+  ) : block.table ? (
+    <div className="article-table-wrap">
+      <table className="article-table">
+        <thead>
+          <tr>{block.table.head.map((c) => <th key={c} scope="col">{c}</th>)}</tr>
+        </thead>
+        <tbody>
+          {block.table.rows.map((r) => (
+            <tr key={r[0]}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row">{c}</th> : <td key={j}>{c}</td>))}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ) : (
+    <p>{block.p}</p>
+  )
   const inject = demoCard && index + 1 === insertAt
   if (!inject) return el
   return (

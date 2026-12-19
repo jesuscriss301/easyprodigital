@@ -4149,3 +4149,11 @@ section { border-top: none; }
 .service-city-link a { text-decoration: underline; text-underline-offset: 3px; }
 
 .article-cta .article-cta-wa { margin-left: 10px; }
+
+/* Tabla de precios dentro de artículos */
+.article-table-wrap { overflow-x: auto; margin: 6px 0 22px; }
+.article-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.article-table th, .article-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); color: var(--slate); }
+.article-table thead th { background: var(--tint); color: var(--ink); font-weight: 600; }
+.article-table tbody th { font-weight: 600; color: var(--ink); }
+.article-table tbody tr:last-child th, .article-table tbody tr:last-child td { border-bottom: 0; }
