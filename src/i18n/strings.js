@@ -296,7 +296,7 @@ export const en = {
       },
       {
         q: 'How much does a website or SaaS MVP cost?',
-        a: "It depends on scope, integrations and timeline, so there's no fixed price list. The usual process is a short discovery call, then a written proposal with a fixed scope and price before any work starts — no open-ended hourly billing.",
+        a: "A one-page site costs 450 to 650 USD, a business website with 5 to 7 pages 900 to 1,500 USD, and a custom premium site 2,200 to 3,500 USD. The pricing page lists every range. A SaaS MVP depends on scope and integrations, so it is quoted after a short call. Either way, you get a written proposal with a fixed scope and price before any work starts.",
       },
       {
         q: 'How do you work with clients in the US and Canada while based in Colombia?',
@@ -780,7 +780,7 @@ export const es = {
       },
       {
         q: '¿Cuánto cuesta una web o un MVP de SaaS?',
-        a: 'Depende del alcance, las integraciones y el plazo, así que no hay una lista de precios fija. El proceso habitual es una llamada corta de descubrimiento y luego una propuesta escrita con alcance y precio cerrados antes de empezar — sin facturación abierta por horas.',
+        a: 'Una web de una sola página cuesta entre 450 y 650 USD, una web de empresa de 5 a 7 páginas entre 900 y 1.500 USD, y una web premium a la medida entre 2.200 y 3.500 USD. En la página de precios están todos los rangos. Un MVP de SaaS depende del alcance y las integraciones, así que se cotiza después de una llamada corta. En ambos casos recibes una propuesta escrita con alcance y precio cerrados antes de empezar.',
       },
       {
         q: '¿Cómo trabajas con clientes internacionales estando en Colombia?',

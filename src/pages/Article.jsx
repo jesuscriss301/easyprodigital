@@ -239,6 +239,10 @@ function RenderBlock({ block, index, insertAt, demoCard, demoSlug }) {
         </tbody>
       </table>
     </div>
+  ) : block.link ? (
+    <p>
+      <a href={block.link.href} target="_blank" rel="noopener">{block.link.text}</a>
+    </p>
   ) : (
     <p>{block.p}</p>
   )
