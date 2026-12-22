@@ -16,7 +16,7 @@ export const PRODUCT = {
   name: 'Uchuva',
   site: 'https://uchuva.easyprodigital.com',
   logo: '/uchuva.svg',
-  founders: { total: 25, taken: 10 },
+  founders: { total: 25, taken: 0 },
   // Precio de lanzamiento para los primeros negocios (cupos de fundador) (pesos colombianos).
   price: { currency: 'COP', setup: 1000000, monthly: 60000 },
   img: (name) => `/img/${name}.webp`,
@@ -319,7 +319,7 @@ export const WA_CONTENT = {
     founders: {
       eyebrow: 'Programa de fundadores',
       title: `Precio de lanzamiento para los primeros ${PRODUCT.founders.total} negocios`,
-      lead: `Estamos en beta, pero el sistema ya está listo para atender clientes reales. Los primeros ${PRODUCT.founders.total} negocios entran con el precio de lanzamiento. Cuando se llenen los cupos, el precio sube.`,
+      lead: `Estamos en beta, pero el sistema ya funciona y está listo para su primer grupo de negocios. Los primeros ${PRODUCT.founders.total} negocios entran con el precio de lanzamiento. Cuando se llenen los cupos, el precio sube.`,
       perks: [
         { t: 'Precio de lanzamiento', d: 'El más bajo que tendrá el producto.' },
         { t: 'Soporte directo', d: 'Hablas con quien construye el sistema, en la puesta en marcha y después.' },
@@ -344,7 +344,7 @@ export const WA_CONTENT = {
         { q: '¿Pierdo mi número de WhatsApp?', a: 'No. Se conecta por la vía oficial de Meta y el número sigue siendo tuyo.' },
         { q: '¿Necesito un computador?', a: 'No. Todo el panel funciona desde el celular. La impresión de tiquetes funciona con cualquier impresora térmica que ya tengas conectada.' },
         { q: '¿Qué pasa si cambio precios o se me acaba algo?', a: 'Lo cambias en el catálogo y el asistente lo sabe al instante. Para cambios grandes, descargas tu catálogo en Excel, lo editas y lo vuelves a subir.' },
-        { q: '¿Qué significa que esté en beta?', a: 'Que el sistema ya atiende clientes reales, pero seguimos agregando funciones con la opinión de los primeros negocios. Por eso los fundadores tienen precio de lanzamiento, soporte directo y voto en lo que viene.' },
+        { q: '¿Qué significa que esté en beta?', a: 'Que el sistema ya funciona y lo hemos probado con negocios de prueba. Ahora buscamos los primeros negocios reales, y seguimos agregando funciones con su opinión. Por eso los fundadores tienen precio de lanzamiento, soporte directo y voto en lo que viene.' },
         { q: '¿Quién me ayuda si tengo una duda?', a: 'EasyPro Digital te acompaña en la puesta en marcha y después. Escríbenos a info@easyprodigital.com o por WhatsApp.' },
       ],
     },
@@ -624,7 +624,7 @@ export const WA_CONTENT = {
     founders: {
       eyebrow: 'Founder program',
       title: `Launch price for the first ${PRODUCT.founders.total} businesses`,
-      lead: `We are in beta, but the system is already ready to serve real customers. The first ${PRODUCT.founders.total} businesses get the launch price. Once the spots fill up, the price goes up.`,
+      lead: `We are in beta, but the system already works and is ready for its first group of businesses. The first ${PRODUCT.founders.total} businesses get the launch price. Once the spots fill up, the price goes up.`,
       perks: [
         { t: 'Launch price', d: 'The lowest the product will ever have.' },
         { t: 'Direct support', d: 'You talk to the person who builds the system, during setup and after.' },
@@ -649,7 +649,7 @@ export const WA_CONTENT = {
         { q: 'Do I lose my WhatsApp number?', a: 'No. It connects the official Meta way and the number stays yours.' },
         { q: 'Do I need a computer?', a: 'No. The whole panel works from your phone. Ticket printing works with any thermal printer you already have connected.' },
         { q: 'What if I change prices or run out of something?', a: 'You change it in the catalog and the assistant knows instantly. For big changes, you download your catalog in Excel, edit it, and upload it again.' },
-        { q: 'What does it mean that it is in beta?', a: 'That the system already serves real customers, but we keep adding features with input from the first businesses. That is why founders get the launch price, direct support, and a vote on what comes next.' },
+        { q: 'What does it mean that it is in beta?', a: 'That the system already works and we have tested it with simulated businesses. Now we are looking for the first real ones, and we keep adding features with their input. That is why founders get the launch price, direct support, and a vote on what comes next.' },
         { q: 'Who helps me if I have a question?', a: 'EasyPro Digital is with you during setup and after. Email us at info@easyprodigital.com or reach us on WhatsApp.' },
       ],
     },

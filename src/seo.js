@@ -4,7 +4,7 @@ import { fillPrices } from './pages/Blog.jsx'
 import { PAGE_COPY } from './pagecopy.js'
 import { formatCOP } from './parts.jsx'
 
-export const LASTMOD = '2026-11-18'
+export const LASTMOD = '2026-12-22'
 
 /** Fecha de actualización de cada página (los artículos llevan la suya). */
 export const lastmodFor = (page) => {

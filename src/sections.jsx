@@ -449,7 +449,7 @@ export function FoundersStrip({ c, copy, ui, lang, wa }) {
           </div>
           <div className="wa-strip-count">
             <p className="wa-strip-n" aria-label={c.founders.spots(left, total)}>
-              <strong>{taken}</strong><span>/ {total}</span>
+              <strong>{left}</strong><span>/ {total}</span>
             </p>
             <div className="wa-meter" style={{ gridTemplateColumns: `repeat(${Math.ceil(total / 2)}, 1fr)` }} role="img" aria-label={c.founders.spots(left, total)}>
               {Array.from({ length: total }, (_, i) => (

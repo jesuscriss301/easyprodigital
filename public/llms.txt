@@ -1,8 +1,8 @@
 # Uchuva
 
-> Uchuva es un asistente de WhatsApp para negocios que venden productos con precio fijo (restaurantes, comidas rápidas, panaderías, tiendas, floristerías, papelerías). Responde a los clientes las 24 horas con la información que el dueño le enseña, arma pedidos que el dueño aprueba desde el celular y le pasa el chat a una persona cuando hace falta. Lo desarrolla EasyPro Digital en Medellín, Colombia. Está en beta abierta y ya atiende clientes reales.
+> Uchuva es un asistente de WhatsApp para negocios que venden productos con precio fijo (restaurantes, comidas rápidas, panaderías, tiendas, floristerías, papelerías). Responde a los clientes las 24 horas con la información que el dueño le enseña, arma pedidos que el dueño aprueba desde el celular y le pasa el chat a una persona cuando hace falta. Lo desarrolla EasyPro Digital en Medellín, Colombia. Está en beta abierta; busca sus primeros negocios.
 
-Uchuva is a WhatsApp assistant for businesses that sell fixed-price products (restaurants, fast food, bakeries, shops, florists, stationers). It answers customers 24/7 using the information the owner teaches it, builds orders the owner approves from their phone, and hands the chat to a person when needed. Built by EasyPro Digital in Medellín, Colombia. Open beta, already serving real customers.
+Uchuva is a WhatsApp assistant for businesses that sell fixed-price products (restaurants, fast food, bakeries, shops, florists, stationers). It answers customers 24/7 using the information the owner teaches it, builds orders the owner approves from their phone, and hands the chat to a person when needed. Built by EasyPro Digital in Medellín, Colombia. Open beta, looking for its first businesses.
 
 ## Páginas (español)
 

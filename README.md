@@ -21,7 +21,7 @@ hreflang, Open Graph y datos estructurados propios (`src/seo.js`).
 
 ## Editar contenido
 
-- `src/content.js` — `PRODUCT.founders` (`total` y `taken`: el contador "10 / 25" sale de aquí),
+- `src/content.js` — `PRODUCT.founders` (`total` y `taken`: el contador de cupos sale de aquí; las tarjetas de `public/og/` también dicen los cupos),
   `PRODUCT.price` y todos los textos de secciones (`WA_CONTENT.es` / `.en`).
 - `src/posts.js` — artículos del blog. Agregar una entrada basta: ruta, sitemap y datos
   estructurados salen de ahí. Súmala también a `public/llms.txt`.
