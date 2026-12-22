@@ -2,12 +2,13 @@ import Home from './pages/Home.jsx'
 import How from './pages/How.jsx'
 import Panel from './pages/Panel.jsx'
 import Pricing from './pages/Pricing.jsx'
-import { PRODUCT, WA_CONTENT, CONTACT, PAGE_KEYS, pagePath } from './content.js'
+import { BlogIndex, BlogPost } from './pages/Blog.jsx'
+import { PRODUCT, WA_CONTENT, CONTACT, navKeys, pagePath } from './content.js'
 import { PAGE_COPY } from './pagecopy.js'
 import { waLink } from './parts.jsx'
 import './base.css'
 
-const VIEWS = { home: Home, how: How, panel: Panel, pricing: Pricing }
+const VIEWS = { home: Home, how: How, panel: Panel, pricing: Pricing, blog: BlogIndex }
 
 const UI = {
   es: {
@@ -39,7 +40,9 @@ export default function App({ lang = 'es', page = 'home' }) {
   const nav = PAGE_COPY[lang].nav
   const c = WA_CONTENT[lang] || WA_CONTENT.es
   const wa = waLink(CONTACT, c)
-  const View = VIEWS[page] || Home
+  const isPost = page.startsWith('post:')
+  const View = isPost ? BlogPost : VIEWS[page] || Home
+  const current = isPost ? 'blog' : page
   return (
     <>
       <a className="skip" href="#contenido">{u.skip}</a>
@@ -50,8 +53,8 @@ export default function App({ lang = 'es', page = 'home' }) {
             <span>{PRODUCT.name}</span>
           </a>
           <nav className="u-nav" aria-label={u.menu}>
-            {PAGE_KEYS.map((k) => (
-              <a key={k} href={pagePath(k, lang)} aria-current={k === page ? 'page' : undefined}>{nav[k]}</a>
+            {navKeys(lang).map((k) => (
+              <a key={k} href={pagePath(k, lang)} aria-current={k === current ? 'page' : undefined}>{nav[k]}</a>
             ))}
           </nav>
           <div className="u-actions">
@@ -63,7 +66,7 @@ export default function App({ lang = 'es', page = 'home' }) {
         </div>
       </header>
       <main id="contenido">
-        <View c={c} lang={lang} wa={wa} />
+        <View c={c} lang={lang} wa={wa} page={page} />
       </main>
       <footer className="u-footer">
         <div className="container u-footer-in">
@@ -72,7 +75,7 @@ export default function App({ lang = 'es', page = 'home' }) {
             <span>{PRODUCT.name}</span>
           </p>
           <nav className="u-footnav" aria-label={u.pages}>
-            {PAGE_KEYS.map((k) => <a key={k} href={pagePath(k, lang)}>{nav[k]}</a>)}
+            {navKeys(lang).map((k) => <a key={k} href={pagePath(k, lang)}>{nav[k]}</a>)}
           </nav>
           <p>
             {u.by} <a href={CONTACT.companyUrl + (lang === 'es' ? '/es/' : '/')}>{CONTACT.company}</a> · Medellín, Colombia

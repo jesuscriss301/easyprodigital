@@ -6,7 +6,7 @@ Sitio de venta del asistente de WhatsApp **Uchuva** (EasyPro Digital), publicado
 Vive en su **propia rama (`uchuva`)** del repositorio `jesuscriss301/easyprodigital`, aparte del
 sitio principal (`react`/`main`, GitHub Pages) y del showcase. Se despliega en **Dokploy**.
 
-## Páginas (4, en español e inglés)
+## Páginas
 
 | Página | Español | Inglés |
 |---|---|---|
@@ -14,14 +14,17 @@ sitio principal (`react`/`main`, GitHub Pages) y del showcase. Se despliega en *
 | Cómo funciona | `/como-funciona/` | `/en/how-it-works/` |
 | Panel | `/panel/` | `/en/panel/` |
 | Precio y fundadores | `/precio/` | `/en/pricing/` |
+| Blog (solo español) | `/blog/` y `/blog/<slug>/` | — |
 
-Cada una es un HTML prerenderizado (8 archivos) con su título, descripción, canonical,
+Cada una es un HTML prerenderizado con su título, descripción, canonical,
 hreflang, Open Graph y datos estructurados propios (`src/seo.js`).
 
 ## Editar contenido
 
 - `src/content.js` — `PRODUCT.founders` (`total` y `taken`: el contador "10 / 25" sale de aquí),
   `PRODUCT.price` y todos los textos de secciones (`WA_CONTENT.es` / `.en`).
+- `src/posts.js` — artículos del blog. Agregar una entrada basta: ruta, sitemap y datos
+  estructurados salen de ahí. Súmala también a `public/llms.txt`.
 - `src/pagecopy.js` — título SEO, introducción y respuesta corta de cada página.
 - `src/pages/*.jsx` — qué secciones lleva cada página y en qué orden.
 - `src/sections.jsx` — las secciones reutilizables.
@@ -36,7 +39,7 @@ componente en `src/pages/`, vista en `App.jsx` y regla de redirección en `nginx
 ```bash
 npm install
 npm run dev     # http://localhost:5175
-npm run build   # dist/ con las 8 páginas ya renderizadas + sitemap.xml
+npm run build   # dist/ con todas las páginas ya renderizadas + sitemap.xml
 ```
 
 ## Despliegue en Dokploy

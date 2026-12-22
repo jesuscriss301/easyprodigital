@@ -10,6 +10,8 @@
 //  El texto de cada idioma está en WA_CONTENT.es / WA_CONTENT.en.
 // ============================================================
 
+import { POSTS, postKey } from './posts.js'
+
 export const PRODUCT = {
   name: 'Uchuva',
   site: 'https://uchuva.easyprodigital.com',
@@ -28,16 +30,23 @@ export const CONTACT = {
   companyUrl: 'https://easyprodigital.com',
 }
 
-// Las 4 páginas del sitio y la ruta de cada una por idioma
+// Las páginas del sitio y la ruta de cada una por idioma. El blog existe solo
+// en español: sus entradas no tienen `en` (los artículos salen de posts.js).
 export const PAGES = {
   home: { es: '/', en: '/en/' },
   how: { es: '/como-funciona/', en: '/en/how-it-works/' },
   panel: { es: '/panel/', en: '/en/panel/' },
   pricing: { es: '/precio/', en: '/en/pricing/' },
+  blog: { es: '/blog/' },
+  ...Object.fromEntries(POSTS.map((p) => [postKey(p.slug), { es: `/blog/${p.slug}/` }])),
 }
 export const PAGE_KEYS = Object.keys(PAGES)
 export const LANG_PATH = PAGES.home
-export const pagePath = (page, lang) => PAGES[page][lang]
+export const hasLang = (page, lang) => Boolean(PAGES[page][lang])
+/** Páginas del menú en un idioma (sin los artículos). */
+export const navKeys = (lang) => PAGE_KEYS.filter((k) => !k.startsWith('post:') && hasLang(k, lang))
+/** Ruta de una página; si no existe en ese idioma, la portada del idioma. */
+export const pagePath = (page, lang) => PAGES[page][lang] || PAGES.home[lang]
 export const pageUrl = (page, lang) => PRODUCT.site + PAGES[page][lang]
 
 export const WA_CONTENT = {

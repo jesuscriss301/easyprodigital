@@ -1,11 +1,21 @@
-import { PRODUCT, WA_CONTENT, CONTACT, PAGES, PAGE_KEYS, pageUrl } from './content.js'
+import { PRODUCT, WA_CONTENT, CONTACT, PAGES, PAGE_KEYS, pageUrl, hasLang } from './content.js'
+import { POSTS, postKey, postByKey } from './posts.js'
+import { fillPrices } from './pages/Blog.jsx'
 import { PAGE_COPY } from './pagecopy.js'
 import { formatCOP } from './parts.jsx'
 
 export const LASTMOD = '2026-11-18'
 
+/** Fecha de actualización de cada página (los artículos llevan la suya). */
+export const lastmodFor = (page) => {
+  if (page === 'blog') return POSTS.map((p) => p.date).sort().at(-1)
+  return postByKey(page)?.date || LASTMOD
+}
+
 /** Título y descripción SEO de cada página en cada idioma. */
 export function seoFor(page, lang) {
+  const post = postByKey(page)
+  if (post) return { title: post.seoTitle, description: post.description }
   const p = PAGE_COPY[lang][page]
   const { total, taken } = PRODUCT.founders
   const left = Math.max(total - taken, 0)
@@ -79,12 +89,40 @@ export function buildJsonLd(page, lang) {
       inLanguage: lang,
       isPartOf: { '@id': `${PRODUCT.site}/#website` },
       about: { '@id': `${PRODUCT.site}/#software` },
-      dateModified: LASTMOD,
+      dateModified: lastmodFor(page),
       primaryImageOfPage: PRODUCT.site + `/og/${lang}.jpg`,
     },
   ]
 
-  if (page === 'home') {
+  const post = postByKey(page)
+  if (post) {
+    graph.push({
+      '@type': 'BlogPosting',
+      '@id': `${url}#article`,
+      headline: post.title,
+      description,
+      datePublished: post.date,
+      dateModified: post.date,
+      inLanguage: lang,
+      articleSection: post.tag,
+      image: PRODUCT.site + '/og/es.jpg',
+      mainEntityOfPage: { '@id': `${url}#webpage` },
+      author: { '@type': 'Person', name: 'Jesús Cristancho', url: `${CONTACT.companyUrl}/es/about/` },
+      publisher: { '@id': `${CONTACT.companyUrl}/#organization` },
+    }, {
+      '@type': 'FAQPage',
+      mainEntity: post.faq.map((f) => ({
+        '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: fillPrices(f.a) },
+      })),
+    }, {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: p.nav.home, item: pageUrl('home', lang) },
+        { '@type': 'ListItem', position: 2, name: p.nav.blog, item: pageUrl('blog', lang) },
+        { '@type': 'ListItem', position: 3, name: post.title, item: url },
+      ],
+    }, software(lang, false))
+  } else if (page === 'home') {
     graph.push(software(lang, false))
   } else {
     graph.push(software(lang, page === 'pricing'))
@@ -103,6 +141,15 @@ export function buildJsonLd(page, lang) {
       name: p.home.explore.title,
       itemListElement: p.home.explore.items.map((i, n) => ({
         '@type': 'ListItem', position: n + 1, name: i.t, url: pageUrl(i.page, lang),
+      })),
+    })
+  }
+
+  if (page === 'blog') {
+    graph.push({
+      '@type': 'ItemList',
+      itemListElement: POSTS.map((x, n) => ({
+        '@type': 'ListItem', position: n + 1, name: x.title, url: pageUrl(postKey(x.slug), lang),
       })),
     })
   }
@@ -137,7 +184,7 @@ export function head(page, lang) {
   const { title, description } = seoFor(page, lang)
   const url = pageUrl(page, lang)
   const es = pageUrl(page, 'es')
-  const en = pageUrl(page, 'en')
+  const en = hasLang(page, 'en') ? pageUrl(page, 'en') : null
   const homeEs = pageUrl('home', 'es')
   const og = `${PRODUCT.site}/og/${lang}.jpg`
   return [
@@ -147,16 +194,18 @@ export function head(page, lang) {
     `<link rel="canonical" href="${url}" />`,
     `<link rel="alternate" hreflang="es" href="${es}" />`,
     `<link rel="alternate" hreflang="es-CO" href="${es}" />`,
-    `<link rel="alternate" hreflang="en" href="${en}" />`,
-    `<link rel="alternate" hreflang="en-US" href="${en}" />`,
+    ...(en ? [
+      `<link rel="alternate" hreflang="en" href="${en}" />`,
+      `<link rel="alternate" hreflang="en-US" href="${en}" />`,
+    ] : []),
     `<link rel="alternate" hreflang="x-default" href="${page === 'home' ? homeEs : es}" />`,
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${postByKey(page) ? 'article' : 'website'}" />`,
     `<meta property="og:site_name" content="${PRODUCT.name}" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:locale" content="${lang === 'es' ? 'es_CO' : 'en_US'}" />`,
-    `<meta property="og:locale:alternate" content="${lang === 'es' ? 'en_US' : 'es_CO'}" />`,
+    ...(en ? [`<meta property="og:locale:alternate" content="${lang === 'es' ? 'en_US' : 'es_CO'}" />`] : []),
     `<meta property="og:image" content="${og}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,

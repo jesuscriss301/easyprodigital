@@ -14,4 +14,4 @@ export function render(page, lang) {
 
 export const LANGS = ['es', 'en']
 export { head, PAGES, PAGE_KEYS }
-export { LASTMOD } from './seo.js'
+export { lastmodFor } from './seo.js'

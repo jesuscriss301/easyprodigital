@@ -4,7 +4,7 @@ import { PRODUCT } from './content.js'
 // respuesta corta, miga de pan). El resto del contenido vive en content.js.
 export const PAGE_COPY = {
   es: {
-    nav: { home: 'Inicio', how: 'Cómo funciona', panel: 'Panel', pricing: 'Precio' },
+    nav: { home: 'Inicio', how: 'Cómo funciona', panel: 'Panel', pricing: 'Precio', blog: 'Blog' },
     home: {
       seo: {
         title: 'Uchuva: asistente de WhatsApp que responde y toma pedidos',
@@ -55,6 +55,16 @@ export const PAGE_COPY = {
       eyebrow: 'Precio y fundadores',
       h1: 'Precio de Uchuva y programa de fundadores',
       lead: (total) => `Pagas una instalación con la puesta en marcha completa y luego una mensualidad. Los primeros ${total} negocios entran con el precio de lanzamiento, tienen soporte directo y votan las próximas funciones.`,
+    },
+    blog: {
+      seo: {
+        title: 'Blog de Uchuva: guías para vender y atender por WhatsApp',
+        description: 'Guías claras sobre chatbots de WhatsApp para negocios en Colombia: cómo ponerlos, cuánto cuestan y cuándo te basta con lo gratis.',
+      },
+      crumb: 'Blog',
+      eyebrow: 'Blog',
+      h1: 'Guías para atender y vender por WhatsApp',
+      lead: 'Respuestas directas a lo que más se pregunta sobre chatbots, con precios reales y sin palabras raras.',
     },
     ui: { learn: 'Quiero mi cupo', whatsapp: 'Escríbenos por WhatsApp', answerLabel: 'Respuesta corta', stripTitle: 'Cupos de fundador' },
   },

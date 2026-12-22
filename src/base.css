@@ -114,11 +114,11 @@ img { max-width: 100%; }
   .u-header-in { flex-wrap: wrap; gap: 4px 12px; padding-top: 6px; }
   .u-actions { margin-left: auto; }
   .u-nav {
-    order: 3; flex-basis: 100%; margin-left: 0; gap: 4px; overflow-x: auto;
+    order: 3; flex-basis: 100%; margin-left: 0; gap: 0; overflow-x: auto;
     scrollbar-width: none; padding-bottom: 6px;
   }
   .u-nav::-webkit-scrollbar { display: none; }
-  .u-nav a { padding: 10px 14px; min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap; border-radius: 999px; font-size: 0.92rem; box-shadow: none; }
+  .u-nav a { padding: 10px 7px; min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap; border-radius: 999px; font-size: 0.92rem; box-shadow: none; }
   .u-nav a[aria-current='page'] { background: var(--wa-tint, #e4f1ec); box-shadow: none; }
 }
 @media (max-width: 380px) {

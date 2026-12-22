@@ -10,6 +10,9 @@ Uchuva is a WhatsApp assistant for businesses that sell fixed-price products (re
 - [Cómo funciona](https://uchuva.easyprodigital.com/como-funciona/): lo que hace el asistente en cada conversación, los 7 pasos de instalación y cómo se protege el negocio.
 - [Panel](https://uchuva.easyprodigital.com/panel/): pedidos, chats, catálogo, tiquetes de 58 u 80 mm y alertas, desde el celular o el computador.
 - [Precio y fundadores](https://uchuva.easyprodigital.com/precio/): precio de lanzamiento, cupos de fundador, funciones que vienen y preguntas frecuentes.
+- [Blog](https://uchuva.easyprodigital.com/blog/): guías sobre chatbots de WhatsApp para negocios en Colombia.
+- [¿Cómo poner un chatbot en WhatsApp?](https://uchuva.easyprodigital.com/blog/como-poner-un-chatbot-en-whatsapp/): opciones gratis y de pago, paso a paso.
+- [¿Cuánto cuesta un bot para WhatsApp en Colombia?](https://uchuva.easyprodigital.com/blog/cuanto-cuesta-un-bot-para-whatsapp/): instalación, mensualidad y cobros de Meta por mensaje.
 
 ## Pages (English)
 
